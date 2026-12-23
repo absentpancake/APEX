@@ -1,5 +1,5 @@
-<!doctype html><!-- APEX 154 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
-<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 154</title><meta name="apex-build" content="154"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
+<!doctype html><!-- APEX 155 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
+<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 155</title><meta name="apex-build" content="155"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
 body.driving:has(#live:not([hidden])){padding:0;max-width:none;height:100dvh;overflow:hidden;box-sizing:border-box}body.driving:has(#live:not([hidden])) header{display:none}body.driving:has(#live:not([hidden])) main{padding:0;height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));box-sizing:border-box}body.driving #live:not([hidden]){height:100%;display:flex;flex-direction:column;padding:8px 12px;box-sizing:border-box;gap:5px}body.driving #preDrive,body.driving #start,body.driving #demo{display:none}body.driving #live .speed{flex:1;display:grid;place-items:center;min-height:0;font-size:clamp(48px,15dvh,130px);line-height:1}body.driving #live .grid{flex:3;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));margin:3px 0;gap:5px}body.driving #live .tile{padding:4px 9px;display:flex;flex-direction:column;justify-content:center;min-width:0}body.driving #live .tile small{font-size:clamp(10px,1.7dvh,15px)}body.driving #live .tile strong{font-size:clamp(13px,3dvh,25px);overflow-wrap:anywhere}body.driving #live .row{flex-wrap:nowrap;gap:8px}body.driving #stop{background:#b91c1c;border-color:#ef4444;font-weight:bold;flex:1}body.driving #mark{flex:1}body.driving #msg{font-size:11px;margin:0;line-height:1.2}body.driving #status{font-size:13px}body.driving nav{padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;box-sizing:border-box}body.driving nav button{min-width:0;padding:10px 3px;font-size:11px} @media (orientation:landscape) and (max-height:550px){body.driving #live:not([hidden]){display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto 1fr auto auto;gap:4px}body.driving #status{grid-column:1/-1}body.driving #speed{grid-column:1;grid-row:2;font-size:clamp(48px,20dvh,110px)}body.driving #speedUnit{grid-column:1;grid-row:3}body.driving #tiles{grid-column:2;grid-row:2/4;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));margin:0}body.driving #live .row{grid-column:1/-1}body.driving #msg{display:none}body.driving #live .tile strong{font-size:clamp(11px,3.8dvh,19px)}}
 nav button[aria-current="page"]{background:#b91c1c;border-color:#ef4444;color:white;font-weight:700}#buildTag{position:fixed;right:8px;top:4px;font-size:10px;color:#aab7c5;z-index:1000;pointer-events:none}#streetMap{position:relative;isolation:isolate;overflow:hidden;z-index:0;contain:paint;width:100%;height:300px;max-width:100%;touch-action:none}nav{z-index:1200}#buildTag{z-index:1300}.apex-car-icon{background:transparent;border:0}.apex-car-icon svg{display:block;width:36px;height:36px;filter:drop-shadow(0 1px 3px #000)}#mapLegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#bac6d3;margin:6px 0}#streetMap[hidden],#map[hidden]{display:none!important} .setupGrid,.channelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setupGrid label{margin:0;min-width:0;font-size:14px}.setupGrid select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:48px;padding:8px;font-size:16px}.channelGrid label{margin:0;display:flex;align-items:center;gap:6px;background:#1c2530;padding:9px;border-radius:8px;font-size:13px}.channelGrid input{accent-color:#55d9a1}.channelPlot{margin:8px 0}.channelPlot canvas{display:block;touch-action:pan-y}.channelPlot small{display:block;margin:4px 0}.row>button:not(.primary){flex:1;min-width:0}#analysis .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#analysis .row button{font-size:13px;padding:10px 4px;min-height:48px}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;box-sizing:border-box}nav button{min-width:0;width:100%;padding:10px 2px;font-size:clamp(10px,2.8vw,14px)}#history{max-width:100%}#graph[hidden]{display:none}#replayDock{position:fixed;left:0;right:0;bottom:var(--nav-height,64px);z-index:1199;background:#10151c;border-top:1px solid #526174;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px;box-sizing:border-box}#replayDock[hidden]{display:none}#replayDock input{width:100%;min-width:0;margin:0;accent-color:#55d9a1}#replayDock span{font-size:12px;font-variant-numeric:tabular-nums}#replayDock button{white-space:nowrap;min-height:44px}body.replay-open{padding-bottom:calc(var(--nav-height,64px) + 90px)}#playback{display:none!important}summary{cursor:pointer;padding:12px 0;color:#55d9a1;font-weight:bold}#quickSummary{font-size:16px;line-height:1.5}#readiness{margin-top:10px}#presets button{min-width:0}#weatherEnabled,#weatherProvider{width:100%}#garage> .garageActions{margin-inline:14px}#garage .garageActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}#garage .garageActions>select,#garage .garageActions>button{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:10px 6px;font-size:clamp(12px,3.6vw,16px)}#garage .garageActions>button{justify-self:end}#garage #lockBaseline{display:block;width:100%;box-sizing:border-box;margin-top:10px;background:#b91c1c;border-color:#ef4444;color:#fff;font-weight:700}
 :root{--control-gap:10px;--control-radius:8px;--control-height:48px}
@@ -249,7 +249,7 @@ body.driving #driveCluster #clusterContent .tile.dual43[data-stack43=true]{grid-
 #protection56 #interval56{width:auto;min-width:64px;margin:0;flex:none;}
 #protection56 label:not(.backupInterval58),#updates57 label{display:flex;align-items:center;gap:8px;}
 #protection56 input[type=checkbox],#updates57 input[type=checkbox]{flex:none;margin:0;}
-</style><header><h1>APEX <small style="font-size:12px">154</small></h1></header><span id="buildTag">APEX 154</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</style><header><h1>APEX <small style="font-size:12px">155</small></h1></header><span id="buildTag">APEX 155</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
 // SECTION 01: DOM helpers, telemetry state, GPS sampling and display.
 function timeout35(){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(15000);const c=new AbortController();setTimeout(()=>c.abort(),15000);return c.signal;}
 const $=id=>document.getElementById(id);let resumeGap74=false;let samples=[],watch=null,current=null,isDemo=false;let unit='MPH';try{unit=localStorage.getItem('apexUnit')||unit}catch{}$('unit').value=unit;const fmt=(v,d=1)=>Number.isFinite(v)?((Math.abs(v)<0.5*10**(-d)?0:v).toFixed(d)):'—';const sp=v=>Number.isFinite(v)?v*(unit==='MPH'?2.236936:unit==='M/S'?1:unit==='KNOTS'?1.943844:3.6):null;const tile=(n,v)=>`<div class="tile"><small>${n}</small><strong>${v}</strong></div>`;function show(s){$('speed').textContent=fmt(sp(s?.speed),0);$('speedUnit').textContent=unit;$('tiles').innerHTML=tile('Acceleration',fmt(s?.accel,2)+' g')+tile('Heading',fmt(s?.heading,0)+'°')+tile('Latitude',fmt(s?.lat,5))+tile('Longitude',fmt(s?.lon,5))+tile('GPS accuracy',fmt(s?.accuracy,0)+' m')+tile('RPM','—')+tile('Pitch / roll',fmt(s?.pitch,0)+'° / '+fmt(s?.roll,0)+'°')+tile('Vibration RMS',fmt(s?.vibration,2)+' g')+tile('Sound RMS',fmt(s?.sound,1)+' dBFS')+tile('Weather',weatherLabel(s))};function append(p){const c=p.coords;let s={t:p.timestamp,lat:c.latitude,lon:c.longitude,speed:c.speed,heading:c.heading,accuracy:c.accuracy,altitude:c.altitude,accel:null};const gap=resumeGap74;resumeGap74=false;if(gap)s.gapBefore74=true;correctGPS(s,gap?null:samples.at(-1));let prev=gap?null:samples.at(-1);if(prev&&s.t-prev.t<=3000&&Number.isFinite(prev.speed)&&Number.isFinite(s.speed)&&s.t>prev.t)s.accel=(s.speed-prev.speed)/((s.t-prev.t)/1000)/9.80665;Object.assign(s, sensorSnapshot());s.weather=weatherFor(s);power53(s,prev);samples.push(s);current=s;autoZero56(s);show(s);requestWeather(s);$('status').textContent='Recording · '+samples.length+' GPS samples';}function save(){if(!recording)put56('legacy73',{samples,isDemo}).catch(e=>storageNotice73('Session save failed: '+e.message));}$('start').onclick=()=>{if(!navigator.geolocation||!isSecureContext){$('msg').textContent='GPS requires a secure HTTPS page and supported browser.';return}samples=[];isDemo=false;current=null;show(null);$('start').disabled=true;$('demo').disabled=true;$('stop').disabled=false;$('status').textContent='Waiting for GPS';watch=navigator.geolocation.watchPosition(append,e=>{$('msg').textContent='GPS: '+e.message;if(e.code===1)$('stop').click();else resumeGap74=true;},{enableHighAccuracy:true,maximumAge:0,timeout:20000})};function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('start').disabled=false;$('demo').disabled=false;$('stop').disabled=true;$('status').textContent='Stopped · '+samples.length+' samples';save();render()};$('stop').onclick=stop;$('demo').onclick=()=>{isDemo=true;samples=Array.from({length:61},(_,i)=>({t:1700000000000+i*1000,lat:30.7+.003*Math.sin(i/60*2*Math.PI),lon:-88.1+.004*Math.cos(i/60*2*Math.PI),speed:20+8*Math.sin(i/5),heading:(i*6)%360,accuracy:null,accel:i?8*(Math.sin(i/5)-Math.sin((i-1)/5))/9.80665:null}));current=samples.at(-1);show(current);$('status').textContent='SIMULATED SESSION';save();tab('analysis')};function tab(id){document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});for(let x of ['live','route','race','analysis','garage','vehicle'])$(x).hidden=x!==id;if(id==='analysis')render();if(id==='garage')garage();if(id==='live'&&document.body.classList.contains('driving'))window.scrollTo(0,0)};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));$('unit').onchange=()=>{unit=$('unit').value;try{localStorage.setItem('apexUnit',unit)}catch{}show(current);render()};function plot(id,xy,idx){let c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.strokeStyle='#55d9a1';ctx.lineWidth=3;ctx.beginPath();let active=false;xy.forEach(p=>{if(!p){active=false;return}if(active)ctx.lineTo(...p);else ctx.moveTo(...p);active=true});ctx.stroke();if(id==='graph'){let x=30+idx/Math.max(1,samples.length-1)*(c.width-60);ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke()}if(xy[idx]){ctx.fillStyle='white';ctx.beginPath();ctx.arc(...xy[idx],7,0,Math.PI*2);ctx.fill()}}function routeXY(){if(!samples.length)return [];let a=samples[0],cos=Math.cos(a.lat*Math.PI/180),pts=samples.map(s=>[(s.lon-a.lon)*111195*cos,(s.lat-a.lat)*111195]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys),scale=Math.min(640/Math.max(50,maxX-minX),220/Math.max(50,maxY-minY));return pts.map(p=>[350+(p[0]-(minX+maxX)/2)*scale,140-(p[1]-(minY+maxY)/2)*scale])}function render(){let n=samples.length;$('cursor').max=Math.max(0,n-1);let i=Math.min(+ $('cursor').value,Math.max(0,n-1));let s=samples[i];$('summary').textContent=(isDemo?'SIMULATED · ':'GPS · ')+n+' samples · '+(s?new Date(s.t).toLocaleTimeString():'No session');if(!n){plot('map',[],0);plot('graph',[],0);$('replay').innerHTML='';return}plot('map',routeXY(),i);let key=$('channel').value, val=s=>key==='speed'?sp(s.speed):s[key],lo=Infinity,hi=-Infinity;for(const s of samples){let v=val(s);if(Number.isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}plot('graph',samples.map((s,j)=>Number.isFinite(val(s))?[30+j/Math.max(1,n-1)*640,210-(val(s)-lo)/(hi-lo||1)*180]:null),i);$('replay').innerHTML=tile('Speed',fmt(sp(s.speed),0)+' '+unit)+tile('Elapsed',fmt((s.t-samples[0].t)/1000,0)+' s')+tile('Latitude',fmt(s.lat,5))+tile('Longitude',fmt(s.lon,5))+tile('Acceleration',fmt(s.accel,2)+' g')+tile('Vibration RMS',fmt(s.vibration,2)+' g')+tile('Sound RMS',fmt(s.sound,1)+' dBFS')+tile('Pitch / roll',fmt(s.pitch,0)+'° / '+fmt(s.roll,0)+'°')+tile('Weather',weatherLabel(s))+tile('Weather source',esc(s.weather?.source||'Unavailable'))+tile('Wind',fmt(s.weather?.wind,1)+' km/h')+tile('Humidity',fmt(s.weather?.humidity,0)+' %')+tile('Pressure',fmt(s.weather?.pressure,1)+' hPa')};$('cursor').oninput=render;$('map').onclick=e=>{if(!samples.length)return;let r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*700,y=(e.clientY-r.top)/r.height*280;let best=Infinity,k=0;routeXY().forEach((p,i)=>{let d=(p[0]-x)**2+(p[1]-y)**2;if(d<best){best=d;k=i}});$('cursor').value=k;render()};$('graph').onclick=e=>{let r=e.target.getBoundingClientRect();$('cursor').value=Math.max(0,Math.min(samples.length-1,Math.round(((e.clientX-r.left)/r.width*700-30)/640*(samples.length-1))));render()};$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:2,isDemo,samples,metadata,events,motionLog,soundLog},null,2)],{type:'application/json'}));a.download='APEX-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};try{let s=JSON.parse(localStorage.getItem('apexSession'));if(s&&Array.isArray(s.samples)){samples=s.samples;isDemo=s.isDemo;current=samples.at(-1);$('status').textContent=isDemo?'SIMULATED SESSION':'Saved session'}}catch{}show(current);
@@ -5658,6 +5658,14 @@ body.driving #driveCluster #clusterContent.mode90[data-tiles="0"]:has(.tap90) {
 .pick154grid small{opacity:.75}
 .pick154count{text-align:center;font-size:1.1em;margin:14px 0 8px}
 .pick154cancel{width:100%}
+/* 155: grouped graph channels, focused event, STOP clear of the screen edge */
+#channels .chg155{grid-column:1/-1;margin:10px 0 2px;font-size:.9em;letter-spacing:.04em;text-transform:uppercase;opacity:.8}
+#events .on155{outline:2px solid #ef4444}
+#events .full155{border-color:#55d9a1}
+#clusterControls{margin-bottom:12px}
+#clusterControls button{touch-action:manipulation}
+#clusterStop{min-height:52px!important;height:52px!important;font-weight:800}
+#replay,.panel:has(#replayG46){display:none!important}
 </style>
 <script>
 // ============================================================
@@ -7446,7 +7454,7 @@ function heroHTML90(h, mode) {
     return `<div class="h90 incline90" data-hero="incline"><div class="inc90" data-warn="pitch"><small>PITCH</small><svg viewBox="0 0 100 70"><path d="M0 62 H100" stroke="#55595f" stroke-dasharray="4 3"/><g data-rot="pitch">${car}</g></svg><b data-v="pitch">—</b></div><div class="inc90" data-warn="roll"><small>ROLL</small><svg viewBox="0 0 100 70"><path d="M0 62 H100" stroke="#55595f" stroke-dasharray="4 3"/><g data-rot="roll">${rear}</g></svg><b data-v="roll">—</b></div><div class="sub90" data-v="inclineLine">—</div></div>`;
   }
   if (h === "gmeter")
-    return `<div class="h90 gm90" data-hero="gmeter"><svg viewBox="0 0 200 200"><g fill="none" stroke="#55595f">${[25, 50, 75, 95].map((r) => `<circle cx="100" cy="100" r="${r}"/>`).join("")}<path d="M5 100H195M100 5V195"/></g><g fill="#9da3ad" font-size="11" text-anchor="middle"><text x="100" y="16">ACCEL</text><text x="100" y="194">BRAKE</text><text x="14" y="96">L</text><text x="186" y="96">R</text><text x="128" y="96">0.5</text><text x="172" y="96">1.0</text></g><circle data-dot r="8" cx="100" cy="100" fill="#ef4444"/></svg><div class="sub90"><span data-v="latG">—</span> · <span data-v="longG">—</span> · <b data-v="gForce">—</b></div></div>`;
+    return `<div class="h90 gm90" data-hero="gmeter"><svg viewBox="0 0 200 200"><g fill="none" stroke="#55595f">${[25, 50, 75, 95].map((r) => `<circle cx="100" cy="100" r="${r}"/>`).join("")}<path d="M5 100H195M100 5V195"/></g><g fill="#9da3ad" font-size="11" text-anchor="middle"><text x="100" y="16">BRAKE</text><text x="100" y="194">ACCEL</text><text x="8" y="88" text-anchor="start" font-size="9">R TURN</text><text x="192" y="88" text-anchor="end" font-size="9">L TURN</text><text x="128" y="96">0.5</text><text x="172" y="96">1.0</text></g><circle data-dot r="8" cx="100" cy="100" fill="#ef4444"/></svg><div class="sub90"><span data-v="latG">—</span> · <span data-v="longG">—</span> · <b data-v="gForce">—</b></div></div>`;
   if (h === "marine")
     return `<div class="h90 marine90" data-hero="marine"><svg viewBox="0 0 200 200"><g data-rot="compass"><circle cx="100" cy="100" r="92" fill="none" stroke="#55595f" stroke-width="3"/>${Array.from({ length: 36 }, (_, i) => `<path d="M100 10V${i % 9 === 0 ? 26 : 18}" stroke="#9da3ad" stroke-width="${i % 9 === 0 ? 3 : 1}" transform="rotate(${i * 10} 100 100)"/>`).join("")}${["N", "E", "S", "W"].map((t, i) => `<text x="100" y="40" fill="${i ? "#f4f4f5" : "#ef4444"}" font-size="18" font-weight="700" text-anchor="middle" transform="rotate(${i * 90} 100 100)">${t}</text>`).join("")}</g><path d="M100 4L92 20H108Z" fill="#55d9a1"/></svg><div class="spd90 over90"><b data-v="speed">—</b><small>${esc(unit)}</small><em data-v="heading">—</em></div></div>`;
   return `<div class="h90 engine90" data-hero="engine">${["rpm", "coolant", "boost", "voltage"].map((k) => `<div class="cell90"><small>${M90[k].n}</small><b data-v="${k}">—</b></div>`).join("")}</div>`;
@@ -7586,8 +7594,10 @@ function update90(root, c, cfg) {
     const x = fin90(c.s?.lateral46) ? c.s.lateral46 / G90 : 0,
       y = fin90(c.s?.longitudinal46) ? c.s.longitudinal46 / G90 : 0,
       sc = 90 / 1.0;
-    d.setAttribute("cx", (100 + clamp90(x, -1.05, 1.05) * sc).toFixed(1));
-    d.setAttribute("cy", (100 - clamp90(y, -1.05, 1.05) * sc).toFixed(1));
+    // The dot moves like a ball in a bowl: it goes where you are pushed (forward when braking,
+    // back when accelerating, to the outside of a turn).
+    d.setAttribute("cx", (100 - clamp90(x, -1.05, 1.05) * sc).toFixed(1));
+    d.setAttribute("cy", (100 + clamp90(y, -1.05, 1.05) * sc).toFixed(1));
   }
   for (const e of root.querySelectorAll('[data-v="delta"],[data-v="raceB"]')) {
     const t = e.textContent,
@@ -8845,7 +8855,7 @@ function dnaInputs90(sess, mode) {
     movingS.length && lim.length / movingS.length >= 0.2
       ? lim.filter((s) => s.speed > s.road90.limit + 2.235).length / lim.length
       : null;
-  x.limitCoverage = movingS.length ? lim.length / movingS.length : 0;
+  x.limitCoverage = LIM154 && movingS.length ? lim.length / movingS.length : 0;
   const vib = sm.filter((s) => s.speed > 2 && fin90(s.vibration)).map((s) => s.vibration);
   x.vibMs2 = vib.length > 20 ? mean90(vib) * G90 : null;
   x.vib95 = vib.length > 20 ? pct90(vib, 0.95) : null;
@@ -15860,6 +15870,9 @@ const CLASS106 = {
   "Off-road": "Trailblazer",
   Marine: "Captain",
 };
+// Free map speed limits proved unreliable (wrong posted limits hurt scores), so they are shown
+// but never scored. Acceleration and braking rates carry the driving score instead.
+const LIM154 = false;
 const STATS106 = [
   ["ACC", "Acceleration"],
   ["BRK", "Braking"],
@@ -16091,7 +16104,7 @@ function report106(list, md) {
   out.limitCov = movT ? limT / movT : 0;
   out.over10 = 0;
   out.over20 = 0;
-  if (out.limitCov >= 0.2 && !PERF106.includes(md?.mode)) {
+  if (LIM154 && out.limitCov >= 0.2 && !PERF106.includes(md?.mode)) {
     for (const [a, b] of spans((i) => lims[i] != null && (pts[i].speed - lims[i]) * MPH106 >= 10)) {
       let d = 0,
         p = a;
@@ -16198,7 +16211,7 @@ function stats106(r, mode) {
     SMO: decay(r.hb + r.fs + r.harsh, 0.35),
     CON: cl106(((steadyPct - 0.45) / (0.95 - 0.45)) * 100, 0, 100),
     DSC:
-      perf || r.limitCov < 0.2
+      perf || (LIM154 && r.limitCov < 0.2)
         ? null
         : cl106(100 - (r.over10 + 2 * r.over20) / 6 - (r.night ? 10 : 0), 0, 100),
   };
@@ -16253,7 +16266,7 @@ async function buildCareer106() {
       .filter((s) => s.metadata?.id && s.metadata?.start)
       .sort((a, b) => a.metadata.start - b.metadata.start);
     const c = cache106();
-    const C = Object.fromEntries(STATS106.map(([k]) => [k, 10])),
+    const C = Object.fromEntries(STATS106.map(([k]) => [k, 100])),
       by = {},
       sk = {};
     let xp = 0;
@@ -16276,10 +16289,11 @@ async function buildCareer106() {
         for (const [k] of STATS106) {
           const d = v.S?.[k];
           if (!Number.isFinite(d)) continue;
-          // Good drives add up to +5, poor drives take off up to −5. No upper limit; floor of 1.
+          // Stats run on a 1000 scale (★ every 1000). Good drives add up to +50, poor drives take off
+          // up to −50. No upper limit; floor of 10.
           const f = Math.min(1, (v.mov || 0) / 1200),
-            x = Math.round((d >= 50 ? cl106((d - 50) / 10, 0, 5) : -cl106((50 - d) / 10, 0, 5)) * f);
-          C[k] = Math.max(1, C[k] + x);
+            x = Math.round((d >= 50 ? cl106((d - 50) / 10, 0, 5) : -cl106((50 - d) / 10, 0, 5)) * f * 10);
+          C[k] = Math.max(10, C[k] + x);
           ch[k] = x;
         }
       const gx = xpFor106(v);
@@ -16303,7 +16317,7 @@ async function buildCareer106() {
   }
 }
 const driverAvg106 = (C) =>
-  Math.min(100, Math.round(STATS106.reduce((a, [k]) => a + C[k], 0) / STATS106.length));
+  Math.min(100, Math.round(STATS106.reduce((a, [k]) => a + C[k], 0) / STATS106.length / 10));
 
 // ---------- Strip ----------
 function strip106() {
@@ -16362,17 +16376,17 @@ function paint106() {
     C = car?.C;
   el.dataset.open = String(open106);
   el.dataset.f = filt106;
-  const head = `<button type="button" class="head106" aria-expanded="${open106}"><span class="rank106" data-r="${rank.replace("+", "p")}">${rank}</span><span class="hl106"><b>${esc(CLASS106[mode] || mode)} · LV ${lv.lv}</b><small>This drive ${rank} · ${(r.dist / 1609.34).toFixed(1)} mi · ${r.events.length} events${me ? (me.skipped ? " · no XP (no movement captured)" : " · +" + me.xp + " XP") : ""}</small></span><span class="chev106">${open106 ? "▴" : "▾"}</span></button>`;
+  const head = `<button type="button" class="head106" aria-expanded="${open106}"><span class="rank106" data-r="${rank.replace("+", "p")}">${rank}</span><span class="hl106"><b>${esc(CLASS106[mode] || mode)} · LV ${lv.lv}</b><small>This drive ${rank} · ${(r.dist / 1609.34).toFixed(1)} mi · ${r.events.length} events${me ? (me.skipped ? " · no XP (no movement captured)" : " · +" + xpTxt154(me.xp) + " XP") : ""}</small></span><span class="chev106">${open106 ? "▴" : "▾"}</span></button>`;
   if (!open106) {
     el.innerHTML = head;
     wire106(el);
     return;
   }
   const bars = STATS106.map(([k, n]) => {
-    const cv = C?.[k] ?? 10,
+    const cv = C?.[k] ?? 100,
       dv = st.S[k],
       dl = me?.ch?.[k];
-    return `<div class="stat106${dv == null ? " off106" : ""}"><b>${k}</b><span>${n} <small>${dv == null ? "· track modes only" : "· " + grade106(dv)}</small></span><i><s style="width:${cv % 100 || 100}%"></s></i><em>${cv >= 100 ? `<span class="star106">★${Math.floor(cv / 100)}</span> ` : ""}${cv}</em><u class="${dl > 0 ? "up106" : dl < 0 ? "dn106" : ""}">${dl == null ? "" : d106(dl)}</u></div>`;
+    return `<div class="stat106${dv == null ? " off106" : ""}"><b>${k}</b><span>${n} <small>${dv == null ? "· track modes only" : "· " + grade106(dv)}</small></span><i><s style="width:${(cv % 1000) / 10 || 100}%"></s></i><em>${cv >= 1000 ? `<span class="star106">★${Math.floor(cv / 1000)}</span> ` : ""}${cv}</em><u class="${dl > 0 ? "up106" : dl < 0 ? "dn106" : ""}">${dl == null ? "" : d106(dl)}</u></div>`;
   }).join("");
   const drank = C ? grade106(driverAvg106(C)) : "—",
     pct = Math.round(((lv.xp - lv.from) / Math.max(1, lv.to - lv.from)) * 100);
@@ -16396,7 +16410,10 @@ function paint106() {
   if (r.fs) flags.push([1, `${r.fs} fast start${r.fs > 1 ? "s" : ""} (9 mph/s or more).`, "Launch"]);
   if (r.harsh) flags.push([1, `${r.harsh} harsh turn${r.harsh > 1 ? "s" : ""} (0.47 g or more).`, "Turn"]);
   if (!st.perf) {
-    if (r.limitCov >= 0.2) {
+    if (!LIM154) {
+      flags.push([0, "Speed limits aren't scored: free map data is often wrong. Acceleration and braking rates are scored instead.", "All"]);
+      if (r.fast80 >= 5) flags.push([0, `${Math.round(r.fast80)} s at 80 mph or more (not scored).`, "Alerts"]);
+    } else if (r.limitCov >= 0.2) {
       const o = Math.round(r.over10 + r.over20);
       if (o >= 5)
         flags.push([
@@ -16444,7 +16461,7 @@ function paint106() {
   el.innerHTML =
     head +
     `<div class="body106">
-  <div class="card106"><div class="cardHead106"><button type="button" class="pic106" aria-label="Driver photo">${photo106() ? `<img src="${photo106()}" alt="">` : "<span>+ Photo</span>"}</button><div class="who106"><b>Driver · LV ${lv.lv}</b><small>${esc(CLASS106[mode] || mode)} · ${car ? car.n + " logs" : "counting logs…"}</small><div class="xp106"><s style="width:${pct}%"></s></div><small>${lv.xp.toLocaleString()} / ${lv.to.toLocaleString()} XP${me ? " · this log +" + me.xp : ""}</small></div><span class="rank106 big106" data-r="${drank.replace("+", "p")}" title="Driver rank">${drank}</span></div>${bars}</div>
+  <div class="card106"><div class="cardHead106"><button type="button" class="pic106" aria-label="Driver photo">${photo106() ? `<img src="${photo106()}" alt="">` : "<span>+ Photo</span>"}</button><div class="who106"><b>Driver · LV ${lv.lv}</b><small>${esc(CLASS106[mode] || mode)} · ${car ? car.n + " logs" : "counting logs…"}</small><div class="xp106"><s style="width:${pct}%"></s></div><small>${xpTxt154(lv.xp)} / ${xpTxt154(lv.to)} XP${me ? " · this log +" + xpTxt154(me.xp) : ""}</small></div><span class="rank106 big106" data-r="${drank.replace("+", "p")}" title="Driver rank">${drank}</span></div>${bars}</div>
   ${skillsHTML106(car)}
   <div class="tiles106">${tiles.map(([a, b]) => `<div><small>${a}</small><b>${b}</b></div>`).join("")}</div>
   ${flags.length ? `<div class="flags106">${flags.map(([s, t, k]) => `<button type="button" class="flag106 ${s ? "warn106" : ""}" data-k="${k}">${esc(t)}</button>`).join("")}</div>` : ""}
@@ -16513,7 +16530,7 @@ async function shareCard106() {
     md = metadata,
     car = career106;
   if (!r || !md) return;
-  const C = car?.C || Object.fromEntries(STATS106.map(([k]) => [k, 10])),
+  const C = car?.C || Object.fromEntries(STATS106.map(([k]) => [k, 100])),
     me = car?.by?.[md.id],
     lv = lvFor106(car?.xp || 0),
     drank = grade106(driverAvg106(C)),
@@ -16597,7 +16614,7 @@ async function shareCard106() {
   g.fillRect(300, 310, 400 * cl106((lv.xp - lv.from) / Math.max(1, lv.to - lv.from), 0, 1), 18);
   g.fillStyle = "#a9adb5";
   g.font = `500 26px ${F}`;
-  g.fillText(`${lv.xp.toLocaleString()} / ${lv.to.toLocaleString()} XP`, 300, 365);
+  g.fillText(`${xpTxt154(lv.xp)} / ${xpTxt154(lv.to)} XP`, 300, 365);
   const eqS = equipped106(car);
   let sx = 80;
   g.font = `600 26px ${F}`;
@@ -16633,16 +16650,16 @@ async function shareCard106() {
     gr.addColorStop(0, "#3b82f6");
     gr.addColorStop(1, "#55d9a1");
     g.fillStyle = gr;
-    g.fillRect(210, y + 20, 470 * ((v % 100 || 100) / 100), 22);
+    g.fillRect(210, y + 20, 470 * ((v % 1000 || 1000) / 1000), 22);
     g.fillStyle = "#e9ecef";
     g.font = `800 44px ${F}`;
     g.textAlign = "right";
     g.fillText(String(v), 900, y + 38);
-    if (v >= 100) {
+    if (v >= 1000) {
       const w = g.measureText(String(v)).width;
       g.fillStyle = "#e3b341";
       g.font = `800 32px ${F}`;
-      g.fillText(`★${Math.floor(v / 100)}`, 900 - w - 12, y + 36);
+      g.fillText(`★${Math.floor(v / 1000)}`, 900 - w - 12, y + 36);
     }
     if (dl) {
       g.fillStyle = dl > 0 ? "#3fb950" : "#f85149";
@@ -16668,7 +16685,7 @@ async function shareCard106() {
     300,
     y + 180,
   );
-  if (me) g.fillText(`+${me.xp} XP`, 300, y + 222);
+  if (me) g.fillText(`+${xpTxt154(me.xp)} XP`, 300, y + 222);
   if (vp) clipImg(vp, W - 110 - 230, y + 40, 230, 170, 18);
   g.fillStyle = "#7d838c";
   g.font = `500 24px ${F}`;
@@ -16942,6 +16959,12 @@ function place108() {
     m = $("ana97"),
     r = $("recs103");
   if (!a || !m || !r) return;
+  // Telemetry: the map sits under the graph channel picker and event buttons (155).
+  const ev = $("events");
+  if (ev && view97() === "Telemetry") {
+    if (ev.nextElementSibling !== m) ev.after(m);
+    return;
+  }
   if (r.nextElementSibling !== m) r.after(m);
   const st = $("strip106");
   if (st && m.nextElementSibling !== st) m.after(st);
@@ -16952,7 +16975,10 @@ function pinMap108() {
     dock = $("compact41"),
     a = $("analysis");
   if (!map || !dock) return;
-  const on = !a.hidden && !dock.hidden;
+  // The map floats under the top bar only once you've scrolled past where it sits (155), so the
+  // channel picker above it is never covered.
+  const nat = (pin108 ? pin108.ph : map).getBoundingClientRect(),
+    on = !a.hidden && !dock.hidden && nat.top < dock.getBoundingClientRect().bottom;
   if (on) {
     if (!pin108) {
       const h = map.offsetHeight;
@@ -17012,7 +17038,7 @@ render = function () {
 // (0.47 g; 0.40 g for tall vehicles), FMVSS 135 (230 ft from 62 mph is the legal braking floor),
 // ISO 2631-1 ride comfort bands, MUTCD grades. Class benchmarks are typical road-test figures.
 // ============================================================
-const V108 = 2;
+const V108 = 3;
 const RANKS108 = [
   [97, "SSS"],
   [93, "SS"],
@@ -17294,8 +17320,10 @@ function road108(list, md, r) {
     if (h < 5 && pts[i].speed > 2.2) r.nightMin += cl106((pts[i].t - pts[i - 1].t) / 1000, 0, 3) / 60;
   }
   // Phone handling (touching APEX above 10 mph).
-  r.touches = (md?.touch108 || []).length;
-  for (const t of md?.touch108 || []) danger.push({ pen: 5, why: "Touched APEX while moving", t });
+  // Touches within 2 s of each other are one tap (older builds could log a tap twice).
+  const tl = (md?.touch108 || []).filter((t, i, a) => !i || t - a[i - 1] >= 2000);
+  r.touches = tl.length;
+  for (const t of tl) danger.push({ pen: 5, why: "Touched APEX while moving", t });
   // Smoothness: firm inputs (≥0.25 g held ~0.5 s) per 10 minutes moving.
   const motion = motionFor108(md);
   let firm = 0,
@@ -17372,7 +17400,7 @@ function cats108(r, md, list) {
         ? null
         : cl106(((r.cruiseHeld - 0.5) / (0.9 - 0.5)) * 100, 0, 100);
   const dsc = cl106(
-    100 - (r.over10 + 2 * r.over20) / 6 - Math.min(20, r.nightMin) - 5 * (r.touches || 0),
+    100 - (LIM154 && r.limitCov >= 0.2 ? (r.over10 + 2 * r.over20) / 6 : 0) - Math.min(20, r.nightMin) - 5 * (r.touches || 0),
     0,
     100,
   );
@@ -17386,10 +17414,12 @@ function cats108(r, md, list) {
       "DSC",
       "Discipline",
       25,
-      r.limitCov >= 0.2 ? dsc : null,
-      r.limitCov >= 0.2
-        ? `${Math.round(r.over10 + r.over20)} s at 10+ mph over the limit`
-        : "Limits unknown · not scored",
+      !LIM154 || r.limitCov >= 0.2 ? dsc : null,
+      !LIM154
+        ? `Phone use and late-night driving · ${r.touches || 0} screen touch${r.touches === 1 ? "" : "es"} (speed limits not scored)`
+        : r.limitCov >= 0.2
+          ? `${Math.round(r.over10 + r.over20)} s at 10+ mph over the limit`
+          : "Limits unknown · not scored",
       "DSC",
     );
     add(
@@ -17468,8 +17498,12 @@ function cats108(r, md, list) {
       "DSC",
       "Discipline",
       15,
-      r.limitCov >= 0.2 ? dsc : null,
-      r.limitCov >= 0.2 ? "Speed vs limits on mapped roads" : "No mapped roads",
+      !LIM154 || r.limitCov >= 0.2 ? dsc : null,
+      !LIM154
+        ? "Phone use and late-night driving (speed limits not scored)"
+        : r.limitCov >= 0.2
+          ? "Speed vs limits on mapped roads"
+          : "No mapped roads",
       "DSC",
     );
     add("ACC", "Throttle control", 15, decay108(r.fs, per10, 0.6), `${r.fs} fast starts`, "ACC");
@@ -17621,6 +17655,7 @@ function race108(list, md, r) {
             return null;
           }
         })() || +v?.weight;
+    // Hale formulas (crank hp, race weight incl. driver): hp ≈ W × (trap ÷ 234)³ ≈ W ÷ (ET ÷ 5.825)³.
     const pET = hp && lb ? 5.825 * Math.cbrt(lb / hp) : null,
       pTrap = hp && lb ? 234 * Math.cbrt(hp / lb) : null,
       dt = String(v?.drivetrain || "");
@@ -17635,7 +17670,7 @@ function race108(list, md, r) {
       30,
       bET && pET ? cl106(100 - (bET / pET - 1) * 400, 0, 100) : null,
       bET
-        ? `Best ¼ mile ${bET.toFixed(2)} s${air ? " (air-corrected)" : ""}${pET ? ` · predicted ${pET.toFixed(2)} s` : " · add rated horsepower in Garage for a target"}`
+        ? `Best ¼ mile ${bET.toFixed(2)} s${air ? " (air-corrected)" : ""}${pET ? ` · predicted ${pET.toFixed(2)} s` : " · add rated horsepower in Garage for a target"}${lb ? ` · about ${Math.round(lb / (bET / 5.825) ** 3)} hp from ET (est.)` : ""}`
         : "No complete ¼-mile run",
       "ACC",
     );
@@ -17662,7 +17697,7 @@ function race108(list, md, r) {
       15,
       bTr && pTrap ? cl106(100 - (1 - bTr / pTrap) * 400, 0, 100) : null,
       bTr
-        ? `Best trap ${bTr.toFixed(1)} mph${pTrap ? ` · predicted ${pTrap.toFixed(1)}` : ""}`
+        ? `Best trap ${bTr.toFixed(1)} mph${pTrap ? ` · predicted ${pTrap.toFixed(1)}` : ""}${lb ? ` · about ${Math.round(lb * (bTr / 234) ** 3)} hp from trap speed (est.)` : ""}`
         : "No trap speed",
       "ACC",
     );
@@ -18069,7 +18104,7 @@ function rank108(C, r, md, road) {
   const checks = [];
   if (short) checks.push("under 10 min and 5 mi");
   if (gapPct > 0.05) checks.push(`${Math.round(gapPct * 100)}% missing GPS`);
-  if (road && r.limitCov < 0.8) checks.push(`speed limits mapped for ${Math.round(r.limitCov * 100)}%`);
+  if (LIM154 && road && r.limitCov < 0.8) checks.push(`speed limits mapped for ${Math.round(r.limitCov * 100)}%`);
   if (checks.length && RORDER108.indexOf(rank) > RORDER108.indexOf("S")) {
     rank = "S";
     caps.push("Top ranks need a full, well-measured drive: " + checks.join(", "));
@@ -18255,7 +18290,10 @@ document.addEventListener(
     const s = samples?.at?.(-1);
     if (!s || !(s.speed > 4.47) || Date.now() - s.t > 3000) return;
     if (e.target.closest?.(".ask107,#clusterStop,#stop")) return;
-    (metadata.touch108 ??= []).push(Date.now());
+    // One tap can fire twice; touches within 2 s count once.
+    const tl = metadata.touch108 ??= [];
+    if (Date.now() - (tl.at(-1) || 0) < 2000) return;
+    tl.push(Date.now());
   },
   true,
 );
@@ -26152,6 +26190,311 @@ every(1000, "studio", () => {
   const b = $("previewBtn149");
   if (b && b.onclick !== openPick154) b.onclick = openPick154;
 });
+// ============================================================
+// SECTION 155: Analysis tidy-up (grouped channels, event focus, map placement), XP number styles,
+// speed limits out of scoring, and a STOP button that responds at once.
+// ============================================================
+
+// Speed limits are out of scoring: see LIM154 at the top of h_106.js.
+
+// ---------- XP number style (Settings) ----------
+const XPSTYLE155 = { standard: "Standard (15,400)", short: "Short (15.4K, 2.1M)", sci: "Scientific (1.54e4)" };
+const SUFFIX155 = ["", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp"];
+function xpTxt154(n) {
+  if (!fin90(n)) return "—";
+  const st = read("apexXpStyle155", "standard"),
+    a = Math.abs(n);
+  if (st === "standard" || a < 1000) return Math.round(n).toLocaleString();
+  const e = Math.floor(Math.log10(a));
+  if (st === "short" && e < SUFFIX155.length * 3) {
+    const k = Math.floor(e / 3),
+      v = n / 10 ** (k * 3);
+    return (Math.abs(v) >= 100 ? v.toFixed(0) : v.toFixed(1).replace(/\.0$/, "")) + SUFFIX155[k];
+  }
+  return (n / 10 ** e).toFixed(2).replace(/\.?0+$/, "") + "e" + e;
+}
+(function mountXpStyle155() {
+  const u = $("unit")?.closest("label");
+  if (!u || $("xpStyle155")) return;
+  const l = document.createElement("label");
+  l.innerHTML = `XP numbers<select id="xpStyle155">${Object.entries(XPSTYLE155)
+    .map(([k, n]) => `<option value="${k}">${n}</option>`)
+    .join("")}</select>`;
+  u.after(l);
+  const s = $("xpStyle155");
+  s.value = read("apexXpStyle155", "standard");
+  s.onchange = () => {
+    write("apexXpStyle155", s.value);
+    try {
+      paint106?.();
+    } catch {}
+  };
+})();
+
+// ---------- Analysis: retired sections ----------
+// "Horizontal acceleration · replay" and the tile row under the graphs are no longer shown.
+for (const el of [$("replayG46")?.closest(".panel"), $("replay")]) if (el) el.style.display = "none";
+
+// ---------- Graph channels grouped by type, A–Z ----------
+const CHGROUP155 = {
+  "Acceleration & motion": ["lateral46", "longitudinal46", "gForce46", "accel", "pitch", "roll", "yawRate80", "vibration"],
+  "Engine (OBD)": ["rpm90", "throttle90", "gear90", "load90", "boost90", "volt90"],
+  Power: ["wheelHP53", "wheelTQ53", "crankHP91", "engineTQ91"],
+  "Speed & position": ["speed", "heading", "lat", "lon", "accuracy", "limit90"],
+  Sound: ["sound"],
+  Temperatures: ["coolant90", "oil90", "iat90"],
+  Weather: ["temp", "wind", "humidity", "pressure", "rain"],
+};
+function groupChannels155() {
+  const host = $("channels");
+  if (!host || host.dataset.g155 === String(host.querySelectorAll("label").length)) return;
+  const labels = [...host.querySelectorAll("label")],
+    by = {};
+  for (const l of labels) {
+    const k = l.querySelector("input")?.value,
+      g = Object.keys(CHGROUP155).find((n) => CHGROUP155[n].includes(k)) || "Other";
+    (by[g] ??= []).push(l);
+  }
+  host.textContent = "";
+  for (const g of Object.keys(by).sort()) {
+    const h = document.createElement("b");
+    h.className = "chg155";
+    h.textContent = g;
+    host.append(h, ...by[g].sort((a, b) => a.textContent.trim().localeCompare(b.textContent.trim())));
+  }
+  host.dataset.g155 = String(labels.length);
+}
+groupChannels155();
+// The event list is redrawn when a recording opens; keep the "Show full recording" button with it.
+if ($("events")) new MutationObserver(() => safe91(eventsBar155)).observe($("events"), { childList: true });
+
+// ---------- Event buttons focus the analysis on that event ----------
+let focus155 = null; // { a, b, i } in recording time
+let focusId155 = null,
+  full155 = null;
+function eventWindow155(e) {
+  const m = metadata || {},
+    pad = 3000;
+  let d = /^Drag run (\d+)/.exec(e.label);
+  const run = d && m.dragRuns90?.[+d[1] - 1];
+  if (run && fin90(run.start)) {
+    const secs = Math.max(0, ...Object.values(run.results || {}).filter(fin90));
+    return { a: run.start - pad, b: run.start + (secs || 30) * 1000 + pad };
+  }
+  d = /^Lap (\d+)/.exec(e.label);
+  const lap = d && m.laps90?.[+d[1] - 1];
+  if (lap && fin90(lap.start) && fin90(lap.end)) return { a: lap.start - pad, b: lap.end + pad };
+  return { a: e.t - 20000, b: e.t + 20000 };
+}
+function focusRange155() {
+  if (!samples.length) return [0, 0];
+  if (!focus155) return [0, samples.length - 1];
+  let i0 = samples.findIndex((s) => s.t >= focus155.a);
+  if (i0 < 0) i0 = samples.length - 1;
+  let i1 = i0;
+  while (i1 < samples.length - 1 && samples[i1 + 1].t <= focus155.b) i1++;
+  return [i0, i1];
+}
+function eventsBar155() {
+  const host = $("events");
+  if (!host) return;
+  if (metadata?.id !== focusId155) {
+    focus155 = null;
+    focusId155 = metadata?.id ?? null;
+  }
+  let full = full155;
+  if (!full) {
+    full = full155 = document.createElement("button");
+    full.id = "full155";
+    full.type = "button";
+    full.className = "ev109 full155";
+    full.innerHTML = "<small>Showing one event</small><b>Show full recording</b>";
+    full.onclick = () => {
+      focus155 = null;
+      render();
+    };
+  }
+  if (focus155 && full.parentNode !== host) host.prepend(full);
+  if (!focus155 && full.parentNode) full.remove();
+  for (const b of host.querySelectorAll("[data-event]")) b.classList.toggle("on155", focus155?.i === +b.dataset.event);
+}
+$("events")?.addEventListener(
+  "click",
+  (ev) => {
+    const b = ev.target.closest("[data-event]");
+    const e = b && events[+b.dataset.event];
+    if (!e) return;
+    ev.stopImmediatePropagation();
+    ev.preventDefault();
+    focus155 = { ...eventWindow155(e), i: +b.dataset.event };
+    focusId155 = metadata?.id ?? null;
+    $("cursor").value = focusRange155()[0];
+    render();
+  },
+  true,
+);
+
+// Graphs drawn for the whole recording or the focused event only.
+function drawMulti155() {
+  if ($("analysis").hidden) return;
+  const host = $("multiGraphs"),
+    keys = graphDefs.filter((d) => enabledGraphs.includes(d[0])),
+    sig = keys.map((d) => d[0]).join(",");
+  const [i0, i1] = focusRange155(),
+    cur = $("cursor");
+  if (samples.length) {
+    cur.min = i0;
+    cur.max = i1;
+    if (+cur.value < i0 || +cur.value > i1) cur.value = i0;
+  }
+  const win = samples.slice(i0, i1 + 1),
+    T0 = samples[0]?.t || 0,
+    t0 = win[0]?.t || 0,
+    span = Math.max(1, (win.at(-1)?.t || t0) - t0);
+  if (host.dataset.keys !== sig) {
+    host.dataset.keys = sig;
+    host.innerHTML = keys
+      .map(
+        ([k, n, c]) =>
+          `<div class="channelPlot"><small style="color:${c}" id="label-${k}">${n}</small><canvas width="700" height="170" id="plot-${k}" aria-label="${n} graph"></canvas></div>`,
+      )
+      .join("");
+  }
+  for (const [k] of keys) {
+    const c = $("plot-" + k);
+    c.onclick = (e) => {
+      const [a, b] = focusRange155();
+      if (!samples.length) return;
+      const r = c.getBoundingClientRect(),
+        f = Math.max(0, Math.min(1, (((e.clientX - r.left) / r.width) * 700 - 88) / 590)),
+        ta = samples[a].t,
+        t = ta + f * (samples[b].t - ta);
+      let best = a;
+      for (let i = a; i <= b; i++) if (Math.abs(samples[i].t - t) < Math.abs(samples[best].t - t)) best = i;
+      cur.value = best;
+      render();
+    };
+  }
+  const p = samples[+cur.value],
+    prec = (k) => (k === "lat" || k === "lon" ? 5 : 2);
+  for (const [k, n, color, u, val] of keys) {
+    const c = $("plot-" + k),
+      ctx = c.getContext("2d");
+    let lo = Infinity,
+      hi = -Infinity;
+    for (const s of win) {
+      const v = val(s);
+      if (Number.isFinite(v)) {
+        lo = Math.min(lo, v);
+        hi = Math.max(hi, v);
+      }
+    }
+    ctx.clearRect(0, 0, 700, 170);
+    const pv = p ? val(p) : null;
+    $("label-" + k).textContent =
+      n + " · " + (Number.isFinite(pv) ? fmt(pv, prec(k)) + " " + u() : "Unavailable at cursor");
+    ctx.font = "20px system-ui";
+    ctx.fillStyle = "#aab7c5";
+    if (!Number.isFinite(lo)) {
+      ctx.fillText(focus155 ? "No data during this event" : "No recorded data", 90, 85);
+      continue;
+    }
+    if (hi === lo) {
+      const pad = Math.max(Math.abs(lo) * 0.01, 0.01);
+      lo -= pad;
+      hi += pad;
+    }
+    const x = (s) => 88 + ((s.t - t0) / span) * 590,
+      y = (v) => 135 - ((v - lo) / (hi - lo)) * 115;
+    for (let j = 0; j < 3; j++) {
+      const v = lo + ((hi - lo) * j) / 2,
+        yy = y(v);
+      ctx.strokeStyle = "#344050";
+      ctx.beginPath();
+      ctx.moveTo(88, yy);
+      ctx.lineTo(678, yy);
+      ctx.stroke();
+      ctx.font = "15px system-ui";
+      ctx.fillText(v.toFixed(prec(k)), 3, yy + 5);
+    }
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    let on = false,
+      prevT = null;
+    for (const s of win) {
+      if (s.gapBefore74 || (prevT !== null && s.t - prevT > 3000)) on = false;
+      prevT = s.t;
+      const v = val(s);
+      if (!Number.isFinite(v)) {
+        on = false;
+        continue;
+      }
+      if (on) ctx.lineTo(x(s), y(v));
+      else ctx.moveTo(x(s), y(v));
+      on = true;
+    }
+    ctx.stroke();
+    ctx.fillStyle = "#aab7c5";
+    ctx.fillText(timeLabel(t0 - T0), 88, 160);
+    ctx.textAlign = "right";
+    ctx.fillText(timeLabel(t0 - T0 + span), 678, 160);
+    ctx.textAlign = "left";
+    if (p && p.t >= t0 && p.t <= t0 + span) {
+      ctx.strokeStyle = "white";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(x(p), 10);
+      ctx.lineTo(x(p), 140);
+      ctx.stroke();
+      if (Number.isFinite(pv)) {
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.arc(x(p), y(pv), 5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+}
+drawMulti = function () {
+  drawMulti155();
+  reportUpdate22();
+};
+
+// ---------- Map placement: see place108 (Telemetry puts it under the event buttons) ----------
+$("views34")?.addEventListener("click", () => setTimeout(() => safe91(place108), 120));
+const render155 = render;
+render = function () {
+  render155.apply(this, arguments);
+  if ($("analysis").hidden) return;
+  safe91(() => {
+    groupChannels155();
+    eventsBar155();
+    place108();
+  });
+};
+
+// ---------- STOP responds at once ----------
+// The tap shows "Saving…" straight away while the recording is saved, so it isn't tapped again.
+$("clusterStop")?.addEventListener(
+  "click",
+  (e) => {
+    const b = e.currentTarget;
+    if (!recording || b.dataset.busy155) return;
+    b.dataset.busy155 = "1";
+    b.textContent = "Saving…";
+    let n = 0;
+    const t = setInterval(() => {
+      if (recording && ++n < 150) return;
+      clearInterval(t);
+      setTimeout(() => {
+        b.textContent = "STOP";
+        delete b.dataset.busy155;
+      }, 1500);
+    }, 200);
+  },
+  true,
+);
 // ============================================================
 // Late hooks: wrap functions after every feature has added its own wrapper.
 // When a tab opens or the Garage redraws, its screen helpers run straight away, so panels appear
