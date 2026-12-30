@@ -1,5 +1,5 @@
-<!doctype html><!-- APEX 165 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
-<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 165</title><meta name="apex-build" content="165"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
+<!doctype html><!-- APEX 166 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
+<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 166</title><meta name="apex-build" content="166"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
 body.driving:has(#live:not([hidden])){padding:0;max-width:none;height:100dvh;overflow:hidden;box-sizing:border-box}body.driving:has(#live:not([hidden])) header{display:none}body.driving:has(#live:not([hidden])) main{padding:0;height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));box-sizing:border-box}body.driving #live:not([hidden]){height:100%;display:flex;flex-direction:column;padding:8px 12px;box-sizing:border-box;gap:5px}body.driving #preDrive,body.driving #start,body.driving #demo{display:none}body.driving #live .speed{flex:1;display:grid;place-items:center;min-height:0;font-size:clamp(48px,15dvh,130px);line-height:1}body.driving #live .grid{flex:3;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));margin:3px 0;gap:5px}body.driving #live .tile{padding:4px 9px;display:flex;flex-direction:column;justify-content:center;min-width:0}body.driving #live .tile small{font-size:clamp(10px,1.7dvh,15px)}body.driving #live .tile strong{font-size:clamp(13px,3dvh,25px);overflow-wrap:anywhere}body.driving #live .row{flex-wrap:nowrap;gap:8px}body.driving #stop{background:#b91c1c;border-color:#ef4444;font-weight:bold;flex:1}body.driving #mark{flex:1}body.driving #msg{font-size:11px;margin:0;line-height:1.2}body.driving #status{font-size:13px}body.driving nav{padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;box-sizing:border-box}body.driving nav button{min-width:0;padding:10px 3px;font-size:11px} @media (orientation:landscape) and (max-height:550px){body.driving #live:not([hidden]){display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto 1fr auto auto;gap:4px}body.driving #status{grid-column:1/-1}body.driving #speed{grid-column:1;grid-row:2;font-size:clamp(48px,20dvh,110px)}body.driving #speedUnit{grid-column:1;grid-row:3}body.driving #tiles{grid-column:2;grid-row:2/4;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));margin:0}body.driving #live .row{grid-column:1/-1}body.driving #msg{display:none}body.driving #live .tile strong{font-size:clamp(11px,3.8dvh,19px)}}
 nav button[aria-current="page"]{background:#b91c1c;border-color:#ef4444;color:white;font-weight:700}#buildTag{position:fixed;right:8px;top:4px;font-size:10px;color:#aab7c5;z-index:1000;pointer-events:none}#streetMap{position:relative;isolation:isolate;overflow:hidden;z-index:0;contain:paint;width:100%;height:300px;max-width:100%;touch-action:none}nav{z-index:1200}#buildTag{z-index:1300}.apex-car-icon{background:transparent;border:0}.apex-car-icon svg{display:block;width:36px;height:36px;filter:drop-shadow(0 1px 3px #000)}#mapLegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#bac6d3;margin:6px 0}#streetMap[hidden],#map[hidden]{display:none!important} .setupGrid,.channelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setupGrid label{margin:0;min-width:0;font-size:14px}.setupGrid select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:48px;padding:8px;font-size:16px}.channelGrid label{margin:0;display:flex;align-items:center;gap:6px;background:#1c2530;padding:9px;border-radius:8px;font-size:13px}.channelGrid input{accent-color:#55d9a1}.channelPlot{margin:8px 0}.channelPlot canvas{display:block;touch-action:pan-y}.channelPlot small{display:block;margin:4px 0}.row>button:not(.primary){flex:1;min-width:0}#analysis .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#analysis .row button{font-size:13px;padding:10px 4px;min-height:48px}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;box-sizing:border-box}nav button{min-width:0;width:100%;padding:10px 2px;font-size:clamp(10px,2.8vw,14px)}#history{max-width:100%}#graph[hidden]{display:none}#replayDock{position:fixed;left:0;right:0;bottom:var(--nav-height,64px);z-index:1199;background:#10151c;border-top:1px solid #526174;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px;box-sizing:border-box}#replayDock[hidden]{display:none}#replayDock input{width:100%;min-width:0;margin:0;accent-color:#55d9a1}#replayDock span{font-size:12px;font-variant-numeric:tabular-nums}#replayDock button{white-space:nowrap;min-height:44px}body.replay-open{padding-bottom:calc(var(--nav-height,64px) + 90px)}#playback{display:none!important}summary{cursor:pointer;padding:12px 0;color:#55d9a1;font-weight:bold}#quickSummary{font-size:16px;line-height:1.5}#readiness{margin-top:10px}#presets button{min-width:0}#weatherEnabled,#weatherProvider{width:100%}#garage> .garageActions{margin-inline:14px}#garage .garageActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}#garage .garageActions>select,#garage .garageActions>button{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:10px 6px;font-size:clamp(12px,3.6vw,16px)}#garage .garageActions>button{justify-self:end}#garage #lockBaseline{display:block;width:100%;box-sizing:border-box;margin-top:10px;background:#b91c1c;border-color:#ef4444;color:#fff;font-weight:700}
 :root{--control-gap:10px;--control-radius:8px;--control-height:48px}
@@ -249,7 +249,7 @@ body.driving #driveCluster #clusterContent .tile.dual43[data-stack43=true]{grid-
 #protection56 #interval56{width:auto;min-width:64px;margin:0;flex:none;}
 #protection56 label:not(.backupInterval58),#updates57 label{display:flex;align-items:center;gap:8px;}
 #protection56 input[type=checkbox],#updates57 input[type=checkbox]{flex:none;margin:0;}
-</style><header><h1>APEX <small style="font-size:12px">165</small></h1></header><span id="buildTag">APEX 165</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</style><header><h1>APEX <small style="font-size:12px">166</small></h1></header><span id="buildTag">APEX 166</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
 // SECTION 01: DOM helpers, telemetry state, GPS sampling and display.
 function timeout35(){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(15000);const c=new AbortController();setTimeout(()=>c.abort(),15000);return c.signal;}
 const $=id=>document.getElementById(id);let resumeGap74=false;let samples=[],watch=null,current=null,isDemo=false;let unit='MPH';try{unit=localStorage.getItem('apexUnit')||unit}catch{}$('unit').value=unit;const fmt=(v,d=1)=>Number.isFinite(v)?((Math.abs(v)<0.5*10**(-d)?0:v).toFixed(d)):'—';const sp=v=>Number.isFinite(v)?v*(unit==='MPH'?2.236936:unit==='M/S'?1:unit==='KNOTS'?1.943844:3.6):null;const tile=(n,v)=>`<div class="tile"><small>${n}</small><strong>${v}</strong></div>`;function show(s){$('speed').textContent=fmt(sp(s?.speed),0);$('speedUnit').textContent=unit;$('tiles').innerHTML=tile('Acceleration',fmt(s?.accel,2)+' g')+tile('Heading',fmt(s?.heading,0)+'°')+tile('Latitude',fmt(s?.lat,5))+tile('Longitude',fmt(s?.lon,5))+tile('GPS accuracy',fmt(s?.accuracy,0)+' m')+tile('RPM','—')+tile('Pitch / roll',fmt(s?.pitch,0)+'° / '+fmt(s?.roll,0)+'°')+tile('Vibration RMS',fmt(s?.vibration,2)+' g')+tile('Sound RMS',fmt(s?.sound,1)+' dBFS')+tile('Weather',weatherLabel(s))};function append(p){const c=p.coords;let s={t:p.timestamp,lat:c.latitude,lon:c.longitude,speed:c.speed,heading:c.heading,accuracy:c.accuracy,altitude:c.altitude,accel:null};const gap=resumeGap74;resumeGap74=false;if(gap)s.gapBefore74=true;correctGPS(s,gap?null:samples.at(-1));let prev=gap?null:samples.at(-1);if(prev&&s.t-prev.t<=3000&&Number.isFinite(prev.speed)&&Number.isFinite(s.speed)&&s.t>prev.t)s.accel=(s.speed-prev.speed)/((s.t-prev.t)/1000)/9.80665;Object.assign(s, sensorSnapshot());s.weather=weatherFor(s);power53(s,prev);samples.push(s);current=s;autoZero56(s);show(s);requestWeather(s);$('status').textContent='Recording · '+samples.length+' GPS samples';}function save(){if(!recording)put56('legacy73',{samples,isDemo}).catch(e=>storageNotice73('Session save failed: '+e.message));}$('start').onclick=()=>{if(!navigator.geolocation||!isSecureContext){$('msg').textContent='GPS requires a secure HTTPS page and supported browser.';return}samples=[];isDemo=false;current=null;show(null);$('start').disabled=true;$('demo').disabled=true;$('stop').disabled=false;$('status').textContent='Waiting for GPS';watch=navigator.geolocation.watchPosition(append,e=>{$('msg').textContent='GPS: '+e.message;if(e.code===1)$('stop').click();else resumeGap74=true;},{enableHighAccuracy:true,maximumAge:0,timeout:20000})};function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('start').disabled=false;$('demo').disabled=false;$('stop').disabled=true;$('status').textContent='Stopped · '+samples.length+' samples';save();render()};$('stop').onclick=stop;$('demo').onclick=()=>{isDemo=true;samples=Array.from({length:61},(_,i)=>({t:1700000000000+i*1000,lat:30.7+.003*Math.sin(i/60*2*Math.PI),lon:-88.1+.004*Math.cos(i/60*2*Math.PI),speed:20+8*Math.sin(i/5),heading:(i*6)%360,accuracy:null,accel:i?8*(Math.sin(i/5)-Math.sin((i-1)/5))/9.80665:null}));current=samples.at(-1);show(current);$('status').textContent='SIMULATED SESSION';save();tab('analysis')};function tab(id){document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});for(let x of ['live','route','race','analysis','garage','vehicle'])$(x).hidden=x!==id;if(id==='analysis')render();if(id==='garage')garage();if(id==='live'&&document.body.classList.contains('driving'))window.scrollTo(0,0)};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));$('unit').onchange=()=>{unit=$('unit').value;try{localStorage.setItem('apexUnit',unit)}catch{}show(current);render()};function plot(id,xy,idx){let c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.strokeStyle='#55d9a1';ctx.lineWidth=3;ctx.beginPath();let active=false;xy.forEach(p=>{if(!p){active=false;return}if(active)ctx.lineTo(...p);else ctx.moveTo(...p);active=true});ctx.stroke();if(id==='graph'){let x=30+idx/Math.max(1,samples.length-1)*(c.width-60);ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke()}if(xy[idx]){ctx.fillStyle='white';ctx.beginPath();ctx.arc(...xy[idx],7,0,Math.PI*2);ctx.fill()}}function routeXY(){if(!samples.length)return [];let a=samples[0],cos=Math.cos(a.lat*Math.PI/180),pts=samples.map(s=>[(s.lon-a.lon)*111195*cos,(s.lat-a.lat)*111195]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys),scale=Math.min(640/Math.max(50,maxX-minX),220/Math.max(50,maxY-minY));return pts.map(p=>[350+(p[0]-(minX+maxX)/2)*scale,140-(p[1]-(minY+maxY)/2)*scale])}function render(){let n=samples.length;$('cursor').max=Math.max(0,n-1);let i=Math.min(+ $('cursor').value,Math.max(0,n-1));let s=samples[i];$('summary').textContent=(isDemo?'SIMULATED · ':'GPS · ')+n+' samples · '+(s?new Date(s.t).toLocaleTimeString():'No session');if(!n){plot('map',[],0);plot('graph',[],0);$('replay').innerHTML='';return}plot('map',routeXY(),i);let key=$('channel').value, val=s=>key==='speed'?sp(s.speed):s[key],lo=Infinity,hi=-Infinity;for(const s of samples){let v=val(s);if(Number.isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}plot('graph',samples.map((s,j)=>Number.isFinite(val(s))?[30+j/Math.max(1,n-1)*640,210-(val(s)-lo)/(hi-lo||1)*180]:null),i);$('replay').innerHTML=tile('Speed',fmt(sp(s.speed),0)+' '+unit)+tile('Elapsed',fmt((s.t-samples[0].t)/1000,0)+' s')+tile('Latitude',fmt(s.lat,5))+tile('Longitude',fmt(s.lon,5))+tile('Acceleration',fmt(s.accel,2)+' g')+tile('Vibration RMS',fmt(s.vibration,2)+' g')+tile('Sound RMS',fmt(s.sound,1)+' dBFS')+tile('Pitch / roll',fmt(s.pitch,0)+'° / '+fmt(s.roll,0)+'°')+tile('Weather',weatherLabel(s))+tile('Weather source',esc(s.weather?.source||'Unavailable'))+tile('Wind',fmt(s.weather?.wind,1)+' km/h')+tile('Humidity',fmt(s.weather?.humidity,0)+' %')+tile('Pressure',fmt(s.weather?.pressure,1)+' hPa')};$('cursor').oninput=render;$('map').onclick=e=>{if(!samples.length)return;let r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*700,y=(e.clientY-r.top)/r.height*280;let best=Infinity,k=0;routeXY().forEach((p,i)=>{let d=(p[0]-x)**2+(p[1]-y)**2;if(d<best){best=d;k=i}});$('cursor').value=k;render()};$('graph').onclick=e=>{let r=e.target.getBoundingClientRect();$('cursor').value=Math.max(0,Math.min(samples.length-1,Math.round(((e.clientX-r.left)/r.width*700-30)/640*(samples.length-1))));render()};$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:2,isDemo,samples,metadata,events,motionLog,soundLog},null,2)],{type:'application/json'}));a.download='APEX-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};try{let s=JSON.parse(localStorage.getItem('apexSession'));if(s&&Array.isArray(s.samples)){samples=s.samples;isDemo=s.isDemo;current=samples.at(-1);$('status').textContent=isDemo?'SIMULATED SESSION':'Saved session'}}catch{}show(current);
@@ -6376,6 +6376,289 @@ body.dash160on #powerBar53{display:none!important}
 .dt160 .vv160{overflow:hidden}
 .dt160 .vv160 b{flex:0 0 auto}
 .dt160 .vv160 span{flex:0 0 auto}
+
+/* ===== 166: replicas — Primary, JDM, Race car, Retro F1 ===== */
+@font-face{font-family:"DSEG7";src:url("https://cdn.jsdelivr.net/npm/dseg@0.46.0/fonts/DSEG7-Classic/DSEG7Classic-BoldItalic.woff2") format("woff2");font-display:swap}
+.seg166 b,.seg166.big,b.seg166{font-family:"DSEG7",ui-monospace,Menlo,monospace;font-style:italic;letter-spacing:.02em}
+.seg166 [data-ghost]{position:relative}
+.seg166 [data-ghost]::before{content:attr(data-ghost);position:absolute;right:0;opacity:.12}
+.seg166 b.nd166::before,.seg166 b.nd166{opacity:.35}
+.arcbox166{position:relative;min-height:0;min-width:0}
+.sc166{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.sc166 path{fill:none}
+.sc166 .tk{stroke:#e7ecf2;stroke-width:1.5}.sc166 .tk.mj{stroke-width:2.2}
+.sc166 text{fill:#f2f5f8;font-weight:700;text-anchor:middle;font-family:system-ui,sans-serif}
+.sc166 .end{fill:#9aa4b1;text-anchor:end;font-weight:600}
+.sc166.over166 .fg,.sc166.over166 .sq.on{animation:flash162 .25s steps(1) infinite}
+.dash160 .dt160.nobar160 .bar160{display:none}
+
+/* --- Primary (main) --- */
+.st-main{background:#06080b}
+.p166h{display:flex;align-items:center;justify-content:space-between;gap:2cqmin;flex:0 0 auto;font-size:clamp(9px,2.8cqmin,15px);color:#c9d1d9;white-space:nowrap;overflow:hidden}
+.p166h [data-obd160]{color:#8b949e}.p166h [data-obd160].on160{color:#3ddc84}
+.p166pill{background:none;color:#ff453a;border:1px solid #ff453a;border-radius:4px;padding:0 .6em;font-weight:700;font-size:clamp(8px,2.4cqmin,13px);letter-spacing:.04em}
+.p166md{color:#e6edf3;letter-spacing:.06em}.p166out{color:#8b949e}
+.p166sec,.p166cap{font-size:clamp(8px,2.5cqmin,14px)!important;color:#8b949e!important;letter-spacing:.08em;font-weight:600;flex:0 0 auto;text-transform:uppercase}
+.p166clu{position:relative;flex:2.6 1 0;min-height:0}
+.p166clu .arcbox166{position:absolute;inset:0 0 18% 0}
+.sc166.k-pa .bg{stroke:#23272e}.sc166.k-pa .rz{stroke:#5a1d1d}.sc166.k-pa .fg{stroke-linecap:butt}
+.sc166.k-pa text{fill:#c9d1d9;font-weight:600}
+.p166rpm{position:absolute;left:0;bottom:2%;font-size:clamp(10px,3.2cqmin,18px);color:#8b949e}
+.p166rpm b,.pl166rpm b{color:#f0f3f6;font-size:1.35em;font-weight:800}
+.p166rpmlab{position:absolute;right:2%;top:34%;font-size:clamp(8px,2.2cqmin,12px);color:#8b949e}
+.p166gear{display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #9aa4b1;border-left-width:3px;border-right-width:3px;border-top:0;border-bottom:0;border-radius:6px;padding:0 1.4cqmin;line-height:1}
+.p166gear b{font-size:clamp(26px,11cqmin,96px);font-weight:800;color:#fff}
+.p166gear small{font-size:clamp(7px,2cqmin,11px)!important}
+.p166clu .p166gear{position:absolute;left:41%;bottom:2%;transform:translateX(-50%)}
+.p166sw{position:absolute;right:0;bottom:2%;display:flex;flex-direction:column;align-items:flex-end;line-height:1}
+.p166spd{display:flex;align-items:baseline;gap:.25em}
+.p166spd b{font-size:clamp(30px,14cqmin,120px);font-weight:800;color:#fff;font-variant-numeric:tabular-nums}
+.p166spd span{font-size:clamp(11px,3.6cqmin,22px);color:#c9d1d9;text-transform:uppercase}
+.st-main .dt160{background:#101419;border-color:#232a33;border-radius:12px}
+.st-main .dt160 .lb160{color:#aab4bf;text-transform:uppercase;letter-spacing:.05em}
+.dt160.p166boost{flex:1.15 1 0;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto auto;padding:1.2cqmin 1.8cqmin}
+.dt160.p166boost .lb160{grid-column:1;grid-row:1}
+.dt160.p166boost .vv160{grid-column:2;grid-row:1/3;align-self:end;justify-self:end;position:static}
+.dt160.p166boost .vv160 b{font-size:clamp(18px,7cqmin,44px)}
+.dt160.p166boost .bar160{grid-column:1/-1;grid-row:3;height:clamp(8px,2.6cqmin,16px);background:#1c2128;margin-top:1cqmin}
+.dt160.p166boost .bar160 s{background:linear-gradient(90deg,#4aa3ff 0%,#7fd3ff 35%,#ff6b4a 60%,#ff3b30 100%)}
+.dt160.p166boost .sub160{grid-column:1/-1;grid-row:4}
+.dt160.p166boost .tag160{display:none}
+.p166vit{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:1.4cqmin;flex:2.6 1 0;min-height:0}
+.dt160.p166v{align-items:flex-start;justify-content:flex-start;padding:1.2cqmin 1.6cqmin;gap:.4cqmin}
+.dt160.p166v .vv160 b{font-weight:800}
+.dt160.p166v .tag160{border-radius:3px;background:rgba(61,220,132,.12)}
+.dt160.p166v .bar160{height:clamp(3px,.8cqmin,6px);width:100%}
+.dt160.p166range{flex:0 0 auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:1.4cqmin;padding:1cqmin 1.8cqmin}
+.dt160.p166range .lb160{grid-column:1}.dt160.p166range .vv160{grid-column:3}.dt160.p166range .vv160 b{font-size:clamp(12px,3.6cqmin,22px)}
+.dt160.p166range .bar160{grid-column:1/-1;height:clamp(3px,.9cqmin,6px)}
+.dt160.p166range .bar160 s{background:#c9d1d9}
+.dt160.p166range .sub160,.dt160.p166range .tag160{display:none}
+.p166chips{display:grid;grid-template-columns:1fr 1fr;gap:1.4cqmin;flex:0 0 auto}
+.p166f,.pl166f [data-foot166]{flex:0 0 auto;font-size:clamp(7px,2.1cqmin,11px);color:#6e7781;letter-spacing:.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;border-top:1px solid #1b2027;padding-top:.6cqmin}
+.pl166{flex:1 1 0;min-height:0;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:2cqmin}
+.pl166a,.pl166b,.pl166c{display:flex;flex-direction:column;align-items:center;min-height:0;gap:.6cqmin}
+.pl166a .p166gear{position:relative}
+.pl166g{display:flex;align-items:center;justify-content:center;width:100%;position:relative}
+.pl166g::before,.pl166g::after{content:"";flex:1;border-top:1px solid #59626d;margin:0 1cqmin;transform:skewY(-20deg)}
+.pl166g::after{transform:skewY(20deg)}
+.pl166a .p166spd b{font-size:clamp(26px,17cqh,110px)}
+.pl166a .dt160.p166boost{width:100%;flex:1 1 0;background:none;border:0}
+.pl166b .arcbox166{width:100%;flex:1.3 1 0}
+.pl166rpm{font-size:clamp(12px,6cqh,30px);color:#8b949e}
+.pl166gm{display:flex;align-items:center;gap:1.5cqmin;flex:1 1 0;min-height:0;width:80%}
+.pl166gm .gcv163{flex:0 0 30%;height:100%}
+.pl166gm b{font-size:clamp(14px,7cqh,36px);color:#fff}.pl166gm small{display:block}
+.pl166gm .brl,.pl166gm .brr{width:1.2cqmin;align-self:stretch;border:1.5px solid #59626d;border-right:0;border-radius:40% 0 0 40%}
+.pl166gm .brr{border:1.5px solid #59626d;border-left:0;border-radius:0 40% 40% 0;margin-left:auto}
+.pl166b .p166chips{width:100%}
+.pl166c .p166vit{width:100%;flex:1 1 0}
+.dt160.p166v.sm{align-items:center;text-align:center}
+.dt160.p166v.sm .vv160{justify-content:center}
+.pl166f{display:grid;grid-template-columns:1fr 1.4fr;gap:2cqmin;align-items:center;flex:0 0 auto}
+.pl166f .dt160.p166range{background:none;border:0;padding:0}
+
+/* --- JDM digital --- */
+.st-jdm{background:#050505}
+.st-jdm .dt160{background:#0b0b0b;border:1px solid #3a3a3a;border-radius:8px}
+.st-jdm .dt160 .lb160{color:#f1f1f1;font-weight:700;letter-spacing:.02em;font-size:clamp(9px,2.9cqmin,16px)}
+.st-jdm .dt160 .sub160{color:#9a9a9a}
+.st-jdm .dt160 .vv160 b,.st-jdm .dt160 .vv160 b{color:#ffa21a;font-family:"DSEG7",ui-monospace,monospace;font-style:italic;font-weight:700}
+.st-jdm .dt160 .vv160 span{color:#ffb84d}
+.st-jdm .dt160 .bar160{background:#1e1e1e;border-radius:1px;height:clamp(6px,2cqmin,14px)}
+.st-jdm .dt160 .bar160 s{background:#ff9a1a;border-radius:0;-webkit-mask:repeating-linear-gradient(90deg,#000 0 5px,transparent 5px 7px);mask:repeating-linear-gradient(90deg,#000 0 5px,transparent 5px 7px)}
+.st-jdm .dt160 .bar160::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#2b2b2b 0 5px,transparent 5px 7px)}
+.st-jdm .dt160 .tag160{border:0;color:#3ddc84}
+.j166top{position:relative;flex:3 1 0;min-height:0}
+.j166top .arcbox166{position:absolute;inset:0 18% 0 0}
+.sc166.k-jp .bg{stroke:#2a2a2a}.sc166.k-jp .rz{stroke:#e2231a}.sc166.k-jp .fg{stroke:#ffa21a}
+.sc166.k-jp .in{stroke:#f2f2f2;stroke-width:1.4}
+.sc166.k-jp .tk{stroke:#f2f2f2}
+.j166rpm{position:absolute;right:0;top:20%;text-align:right;color:#ffa21a;line-height:1.1}
+.j166rpm small{color:#d0d0d0!important;font-size:clamp(7px,2.2cqmin,12px)!important}
+.j166rpm b{font-family:"DSEG7",ui-monospace,monospace;font-style:italic;font-size:clamp(16px,6cqmin,40px)}
+.j166rpm span{font-size:clamp(9px,2.6cqmin,15px);margin-left:.3em}
+.j166gear{position:absolute;left:52%;bottom:4%;transform:translateX(-50%);border:2px solid #ffa21a;border-radius:8px;padding:.6cqmin 1.6cqmin;display:flex;flex-direction:column;align-items:center;background:#0b0b0b}
+.j166gear b{font-size:clamp(28px,13cqmin,90px);color:#ffa21a;line-height:1}
+.j166gear small{color:#ffd08a!important;font-weight:700}
+.j166spd{position:absolute;right:0;bottom:4%;display:flex;flex-direction:column;align-items:flex-end;color:#ffa21a;line-height:1}
+.j166spd b{font-size:clamp(30px,14cqmin,96px)}
+.j166spd span{color:#ffd08a;font-size:clamp(9px,2.8cqmin,16px)}
+.dt160.j166boost{flex:1.2 1 0;display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto auto;align-items:baseline;column-gap:1cqmin;padding:1cqmin 1.6cqmin}
+.dt160.j166boost .lb160::after{content:":"}
+.dt160.j166boost .vv160{grid-column:2}.dt160.j166boost .vv160 b{font-size:clamp(16px,6cqmin,40px)}
+.dt160.j166boost .bar160{grid-column:1/-1;height:clamp(10px,3.4cqmin,22px);border:1px solid #333}
+.dt160.j166boost .bar160 s{background:linear-gradient(90deg,#3ddc4a,#c9e33a 70%,#ffe14a)}
+.dt160.j166boost .sub160{grid-column:3;grid-row:1;color:#ffa21a;font-family:"DSEG7",monospace;font-style:italic}
+.dt160.j166boost .tag160{display:none}
+.j166grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:1.4cqmin;flex:3.4 1 0;min-height:0}
+.dt160.j166t{align-items:stretch;padding:1cqmin 1.6cqmin}
+.dt160.j166t .vv160{justify-content:flex-end}
+.dt160.j166t .tag160{display:none}
+.j166bot{display:grid;grid-template-columns:1fr 1fr;gap:1.4cqmin;flex:1.5 1 0;min-height:0}
+.j166g{display:flex;align-items:center;gap:1.4cqmin;background:#0b0b0b;border:1px solid #3a3a3a;border-radius:8px;padding:1cqmin;min-height:0}
+.j166g .gcv163{flex:0 0 42%;height:100%}
+.j166g b{color:#ffa21a;font-family:"DSEG7",monospace;font-style:italic;font-size:clamp(14px,5cqmin,32px);display:block}
+.dt160.j166af{flex-direction:row;align-items:center;justify-content:space-between}
+.dt160.j166af .bar160{display:none}
+.j166f{flex:0 0 auto;font-size:clamp(7px,2cqmin,11px);color:#bdbdbd;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1px solid #222;padding-top:.6cqmin}
+.jl166top{position:relative;flex:1.5 1 0;min-height:0}
+.jl166top .arcbox166{position:absolute;inset:0}
+.sc166.k-jl .bg{stroke:#262626}.sc166.k-jl .rz{stroke:#7a1410}.sc166.k-jl .fg{stroke:#ffb21f}
+.jl166bar{display:flex;align-items:center;justify-content:flex-end;gap:2cqmin;flex:0 0 auto;font-size:clamp(10px,3.4cqh,20px);color:#e8e8e8;font-weight:700;border-top:1px solid #333;padding-top:.4cqmin;clip-path:polygon(4% 0,100% 0,100% 100%,0 100%)}
+.jl166bar b{color:#ffb21f;font-size:1.4em}
+.jl166bar mark{background:none;color:#ffb21f;opacity:.4}.jl166bar mark.on{opacity:1}
+.jl166body{flex:3.2 1 0;min-height:0;display:grid;grid-template-columns:1fr 2.1fr;gap:1.4cqmin}
+.jl166l{display:grid;grid-template-rows:1fr 1fr;gap:1.4cqmin;min-height:0}
+.jl166gs{position:relative;display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto;align-items:center;column-gap:2cqmin;background:#0b0b0b;border:1px solid #3a3a3a;border-radius:8px;padding:1cqmin 1.6cqmin;min-height:0}
+.jl166gs .j166gear,.jl166gs .j166spd{position:static;transform:none;border:0;padding:0;background:none}
+.jl166gs .j166gear b{background:#1a1205;border:1px solid #ffa21a;border-radius:4px;padding:0 .2em;font-size:clamp(24px,16cqh,80px)}
+.jl166gs .j166spd b{color:#f2f2f2;font-size:clamp(26px,18cqh,90px)}
+.jl166gs .c1,.jl166gs .c2{font-size:clamp(7px,2.4cqh,12px)!important;color:#cfcfcf!important}
+.jl166r{display:grid;grid-auto-rows:minmax(0,1fr);gap:.8cqmin;min-height:0}
+.dt160.row166{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1.6fr) auto;grid-template-rows:1fr 1fr;align-items:center;column-gap:1.2cqmin;padding:.2cqmin 1.2cqmin;border-radius:6px}
+.dt160.row166 .lb160{grid-column:1;grid-row:1;align-self:end;font-size:clamp(8px,3cqh,14px)}
+.dt160.row166 .sub160{grid-column:1;grid-row:2;align-self:start;font-size:clamp(7px,2.2cqh,11px)}
+.dt160.row166 .vv160{grid-column:2;grid-row:1/3;justify-content:flex-end}
+.dt160.row166 .vv160 b{color:#f2f2f2;font-family:system-ui,sans-serif;font-style:normal;font-weight:800;font-size:clamp(12px,5.4cqh,28px)}
+.dt160.row166 .bar160{grid-column:3;grid-row:1/3;margin:0;height:clamp(8px,4cqh,22px);border:1px solid #444}
+.dt160.row166 .tag160{grid-column:4;grid-row:1/3;margin:0}
+.dt160.row166.amb166 .sub160{grid-column:4;grid-row:1/3;white-space:nowrap}
+
+/* --- Race car --- */
+.st-race{background:#000}
+.leds160.r166{gap:.6cqmin}
+.leds160.r166 i{border-radius:4px;background:#141414;border-color:#222}
+.leds160.r166 i:nth-child(-n+8).on{background:#34d058;box-shadow:0 0 8px #34d058}
+.leds160.r166 i:nth-child(n+9).on{background:#ffb020;box-shadow:0 0 8px #ffb020}
+.leds160.r166 i:nth-child(n+15).on{background:#ff3b30;box-shadow:0 0 8px #ff3b30}
+.leds160.r166 i:nth-child(n+22).on{background:#fff;box-shadow:0 0 10px #fff}
+.r166rl{display:flex;justify-content:space-between;flex:0 0 auto;font-size:clamp(8px,2.4cqmin,13px);color:#9a9a9a;font-weight:600}
+.r166rl.c{justify-content:center;gap:2cqmin}.r166rl.c i{width:1px;background:#666}
+.st-race .r166gear{background:#111;border:1px solid #262626;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:2.6 1 0;min-height:0;line-height:1}
+.r166gear b{font-size:clamp(48px,30cqmin,280px);font-weight:800;color:#f5f5f5}
+.r166gear small{font-size:clamp(9px,3cqmin,16px)!important;color:#bdbdbd!important}
+.r166lap{background:#111;border:1px solid #262626;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1.5 1 0;min-height:0;line-height:1.05}
+.r166lap b{font-size:clamp(28px,15cqmin,130px);font-weight:800;color:#f5f5f5;font-variant-numeric:tabular-nums}
+.r166lap small{color:#d0d0d0!important}
+.r166dlw{background:#111;border:1px solid #262626;border-radius:12px;padding:1.2cqmin 1.8cqmin;flex:1 1 0;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:.6cqmin}
+.r166dl{display:flex;align-items:center;gap:2cqmin}
+.db166{position:relative;flex:1;height:clamp(16px,6cqmin,46px);background:#1c1c1c;border-radius:4px;overflow:hidden}
+.db166 i{position:absolute;top:0;bottom:0;background:#5bd75b}.db166 i.slow160{background:#ff3b30}
+.db166 span{position:absolute;left:50%;top:-10%;bottom:-10%;width:3px;background:#f5f5f5}
+.d166{font-size:clamp(22px,9cqmin,70px);font-weight:800;color:#5bd75b}.d166.slow160{color:#ff3b30}
+.r166dc{display:flex;gap:4cqmin}.r166dc small{color:#cfcfcf!important}
+.r166mid{display:grid;grid-template-columns:1fr 1fr;gap:1.4cqmin;flex:2 1 0;min-height:0}
+.tp166{position:relative;background:#111;border:1px solid #262626;border-radius:12px;min-height:0;overflow:hidden}
+.tp166 svg{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);height:58%}
+.tp166 .body{fill:none;stroke:#4a4a4a;stroke-width:2}.tp166 .tire{fill:#2a2a2a;stroke:#555}
+.tp166 span{position:absolute;display:flex;flex-direction:column;font-size:clamp(8px,2.6cqmin,14px);line-height:1.1}
+.tp166 span small{font-size:.85em!important}.tp166 span b{color:#8a8a8a}
+.tp166 .fl{left:6%;top:8%}.tp166 .fr{right:6%;top:8%;align-items:flex-end}.tp166 .rl{left:6%;top:50%}.tp166 .rr{right:6%;top:50%;align-items:flex-end}
+.tp166 em{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-style:normal;font-size:clamp(7px,2.1cqmin,11px);color:#9a9a9a}
+.r166g{background:#111;border:1px solid #262626;border-radius:12px;display:flex;flex-direction:column;align-items:center;padding:1cqmin;min-height:0}
+.r166g b{font-size:clamp(16px,6cqmin,40px);font-weight:800;color:#f5f5f5}
+.r166g .gcv163{flex:1 1 0;width:100%}
+.r166pills{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:1.4cqmin;flex:1.3 1 0;min-height:0}
+.dt160.pill166{flex-direction:row;align-items:center;justify-content:flex-start;gap:.5em;background:#1c1c1c;border:0;border-radius:4px;padding:0 1.4cqmin;overflow:hidden}
+.dt160.pill166 .bar160{position:absolute;inset:0;height:auto;margin:0;border-radius:0;background:none}
+.dt160.pill166 .bar160 s{background:#f2f2f2;border-radius:0}
+.dt160.pill166 .bar160 u,.dt160.pill166 .sub160,.dt160.pill166 .tag160{display:none}
+.dt160.pill166 .lb160,.dt160.pill166 .vv160{position:relative;z-index:1;color:#fff;mix-blend-mode:difference}
+.dt160.pill166 .lb160::after{content:":"}
+.dt160.pill166 .vv160 b{font-size:clamp(11px,3.6cqmin,20px)}
+.dt160.pill166:first-child .bar160 s{background:#5bd75b}
+.r166f{flex:0 0 auto;text-align:center;font-size:clamp(7px,2cqmin,11px);color:#8a8a8a;letter-spacing:.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rl166{flex:2.3 1 0;min-height:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #222;border-bottom:1px solid #222}
+.rl166 .r166gear{background:none;border:0;border-right:1px solid #222;border-radius:0}
+.rl166 .r166gear b{font-size:clamp(40px,46cqh,280px)}
+.rl166r{display:flex;flex-direction:column;justify-content:center;padding:0 2cqmin;gap:.4cqmin;min-height:0}
+.rl166r .r166lap{background:none;border:0;align-items:flex-start;flex:0 0 auto}
+.rl166r .r166lap b{font-size:clamp(22px,16cqh,110px)}
+.rl166r small{color:#bdbdbd!important}.rl166r .bst{color:#e8e8e8!important;font-weight:700}
+.rl166b{flex:1.2 1 0;min-height:0;display:grid;grid-template-columns:1.3fr .8fr 2fr;gap:1.4cqmin}
+.rl166t{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:1cqmin}
+.dt160.mt166{background:#141414;border-color:#2a2a2a;border-radius:6px}
+.dt160.mt166:first-child{border-color:#5bd75b}
+.dt160.mt166 .bar160,.dt160.mt166 .tag160{display:none}
+
+/* --- Retro F1 --- */
+.st-retrof1{background:#17191b}
+.st-retrof1 .dt160{background:#0b0c0d;border:1px solid #33363a;border-radius:4px;box-shadow:inset 0 0 0 2px #050505}
+.st-retrof1 .dt160 .lb160{color:#e8e8e8;font-weight:700;font-size:clamp(8px,2.8cqmin,15px)}
+.st-retrof1 .dt160 .vv160 b{font-family:"DSEG7",ui-monospace,monospace;font-style:italic}
+.f166top{position:relative;flex:2 1 0;min-height:0}
+.f166top .arcbox166{position:absolute;inset:14% 0 0 0}
+.sc166.k-rf .sq,.sc166.k-rfl .sq{fill:#2a1a14;stroke:#000;stroke-width:1}
+.sc166 .sq.g.on{fill:#3be05a}.sc166 .sq.a.on{fill:#a6e23a}.sc166 .sq.y.on{fill:#ffcc29}.sc166 .sq.r.on{fill:#ff3b2f}
+.sc166 .sq.g{fill:#10301a}.sc166 .sq.a{fill:#2a3414}.sc166 .sq.y{fill:#3a2e10}.sc166 .sq.r{fill:#3a1410}
+.sc166 .base{stroke:#d9d9d9;stroke-width:1.5}
+.f166max{position:absolute;right:0;top:0;font-family:"DSEG7",monospace;font-style:italic;color:#ff3b2f;font-size:clamp(12px,4.6cqmin,30px)}
+.f166rr{display:flex;align-items:center;justify-content:flex-end;gap:3cqmin;flex:0 0 auto}
+.lcd166{background:#0a0505;border:1px solid #3a2a2a;border-radius:4px;padding:.4cqmin 1.4cqmin;display:flex;align-items:baseline;gap:.3em}
+.lcd166.red b,.lcd166.red span{color:#ff3b2f}.lcd166.red b{font-size:clamp(14px,5cqmin,34px)}
+.lamp166{display:flex;flex-direction:column;align-items:center;gap:.3cqmin}
+.lamp166 i{width:clamp(16px,6cqmin,40px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff9a8a,#b3170c 60%,#4a0703);opacity:.45;box-shadow:0 0 0 2px #333}
+.lamp166.on i{opacity:1;box-shadow:0 0 14px #ff3b2f,0 0 0 2px #333}
+.lamp166 small{color:#d8d8d8!important;font-weight:700}
+.f166gs{display:flex;align-items:center;justify-content:center;gap:4cqmin;flex:1.6 1 0;min-height:0}
+.brk166{position:relative;display:flex;flex-direction:column;align-items:center;padding:0 2cqmin;line-height:1}
+.brk166::before,.brk166::after{content:"";position:absolute;top:0;bottom:1.4em;width:1.2cqmin;border:2px solid #cfcfcf;border-radius:3px}
+.brk166::before{left:0;border-right:0}.brk166::after{right:0;border-left:0}
+.brk166 b{color:#ffcc29;font-size:clamp(34px,16cqmin,110px)}
+.brk166 small{color:#d8d8d8!important}
+.f166sw{display:flex;flex-direction:column;align-items:center}
+.lcd166.spd b{color:#ffcc29;font-size:clamp(22px,10cqmin,70px)}.lcd166.spd span{color:#ffcc29}
+.f166sw small{color:#d8d8d8!important;font-weight:700}
+.dt160.f166boost,.dt160.f166turbo{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;row-gap:.6cqmin;padding:1cqmin 1.8cqmin;background:#1b1d20;border:0;flex:1.2 1 0}
+.dt160.f166boost .lb160{font-weight:700}.dt160.f166boost .vv160 b,.dt160.f166turbo .vv160 b{color:#ffcc29;font-size:clamp(16px,6cqmin,40px)}
+.dt160.f166boost .vv160 span,.dt160.f166turbo .vv160 span{color:#ffcc29}
+.dt160.f166boost .bar160,.dt160.f166turbo .bar160{grid-column:1/-1;height:clamp(10px,3.6cqmin,24px);background:#2a1a14;border-radius:2px}
+.dt160.f166boost .bar160 s,.dt160.f166turbo .bar160 s{background:linear-gradient(90deg,#3be05a,#ffcc29 60%,#ff3b2f);-webkit-mask:repeating-linear-gradient(90deg,#000 0 6px,transparent 6px 8px);mask:repeating-linear-gradient(90deg,#000 0 6px,transparent 6px 8px)}
+.dt160.f166boost .sub160,.dt160.f166turbo .sub160{grid-column:1/-1;text-align:center;color:#d8d8d8}
+.dt160.f166boost .tag160,.dt160.f166turbo .tag160{display:none}
+.f166grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:1cqmin;flex:4 1 0;min-height:0;background:#1b1d20;padding:1cqmin;border-radius:4px}
+.dt160.f166t{align-items:stretch}
+.dt160.f166t .lb160::after,.dt160.f166row .lb160::after{content:":"}
+.dt160.f166t .vv160{justify-content:center}
+.dt160.f166t .bar160,.dt160.f166t .tag160,.dt160.f166row .bar160,.dt160.f166row .tag160,.dt160.f166row .sub160{display:none}
+.dt160.c1 .vv160 *,.dt160.c3 .vv160 *{color:#ffcc29}.dt160.c2 .vv160 *,.dt160.c5 .vv160 *{color:#ff3b2f}.dt160.c4 .vv160 *,.dt160.c6 .vv160 *{color:#5bea5b}
+.f166f{flex:0 0 auto;text-align:center;font-size:clamp(7px,2.1cqmin,12px);color:#d0d0d0;letter-spacing:.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.fl166top{display:flex;align-items:center;gap:2cqmin;flex:1.3 1 0;min-height:0}
+.fl166bar{flex:1;display:flex;align-items:stretch;gap:1.4cqmin;background:#0b0c0d;border:1px solid #33363a;border-radius:6px;padding:.6cqmin 1.2cqmin;height:100%;min-height:0}
+.fl166bar .arcbox166{flex:1}
+.fl166bar .lcd166{align-self:center}
+.sc166.k-rfl .tk{stroke:#bdbdbd}.sc166.k-rfl text{fill:#d8d8d8;font-weight:600}
+.fl166body{flex:2.6 1 0;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.4cqmin}
+.fl166l,.fl166r{background:#0b0c0d;border:1px solid #33363a;border-radius:6px;padding:1cqmin;display:flex;flex-direction:column;gap:1cqmin;min-height:0}
+.fl166l .f166gs{flex:1.6 1 0}.fl166l .brk166 b{font-size:clamp(26px,20cqh,90px)}.fl166l .lcd166{background:none;border:0}
+.fl166l .dt160.f166turbo{background:none;flex:1 1 0}
+.fl166c{display:flex;flex-direction:column;align-items:center;gap:.6cqmin;min-height:0}
+.lcdg166{flex:1 1 0;width:100%;background:#a9b78a;background:linear-gradient(#b4c294,#9aa97a);border:3px solid #2a2d26;border-radius:6px;color:#1d2414;display:flex;flex-direction:column;justify-content:center;padding:.6cqmin 2cqmin;min-height:0}
+.lcdg166 b{font-family:"DSEG7",monospace;font-style:italic;color:#1d2414}
+.lcdg166 .big{font-size:clamp(22px,16cqh,80px);text-align:center}
+.lcdg166 .r{display:flex;justify-content:space-between}.lcdg166 .r small{color:#2a3420!important;font-weight:700}
+.lcdg166 .r b{font-size:clamp(14px,9cqh,44px)}
+.fl166c > small{color:#d0d0d0!important}
+.fl166r{justify-content:space-around}
+.dt160.f166row{flex-direction:row;align-items:center;justify-content:space-between;background:none;border:0;box-shadow:none;padding:0 .4cqmin}
+.dt160.f166row .vv160{background:#0a0505;border:1px solid #2a2a2a;border-radius:3px;padding:0 .6em}
+.dt160.f166row .vv160 b{font-size:clamp(12px,6cqh,30px)}
+nav [data-tab="race"].new166::after{content:"●";color:#ff9f0a;margin-left:4px}
+.drag166{border-left:3px solid #ff9f0a}
+.dt160.p166boost{flex:.85 1 0}
+.dt160.j166af .lb160{flex:0 0 auto;overflow:visible}
+.dt160.pill166:first-child .lb160,.dt160.pill166:first-child .vv160{mix-blend-mode:normal}
+.dt160.pill166:first-child .bar160 s{background:#3fbf4f}
+.brk166{min-width:16cqmin;min-height:16cqmin;justify-content:center}
+.brk166::before,.brk166::after{bottom:1.6em}
+.st-race .r166gear b.nd160,.r166gear b{min-height:1em}
+.pl166a .dt160.p166boost{flex:0 0 auto;display:grid;padding:.6cqmin 0}
+.pl166a .p166gear{min-width:12cqmin;min-height:12cqh}
+.pl166f{min-height:0}.pl166f .dt160.p166range{grid-template-rows:auto auto;row-gap:.3cqmin}
+.p166h{padding-right:0}
+.pl166{margin-top:.4cqmin}
+.dt160.f166boost{flex:.85 1 0}
 </style>
 <script>
 // ============================================================
@@ -30204,6 +30487,340 @@ paint160 = function () {
     applyFocus165(el, style);
     fitAll165(el);
   });
+};
+// ============================================================
+// SECTION 166 (CPI part 1): 1-for-1 replicas of Joe's pictures — Primary, JDM, Race car and
+// Retro F1, each in portrait and landscape. Real readings only: a value the car or phone
+// doesn't send shows "—" in the same place. Tiles stay customizable (Studio → Dashboards).
+// Also:
+// - Drag timing records in the background in every drive mode (GO skipped the step that armed
+//   it) and the results are shown at the end of the drive, with a link to the Race tab.
+// - A tile moved up to the main tile shows its full reading (e.g. Weather with °C and source).
+// ============================================================
+
+// ---------- Slots (Race car shows four bar tiles; Retro F1 seven) ----------
+STYLES160.race.slots = ["oil", "coolant", "boost", "voltage"];
+SLOTNAMES160.race = ["Bar 1", "Bar 2", "Bar 3", "Bar 4"];
+STYLES160.retrof1.slots = SKIN162.retrof1.slots = ["boost", "oil", "coolant", "iat", "fuelRate", "voltage", "lapTime"];
+SLOTNAMES160.retrof1 = ["Boost bar", "Tile 1 (yellow)", "Tile 2 (red)", "Tile 3 (yellow)", "Tile 4 (green)", "Tile 5 (red)", "Tile 6 (green)"];
+SLOTNAMES160.main = ["Boost / load meter", "Vitals 1", "Vitals 2", "Vitals 3", "Vitals 4", "Trip chip 1", "Trip chip 2", "Range bar"];
+SLOTNAMES160.jdm = ["Boost bar", "Tile 1", "Tile 2", "Tile 4 (with ambient)", "Tile 3", "Tile 5"];
+FIXED159.main = ["Rev arc · RPM", "Gear · Speed", "G-meter (landscape)"];
+FIXED159.jdm = ["Segmented rev arc · RPM · Shift", "Gear · Speed (digital)", "G-meter"];
+FIXED159.race = ["Shift lights · RPM · Rev limit", "Gear", "Lap time · Delta · Best", "TPMS panel (no sensor yet)", "Lateral G meter"];
+FIXED159.retrof1 = ["LED rev scale · RPM readout · Shift lamp", "Gear · Speed (digital)", "Lap time · Delta (landscape)"];
+HERO165.unshift(".hero166");
+
+// ---------- Rev scales drawn to the exact size of their box ----------
+const ARCS166 = {
+  // kind: band (continuous or segmented stroke) or sq (separate squares)
+  pa: (W, H) => ({ kind: "band", P: [[0.06 * W, 0.9 * H], [0.32 * W, 0.4 * H], [0.95 * W, 0.3 * H]], w: Math.max(8, Math.min(24, 0.075 * H)), lab: -1, fmt: "k", grad: "red" }),
+  jp: (W, H) => ({ kind: "band", P: [[0.07 * W, 0.97 * H], [0.07 * W, 0.09 * H], [0.95 * W, 0.09 * H]], w: Math.max(14, Math.min(60, 0.13 * Math.min(W, H) + 8)), lab: 1, fmt: "n", seg: true, inner: true }),
+  jl: (W, H) => ({ kind: "band", P: [[0.01 * W, 0.86 * H], [0.36 * W, 0.42 * H], [0.97 * W, 0.42 * H]], w: Math.max(10, Math.min(44, 0.34 * H)), lab: -1, fmt: "n", seg: true, end: "RPM" }),
+  rf: (W, H) => ({ kind: "sq", P: [[0.06 * W, 0.94 * H], [0.3 * W, 0.3 * H], [0.98 * W, 0.26 * H]], n: 16, s: Math.max(8, Math.min(30, 0.11 * Math.min(W, H) + 4)), lab: 1 }),
+  rfl: (W, H) => ({ kind: "sq", P: [[0.015 * W, 0.36 * H], [0.5 * W, 0.36 * H], [0.985 * W, 0.36 * H]], n: 34, s: Math.max(8, Math.min(40, 0.5 * H)), lab: 1, line: true, end: "RPM" }),
+};
+function tan166(t, P) {
+  const [a, c, b] = P;
+  const dx = 2 * (1 - t) * (c[0] - a[0]) + 2 * t * (b[0] - c[0]),
+    dy = 2 * (1 - t) * (c[1] - a[1]) + 2 * t * (b[1] - c[1]),
+    l = Math.hypot(dx, dy) || 1;
+  return [dx / l, dy / l];
+}
+function poly166(P, a, b) {
+  if (b <= a) return "";
+  const n = Math.max(2, Math.round(80 * (b - a))),
+    pts = [];
+  for (let i = 0; i <= n; i++) pts.push(bez160(a + ((b - a) * i) / n, P).map((v) => v.toFixed(1)).join(","));
+  return "M" + pts.join("L");
+}
+function scale166(name, box) {
+  const W = Math.max(60, box.clientWidth),
+    H = Math.max(40, box.clientHeight),
+    o = ARCS166[name](W, H),
+    { red } = redline160(ctx90()),
+    max = Math.ceil((red * 1.05) / 1000) * 1000,
+    P = o.P,
+    rf = Math.min(1, red / max),
+    fs = Math.max(8, Math.min(18, Math.min(W, H) * 0.065)),
+    out = [];
+  const at = (t, off) => {
+    const [x, y] = bez160(t, P),
+      [tx, ty] = tan166(t, P);
+    return [x - ty * off, y + tx * off]; // offset along the normal (+ = right of travel)
+  };
+  if (o.kind === "band") {
+    const dash = o.seg ? ` stroke-dasharray="${(o.w * 0.18).toFixed(1)} ${(o.w * 0.08).toFixed(1)}"` : "";
+    if (o.grad === "red") out.push(`<defs><linearGradient id="g166${name}" x1="0" x2="1"><stop offset="0" stop-color="#ff3b30"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs>`);
+    out.push(`<path class="bg" d="${poly166(P, 0, 1)}" stroke-width="${o.w}"${dash}/>`);
+    out.push(`<path class="rz" d="${poly166(P, rf, 1)}" stroke-width="${o.w}"${dash}/>`);
+    out.push(`<path class="fg" d="" stroke-width="${o.w}"${dash}${o.grad ? ` stroke="url(#g166${name})"` : ""}/>`);
+    if (o.inner) out.push(`<path class="in" d="${(() => {
+      const pts = [];
+      for (let i = 0; i <= 60; i++) pts.push(at(i / 60, o.w / 2 + 6).map((v) => v.toFixed(1)).join(","));
+      return "M" + pts.join("L");
+    })()}"/>`);
+    for (let v = 0; v <= max; v += 500) {
+      const t = v / max,
+        big = v % 1000 === 0,
+        e = (o.w / 2 + (o.inner ? 6 : 3)) * o.lab,
+        [x0, y0] = at(t, e),
+        [x1, y1] = at(t, e + (big ? 7 : 4) * o.lab);
+      out.push(`<line class="tk${big ? " mj" : ""}" x1="${x0.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}"/>`);
+      if (big) {
+        const [lx, ly] = at(t, e + (fs * 0.9 + 8) * o.lab);
+        out.push(`<text x="${lx.toFixed(1)}" y="${(ly + fs * 0.35).toFixed(1)}" font-size="${fs.toFixed(1)}">${o.fmt === "k" ? v.toLocaleString() : v / 1000}</text>`);
+      }
+    }
+  } else {
+    for (let i = 0; i < o.n; i++) {
+      const t = (i + 0.5) / o.n,
+        [x, y] = bez160(t, P),
+        [tx, ty] = tan166(t, P),
+        a = (Math.atan2(ty, tx) * 180) / Math.PI,
+        w = o.line ? ((P[2][0] - P[0][0]) / o.n) * 0.72 : o.s,
+        h = o.s,
+        z = t >= rf ? "r" : t >= rf * 0.72 ? "y" : t >= rf * 0.45 ? "a" : "g";
+      out.push(`<rect class="sq ${z}" data-t="${t.toFixed(4)}" x="${(x - w / 2).toFixed(1)}" y="${(y - h / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(Math.min(w, h) * 0.12).toFixed(1)}" transform="rotate(${a.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`);
+    }
+    const step = o.line ? 1000 : 1000;
+    for (let v = 0; v <= max; v += step / 2) {
+      const t = v / max,
+        big = v % 1000 === 0,
+        e = (o.s / 2 + 4) * o.lab,
+        [x0, y0] = at(t, e),
+        [x1, y1] = at(t, e + (big ? 7 : 4) * o.lab);
+      out.push(`<line class="tk${big ? " mj" : ""}" x1="${x0.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}"/>`);
+      if (big && o.line) {
+        const [lx, ly] = at(t, e + (fs + 8) * o.lab);
+        out.push(`<text x="${lx.toFixed(1)}" y="${(ly + fs * 0.35).toFixed(1)}" font-size="${fs.toFixed(1)}">${v / 1000}</text>`);
+      }
+    }
+    if (!o.line) out.push(`<path class="base" d="${(() => {
+      const pts = [];
+      for (let i = 0; i <= 60; i++) pts.push(at(i / 60, (o.s / 2 + 4) * o.lab).map((v) => v.toFixed(1)).join(","));
+      return "M" + pts.join("L");
+    })()}"/>`);
+  }
+  if (o.end) {
+    const [x, y] = P[2];
+    out.push(`<text class="end" x="${(x - 2).toFixed(1)}" y="${(y - (o.kind === "sq" ? -o.s : o.w) / 2 - fs * 0.6 * (o.kind === "sq" ? -1.6 : 1)).toFixed(1)}" font-size="${(fs * 0.8).toFixed(1)}">${o.end}</text>`);
+  }
+  return `<svg class="sc166 k-${name}" viewBox="0 0 ${W} ${H}" data-max="${max}" data-p='${JSON.stringify(P)}' data-kind="${o.kind}" preserveAspectRatio="none">${out.join("")}</svg>`;
+}
+
+// ---------- Shared bits ----------
+const T166 = (style, i, v) => tileHTML160(style, i, v);
+function tpms166() {
+  return `<div class="tp166"><svg viewBox="0 0 100 120"><rect class="body" x="34" y="18" width="32" height="84" rx="8"/><rect class="tire" x="24" y="24" width="10" height="20" rx="3"/><rect class="tire" x="66" y="24" width="10" height="20" rx="3"/><rect class="tire" x="24" y="76" width="10" height="20" rx="3"/><rect class="tire" x="66" y="76" width="10" height="20" rx="3"/></svg>
+  <span class="fl"><small>FL</small><b>— PSI</b></span><span class="fr"><small>FR</small><b>— PSI</b></span><span class="rl"><small>RL</small><b>— PSI</b></span><span class="rr"><small>RR</small><b>— PSI</b></span><em>TPMS / TEMP · NO SENSOR</em></div>`;
+}
+const seg166 = (attr, ghost, extra = "") => `<b ${attr} data-ghost="${ghost}">—</b>${extra}`;
+
+// ---------- Layouts ----------
+const L166 = {
+  main(land) {
+    const T = (i, v) => T166("main", i, v);
+    const head = `<div class="p166h"><span><b data-clock160></b> · <span data-obd160></span></span>${land ? `<b class="p166md" data-mode166></b><span class="p166out" data-out166></span>` : `<mark class="p166pill" data-mode166></mark>`}</div>`;
+    const gear = `<div class="p166gear"><b data-gear160>—</b><small>GEAR</small></div>`,
+      spd = `<div class="p166spd"><b data-speed160>—</b><span data-sunit160></span></div>`;
+    if (!land)
+      return `${head}<div class="p166sec" data-sec166>PRIMARY DRIVE CLUSTER</div>
+      <div class="p166clu hero166"><div class="arcbox166" data-arc166="pa"></div><div class="p166rpm"><b data-rpm160>—</b> RPM</div><span class="p166rpmlab">RPM</span>${gear}<div class="p166sw">${spd}<small>SPEED</small></div></div>
+      ${T(0, "p166boost")}
+      <div class="p166sec">DAILY VITALS</div><div class="p166vit">${T(1, "p166v")}${T(2, "p166v")}${T(3, "p166v")}${T(4, "p166v")}</div>
+      <div class="p166sec">TRIP &amp; EFFICIENCY</div>${T(7, "p166range")}<div class="p166chips">${T(5, "chip")}${T(6, "chip")}</div>
+      <div class="p166f" data-foot166></div>`;
+    return `${head}<div class="pl166">
+      <div class="pl166a hero166"><small class="p166cap">SPEED</small><div class="pl166g">${gear}</div>${spd}<small class="p166cap">SPEED</small>${T(0, "p166boost sm")}</div>
+      <div class="pl166b"><small class="p166cap">TACHOMETER &amp; LOAD</small><div class="arcbox166" data-arc166="pa"></div><div class="pl166rpm"><b data-rpm160>—</b> RPM</div>
+        <div class="pl166gm"><span class="brl"></span>${gMini160()}<div><b data-glat160>—</b><small>LATERAL G</small></div><span class="brr"></span></div><div class="p166chips">${T(5, "chip")}${T(6, "chip")}</div></div>
+      <div class="pl166c"><small class="p166cap">DAILY VITALS</small><div class="p166vit">${T(1, "p166v sm")}${T(2, "p166v sm")}${T(3, "p166v sm")}${T(4, "p166v sm")}</div></div></div>
+      <div class="pl166f">${T(7, "p166range sm")}<span data-foot166></span></div>`;
+  },
+  jdm(land) {
+    const T = (i, v) => T166("jdm", i, v);
+    if (!land)
+      return `<div class="j166top hero166"><div class="arcbox166" data-arc166="jp"></div>
+        <div class="j166rpm"><small>エンジン回転数 RPM</small><div><b data-rpm160>—</b><span>RPM</span></div></div>
+        <div class="j166gear seg166">${seg166("data-gear160", "8", "<small>GEAR</small>")}</div>
+        <div class="j166spd seg166">${seg166("data-speed160", "888")}<span data-sunit160></span></div></div>
+      ${T(0, "j166boost")}
+      <div class="j166grid">${T(1, "j166t")}${T(2, "j166t")}${T(4, "j166t")}${T(3, "j166t amb166")}</div>
+      <div class="j166bot"><div class="j166g">${gMini160()}<div><b data-gtot160>—</b><small>G-METER / 加速度</small></div></div>${T(5, "j166t j166af")}</div>
+      <div class="j166f" data-foot166></div>`;
+    return `<div class="jl166top hero166"><div class="arcbox166" data-arc166="jl"></div></div>
+      <div class="jl166bar"><span>ENGINE RPM: <b data-rpm160>—</b></span><small>エンジン回転数</small><mark data-shift160>● SHIFT</mark></div>
+      <div class="jl166body"><div class="jl166l"><div class="jl166gs"><div class="j166gear seg166">${seg166("data-gear160", "8")}</div><div class="j166spd seg166">${seg166("data-speed160", "888")}<span data-sunit160></span></div>
+        <small class="c1">GEAR [速]</small><small class="c2">SPEED [車速]</small></div>
+        <div class="j166g">${gMini160()}<div><small>G-METER</small><b data-gtot160>—</b></div></div></div>
+        <div class="jl166r">${[0, 1, 2, 4, 3, 5].map((i) => T(i, "row166" + (i === 3 ? " amb166" : ""))).join("")}</div></div>
+      <div class="j166f" data-foot166></div>`;
+  },
+  race(land) {
+    const T = (i, v) => T166("race", i, v);
+    const g = `<div class="r166g"><b data-glat160>—</b>${gMini160()}<small>LAT G</small></div>`,
+      lap = `<div class="r166lap"><b data-lap160>—</b><small data-lapn160></small></div>`,
+      dl = `<div class="r166dl"><div class="db166"><i data-dbar160></i><span></span></div><b class="d166" data-delta160>—</b></div>`;
+    if (!land)
+      return `${ledsHTML160(25, "race r166")}<div class="r166rl"><span data-rpm160x></span><span data-redl166></span></div>
+      <div class="r166gear hero166"><b data-gear160>—</b><small>GEAR</small></div>${lap}
+      <div class="r166dlw">${dl}<div class="r166dc"><small data-best160></small><small>DELTA (VS BEST)</small></div></div>
+      <div class="r166mid">${tpms166()}${g}</div>
+      <div class="r166pills">${T(0, "pill166")}${T(1, "pill166")}${T(2, "pill166")}${T(3, "pill166")}</div>
+      <div class="r166f" data-foot166></div>`;
+    return `${ledsHTML160(25, "race r166")}<div class="r166rl c"><span data-rpm160x></span><i></i><span data-redl166></span></div>
+      <div class="rl166"><div class="r166gear hero166"><b data-gear160>—</b><small>GEAR</small></div><div class="rl166r">${lap}${dl}<small>DELTA (VS BEST)</small><small class="bst" data-best160></small></div></div>
+      <div class="rl166b">${tpms166()}${g}<div class="rl166t">${T(0, "mt166")}${T(1, "mt166")}${T(2, "mt166")}${T(3, "mt166")}</div></div>
+      <div class="r166f" data-foot166></div>`;
+  },
+  retrof1(land) {
+    const T = (i, v) => T166("retrof1", i, v);
+    const gear = `<div class="brk166 seg166">${seg166("data-gear160", "8")}<small>GEAR</small></div>`,
+      spd = `<div class="lcd166 spd seg166">${seg166("data-speed160", "888")}<span data-sunit160></span></div>`;
+    if (!land)
+      return `<div class="f166top hero166"><div class="arcbox166" data-arc166="rf"></div><b class="f166max" data-redl166></b></div>
+      <div class="f166rr"><div class="lcd166 red seg166"><b data-rpm160>—</b><span>RPM</span></div><div class="lamp166" data-shift160><i></i><small>SHIFT</small></div></div>
+      <div class="f166gs">${gear}<div class="f166sw">${spd}<small>SPEED</small></div></div>
+      ${T(0, "f166boost")}
+      <div class="f166grid">${[1, 2, 3, 4, 5, 6].map((i) => T(i, "f166t c" + i)).join("")}</div>
+      <div class="f166f" data-foot166></div>`;
+    return `<div class="fl166top hero166"><div class="fl166bar"><div class="arcbox166" data-arc166="rfl"></div><div class="lcd166 red seg166"><b data-rpm160>—</b></div></div><div class="lamp166" data-shift160><i></i><small>SHIFT</small></div></div>
+      <div class="fl166body"><div class="fl166l"><div class="f166gs">${gear}<div class="f166sw">${spd}<small>SPEED</small></div></div>${T(0, "f166turbo")}</div>
+        <div class="fl166c"><div class="lcdg166"><b class="seg166 big" data-lap160>—</b><div class="r"><small>LAP</small><small>DELTA</small></div><div class="r"><b class="seg166" data-lapno166>—</b><b class="seg166" data-delta160>—</b></div></div><small>LAP TIME</small></div>
+        <div class="fl166r">${[1, 2, 3, 4].map((i) => T(i, "f166row c" + i)).join("")}</div></div>
+      <div class="f166f" data-foot166></div>`;
+  },
+};
+const layout166 = layout160;
+layout160 = function (style, land) {
+  return L166[style] ? L166[style](land) : layout166(style, land);
+};
+const build166 = build160;
+build160 = function (el, style) {
+  const slots = build166(el, style);
+  for (const b of el.querySelectorAll("[data-arc166]")) if (!b.firstChild) b.innerHTML = scale166(b.dataset.arc166, b);
+  return slots;
+};
+
+// ---------- Painting the replica parts ----------
+const paint166 = paint160;
+paint160 = function () {
+  paint166();
+  const el = $("dash160");
+  if (!el || el.hidden) return;
+  const style = D160.view || primaryStyle160();
+  if (!L166[style]) return;
+  safe91(() => paintReplica166(el, style));
+};
+function paintReplica166(el, style) {
+  const c = ctx90(),
+    rl = redline160(c),
+    rpm = fin90(c.o.rpm) ? c.o.rpm : null,
+    obd = OBD90.connected(),
+    volts = fin90(c.o.voltage) ? c.o.voltage.toFixed(1) + "V" : "—",
+    gps = fin90(c.s?.rawGPS?.accuracy ?? c.s?.accuracy) ? "GPS ±" + Math.round(c.s.rawGPS?.accuracy ?? c.s.accuracy) + " m" : "GPS —",
+    laps = parts160("lapCount", c).t;
+  for (const svg of el.querySelectorAll(".sc166")) {
+    const f = rpm == null ? -1 : Math.min(1, rpm / +svg.dataset.max);
+    if (svg.dataset.f === String(f)) continue;
+    svg.dataset.f = String(f);
+    if (svg.dataset.kind === "band") svg.querySelector(".fg").setAttribute("d", f > 0 ? poly166(JSON.parse(svg.dataset.p), 0, f) : "");
+    else for (const r of svg.querySelectorAll(".sq")) r.classList.toggle("on", +r.dataset.t <= f);
+    svg.classList.toggle("over166", rpm != null && rpm >= rl.shift);
+  }
+  set160(el, "[data-mode166]", (metadata?.mode || "Daily").toUpperCase() + " MODE [DRIVE]");
+  const out = parts160("ambient", c).t !== "—" ? parts160("ambient", c).t : parts160("airTemp", c).t;
+  set160(el, "[data-out166]", out !== "—" ? "OUTSIDE: " + out.split("/")[0] : "");
+  set160(el, "[data-redl166]", style === "race" ? "REV LIMIT: " + Math.round(rl.red).toLocaleString() : Math.round(rl.red).toLocaleString() + " RPM");
+  set160(el, "[data-lapno166]", laps !== "—" ? String(laps).padStart(2, "0") : "—");
+  const foot = {
+    main: ["DAILY TELEMETRY", obd ? "OBD-II CONNECTED" : "OBD-II NOT CONNECTED", "VOLTS " + volts, gps],
+    jdm: [el.classList.contains("land") ? "JDM MFD SYSTEM" : "JDM RACING TELEMETRY", obd ? "OBD-II 接続中 [CONNECTED]" : "OBD-II 未接続 [NOT CONNECTED]", "V: " + volts, laps !== "—" ? "LAP " + String(laps).padStart(2, "0") : "", "PEAK HOLD"],
+    race: ["MODE: " + (metadata?.mode || "Daily").toUpperCase(), gps, laps !== "—" ? "LAP " + laps : ""],
+    retrof1: ["BATTERY: " + volts, "TELEMETRY", obd ? "OBD LINK" : "NO OBD LINK", gps],
+  }[style];
+  set160(el, "[data-foot166]", foot.filter(Boolean).join(" · "));
+  el.querySelector(".p166f, .pl166f [data-foot166]")?.classList.toggle("on166", obd);
+  // Peak beside the boost bars; ambient beside intake
+  for (const t of el.querySelectorAll(".p166boost, .j166boost, .row166, .f166boost, .f166turbo")) {
+    const k = t.dataset.k160,
+      pk = D160.peak[k],
+      sub = t.querySelector(".sub160");
+    if (!sub || !fin90(pk)) continue;
+    const txt = "PEAK: " + (k === "boost" ? (pk >= 0 ? "+" : "") + pk.toFixed(1) + " psi" : Math.round(pk));
+    if (!t.classList.contains("row166") || k === "boost") sub.textContent = (sub.dataset.kana ? sub.dataset.kana + " · " : "") + txt;
+  }
+  for (const t of el.querySelectorAll(".amb166")) {
+    const sub = t.querySelector(".sub160"),
+      a = parts160("ambient", c).t;
+    if (sub && a !== "—" && !sub.textContent.includes("AMBIENT")) sub.textContent = (sub.textContent ? sub.textContent + " · " : "") + "AMBIENT " + a;
+  }
+  for (const b of el.querySelectorAll(".seg166 [data-ghost]")) b.classList.toggle("nd166", b.textContent === "—");
+}
+
+// ---------- A tile in the main tile shows its full reading ----------
+const tidy166 = tidy165;
+tidy165 = function (el) {
+  tidy166(el);
+  const c = ctx90();
+  for (const t of el.querySelectorAll(".dt160.foc165")) {
+    const b = t.querySelector(".vv160 b"),
+      u = t.querySelector(".vv160 span"),
+      sub = t.querySelector(".sub160"),
+      full = parts160(t.dataset.k160, c).t;
+    if (!b || full === "—") continue;
+    const lines = full.replace(/\s+·\s+/g, "\n").replace(/^(-?[\d.,]+\s*°F)\/(-?[\d.,]+\s*°C)/, "$1 / $2");
+    if (b.textContent !== lines) b.textContent = lines;
+    u.textContent = "";
+    if (sub) sub.textContent = "";
+  }
+};
+
+// ---------- Drag timing in the background, every mode ----------
+const begin166 = begin61;
+begin61 = function () {
+  const r = begin166.apply(this, arguments);
+  try {
+    if (!dragRun21 || dragRun21.start !== null || dragRun21.done90) dragRun21 = newDrag21();
+  } catch {}
+  return r;
+};
+function dragSummary166(runs) {
+  const best = bestRun90(runs || []);
+  if (!best) return null;
+  const parts = Object.entries(best.results || {})
+    .filter(([, v]) => fin90(v))
+    .map(([k, v]) => `${esc(k)} <b>${v.toFixed(2)} s</b>`);
+  for (const [k, v] of Object.entries(best.trap || {})) if (fin90(v)) parts.push(`${esc(k)} trap <b>${esc(String(fmt(sp(v), 1)))} ${esc(unit)}</b>`);
+  return parts.length ? parts.join(" · ") : null;
+}
+function showDrag166(runs) {
+  $("drag166")?.remove();
+  const ok = (runs || []).filter((r) => !r.invalid && r.results && Object.keys(r.results).length);
+  const nav = document.querySelector('nav [data-tab="race"]');
+  nav?.classList.toggle("new166", ok.length > 0);
+  if (!ok.length) return;
+  const txt = dragSummary166(ok);
+  const p = document.createElement("div");
+  p.id = "drag166";
+  p.className = "panel drag166";
+  p.innerHTML = `<h3>Drag timing from this drive</h3><p>${ok.length} run${ok.length > 1 ? "s" : ""} recorded in the background. Best: ${txt || "—"}</p><p class="muted">GPS timing, closed course only. Estimates are labeled in the Race tab.</p><button type="button" id="drag166go">Open Race tab</button>`;
+  $("analysis")?.prepend(p);
+  $("drag166go").onclick = () => tab("race");
+}
+const stop166 = $("stop").onclick;
+$("stop").onclick = async function () {
+  const was = recording;
+  await stop166.apply(this, arguments);
+  if (was) safe91(() => showDrag166(runs90.slice()));
+};
+document.querySelector('nav [data-tab="race"]')?.addEventListener("click", (e) => e.currentTarget.classList.remove("new166"));
+// Bar-style tiles keep their designed type size; the number-fit applies to the boxed tiles.
+const fit166 = fit165;
+fit165 = function (t) {
+  if (/\b(pill166|row166|p166range|p166boost|j166boost|f166boost|f166turbo|f166row)\b/.test(t.className) && !t.classList.contains("foc165")) return;
+  return fit166(t);
 };
 // ============================================================
 // Late hooks: wrap functions after every feature has added its own wrapper.
