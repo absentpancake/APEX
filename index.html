@@ -1,5 +1,5 @@
-<!doctype html><!-- APEX 159 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
-<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 159</title><meta name="apex-build" content="159"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
+<!doctype html><!-- APEX 160 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
+<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 160</title><meta name="apex-build" content="160"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
 body.driving:has(#live:not([hidden])){padding:0;max-width:none;height:100dvh;overflow:hidden;box-sizing:border-box}body.driving:has(#live:not([hidden])) header{display:none}body.driving:has(#live:not([hidden])) main{padding:0;height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));box-sizing:border-box}body.driving #live:not([hidden]){height:100%;display:flex;flex-direction:column;padding:8px 12px;box-sizing:border-box;gap:5px}body.driving #preDrive,body.driving #start,body.driving #demo{display:none}body.driving #live .speed{flex:1;display:grid;place-items:center;min-height:0;font-size:clamp(48px,15dvh,130px);line-height:1}body.driving #live .grid{flex:3;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));margin:3px 0;gap:5px}body.driving #live .tile{padding:4px 9px;display:flex;flex-direction:column;justify-content:center;min-width:0}body.driving #live .tile small{font-size:clamp(10px,1.7dvh,15px)}body.driving #live .tile strong{font-size:clamp(13px,3dvh,25px);overflow-wrap:anywhere}body.driving #live .row{flex-wrap:nowrap;gap:8px}body.driving #stop{background:#b91c1c;border-color:#ef4444;font-weight:bold;flex:1}body.driving #mark{flex:1}body.driving #msg{font-size:11px;margin:0;line-height:1.2}body.driving #status{font-size:13px}body.driving nav{padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;box-sizing:border-box}body.driving nav button{min-width:0;padding:10px 3px;font-size:11px} @media (orientation:landscape) and (max-height:550px){body.driving #live:not([hidden]){display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto 1fr auto auto;gap:4px}body.driving #status{grid-column:1/-1}body.driving #speed{grid-column:1;grid-row:2;font-size:clamp(48px,20dvh,110px)}body.driving #speedUnit{grid-column:1;grid-row:3}body.driving #tiles{grid-column:2;grid-row:2/4;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));margin:0}body.driving #live .row{grid-column:1/-1}body.driving #msg{display:none}body.driving #live .tile strong{font-size:clamp(11px,3.8dvh,19px)}}
 nav button[aria-current="page"]{background:#b91c1c;border-color:#ef4444;color:white;font-weight:700}#buildTag{position:fixed;right:8px;top:4px;font-size:10px;color:#aab7c5;z-index:1000;pointer-events:none}#streetMap{position:relative;isolation:isolate;overflow:hidden;z-index:0;contain:paint;width:100%;height:300px;max-width:100%;touch-action:none}nav{z-index:1200}#buildTag{z-index:1300}.apex-car-icon{background:transparent;border:0}.apex-car-icon svg{display:block;width:36px;height:36px;filter:drop-shadow(0 1px 3px #000)}#mapLegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#bac6d3;margin:6px 0}#streetMap[hidden],#map[hidden]{display:none!important} .setupGrid,.channelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setupGrid label{margin:0;min-width:0;font-size:14px}.setupGrid select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:48px;padding:8px;font-size:16px}.channelGrid label{margin:0;display:flex;align-items:center;gap:6px;background:#1c2530;padding:9px;border-radius:8px;font-size:13px}.channelGrid input{accent-color:#55d9a1}.channelPlot{margin:8px 0}.channelPlot canvas{display:block;touch-action:pan-y}.channelPlot small{display:block;margin:4px 0}.row>button:not(.primary){flex:1;min-width:0}#analysis .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#analysis .row button{font-size:13px;padding:10px 4px;min-height:48px}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;box-sizing:border-box}nav button{min-width:0;width:100%;padding:10px 2px;font-size:clamp(10px,2.8vw,14px)}#history{max-width:100%}#graph[hidden]{display:none}#replayDock{position:fixed;left:0;right:0;bottom:var(--nav-height,64px);z-index:1199;background:#10151c;border-top:1px solid #526174;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px;box-sizing:border-box}#replayDock[hidden]{display:none}#replayDock input{width:100%;min-width:0;margin:0;accent-color:#55d9a1}#replayDock span{font-size:12px;font-variant-numeric:tabular-nums}#replayDock button{white-space:nowrap;min-height:44px}body.replay-open{padding-bottom:calc(var(--nav-height,64px) + 90px)}#playback{display:none!important}summary{cursor:pointer;padding:12px 0;color:#55d9a1;font-weight:bold}#quickSummary{font-size:16px;line-height:1.5}#readiness{margin-top:10px}#presets button{min-width:0}#weatherEnabled,#weatherProvider{width:100%}#garage> .garageActions{margin-inline:14px}#garage .garageActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}#garage .garageActions>select,#garage .garageActions>button{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:10px 6px;font-size:clamp(12px,3.6vw,16px)}#garage .garageActions>button{justify-self:end}#garage #lockBaseline{display:block;width:100%;box-sizing:border-box;margin-top:10px;background:#b91c1c;border-color:#ef4444;color:#fff;font-weight:700}
 :root{--control-gap:10px;--control-radius:8px;--control-height:48px}
@@ -249,7 +249,7 @@ body.driving #driveCluster #clusterContent .tile.dual43[data-stack43=true]{grid-
 #protection56 #interval56{width:auto;min-width:64px;margin:0;flex:none;}
 #protection56 label:not(.backupInterval58),#updates57 label{display:flex;align-items:center;gap:8px;}
 #protection56 input[type=checkbox],#updates57 input[type=checkbox]{flex:none;margin:0;}
-</style><header><h1>APEX <small style="font-size:12px">159</small></h1></header><span id="buildTag">APEX 159</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</style><header><h1>APEX <small style="font-size:12px">160</small></h1></header><span id="buildTag">APEX 160</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
 // SECTION 01: DOM helpers, telemetry state, GPS sampling and display.
 function timeout35(){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(15000);const c=new AbortController();setTimeout(()=>c.abort(),15000);return c.signal;}
 const $=id=>document.getElementById(id);let resumeGap74=false;let samples=[],watch=null,current=null,isDemo=false;let unit='MPH';try{unit=localStorage.getItem('apexUnit')||unit}catch{}$('unit').value=unit;const fmt=(v,d=1)=>Number.isFinite(v)?((Math.abs(v)<0.5*10**(-d)?0:v).toFixed(d)):'—';const sp=v=>Number.isFinite(v)?v*(unit==='MPH'?2.236936:unit==='M/S'?1:unit==='KNOTS'?1.943844:3.6):null;const tile=(n,v)=>`<div class="tile"><small>${n}</small><strong>${v}</strong></div>`;function show(s){$('speed').textContent=fmt(sp(s?.speed),0);$('speedUnit').textContent=unit;$('tiles').innerHTML=tile('Acceleration',fmt(s?.accel,2)+' g')+tile('Heading',fmt(s?.heading,0)+'°')+tile('Latitude',fmt(s?.lat,5))+tile('Longitude',fmt(s?.lon,5))+tile('GPS accuracy',fmt(s?.accuracy,0)+' m')+tile('RPM','—')+tile('Pitch / roll',fmt(s?.pitch,0)+'° / '+fmt(s?.roll,0)+'°')+tile('Vibration RMS',fmt(s?.vibration,2)+' g')+tile('Sound RMS',fmt(s?.sound,1)+' dBFS')+tile('Weather',weatherLabel(s))};function append(p){const c=p.coords;let s={t:p.timestamp,lat:c.latitude,lon:c.longitude,speed:c.speed,heading:c.heading,accuracy:c.accuracy,altitude:c.altitude,accel:null};const gap=resumeGap74;resumeGap74=false;if(gap)s.gapBefore74=true;correctGPS(s,gap?null:samples.at(-1));let prev=gap?null:samples.at(-1);if(prev&&s.t-prev.t<=3000&&Number.isFinite(prev.speed)&&Number.isFinite(s.speed)&&s.t>prev.t)s.accel=(s.speed-prev.speed)/((s.t-prev.t)/1000)/9.80665;Object.assign(s, sensorSnapshot());s.weather=weatherFor(s);power53(s,prev);samples.push(s);current=s;autoZero56(s);show(s);requestWeather(s);$('status').textContent='Recording · '+samples.length+' GPS samples';}function save(){if(!recording)put56('legacy73',{samples,isDemo}).catch(e=>storageNotice73('Session save failed: '+e.message));}$('start').onclick=()=>{if(!navigator.geolocation||!isSecureContext){$('msg').textContent='GPS requires a secure HTTPS page and supported browser.';return}samples=[];isDemo=false;current=null;show(null);$('start').disabled=true;$('demo').disabled=true;$('stop').disabled=false;$('status').textContent='Waiting for GPS';watch=navigator.geolocation.watchPosition(append,e=>{$('msg').textContent='GPS: '+e.message;if(e.code===1)$('stop').click();else resumeGap74=true;},{enableHighAccuracy:true,maximumAge:0,timeout:20000})};function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('start').disabled=false;$('demo').disabled=false;$('stop').disabled=true;$('status').textContent='Stopped · '+samples.length+' samples';save();render()};$('stop').onclick=stop;$('demo').onclick=()=>{isDemo=true;samples=Array.from({length:61},(_,i)=>({t:1700000000000+i*1000,lat:30.7+.003*Math.sin(i/60*2*Math.PI),lon:-88.1+.004*Math.cos(i/60*2*Math.PI),speed:20+8*Math.sin(i/5),heading:(i*6)%360,accuracy:null,accel:i?8*(Math.sin(i/5)-Math.sin((i-1)/5))/9.80665:null}));current=samples.at(-1);show(current);$('status').textContent='SIMULATED SESSION';save();tab('analysis')};function tab(id){document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});for(let x of ['live','route','race','analysis','garage','vehicle'])$(x).hidden=x!==id;if(id==='analysis')render();if(id==='garage')garage();if(id==='live'&&document.body.classList.contains('driving'))window.scrollTo(0,0)};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));$('unit').onchange=()=>{unit=$('unit').value;try{localStorage.setItem('apexUnit',unit)}catch{}show(current);render()};function plot(id,xy,idx){let c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.strokeStyle='#55d9a1';ctx.lineWidth=3;ctx.beginPath();let active=false;xy.forEach(p=>{if(!p){active=false;return}if(active)ctx.lineTo(...p);else ctx.moveTo(...p);active=true});ctx.stroke();if(id==='graph'){let x=30+idx/Math.max(1,samples.length-1)*(c.width-60);ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke()}if(xy[idx]){ctx.fillStyle='white';ctx.beginPath();ctx.arc(...xy[idx],7,0,Math.PI*2);ctx.fill()}}function routeXY(){if(!samples.length)return [];let a=samples[0],cos=Math.cos(a.lat*Math.PI/180),pts=samples.map(s=>[(s.lon-a.lon)*111195*cos,(s.lat-a.lat)*111195]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys),scale=Math.min(640/Math.max(50,maxX-minX),220/Math.max(50,maxY-minY));return pts.map(p=>[350+(p[0]-(minX+maxX)/2)*scale,140-(p[1]-(minY+maxY)/2)*scale])}function render(){let n=samples.length;$('cursor').max=Math.max(0,n-1);let i=Math.min(+ $('cursor').value,Math.max(0,n-1));let s=samples[i];$('summary').textContent=(isDemo?'SIMULATED · ':'GPS · ')+n+' samples · '+(s?new Date(s.t).toLocaleTimeString():'No session');if(!n){plot('map',[],0);plot('graph',[],0);$('replay').innerHTML='';return}plot('map',routeXY(),i);let key=$('channel').value, val=s=>key==='speed'?sp(s.speed):s[key],lo=Infinity,hi=-Infinity;for(const s of samples){let v=val(s);if(Number.isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}plot('graph',samples.map((s,j)=>Number.isFinite(val(s))?[30+j/Math.max(1,n-1)*640,210-(val(s)-lo)/(hi-lo||1)*180]:null),i);$('replay').innerHTML=tile('Speed',fmt(sp(s.speed),0)+' '+unit)+tile('Elapsed',fmt((s.t-samples[0].t)/1000,0)+' s')+tile('Latitude',fmt(s.lat,5))+tile('Longitude',fmt(s.lon,5))+tile('Acceleration',fmt(s.accel,2)+' g')+tile('Vibration RMS',fmt(s.vibration,2)+' g')+tile('Sound RMS',fmt(s.sound,1)+' dBFS')+tile('Pitch / roll',fmt(s.pitch,0)+'° / '+fmt(s.roll,0)+'°')+tile('Weather',weatherLabel(s))+tile('Weather source',esc(s.weather?.source||'Unavailable'))+tile('Wind',fmt(s.weather?.wind,1)+' km/h')+tile('Humidity',fmt(s.weather?.humidity,0)+' %')+tile('Pressure',fmt(s.weather?.pressure,1)+' hPa')};$('cursor').oninput=render;$('map').onclick=e=>{if(!samples.length)return;let r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*700,y=(e.clientY-r.top)/r.height*280;let best=Infinity,k=0;routeXY().forEach((p,i)=>{let d=(p[0]-x)**2+(p[1]-y)**2;if(d<best){best=d;k=i}});$('cursor').value=k;render()};$('graph').onclick=e=>{let r=e.target.getBoundingClientRect();$('cursor').value=Math.max(0,Math.min(samples.length-1,Math.round(((e.clientX-r.left)/r.width*700-30)/640*(samples.length-1))));render()};$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:2,isDemo,samples,metadata,events,motionLog,soundLog},null,2)],{type:'application/json'}));a.download='APEX-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};try{let s=JSON.parse(localStorage.getItem('apexSession'));if(s&&Array.isArray(s.samples)){samples=s.samples;isDemo=s.isDemo;current=samples.at(-1);$('status').textContent=isDemo?'SIMULATED SESSION':'Saved session'}}catch{}show(current);
@@ -5809,6 +5809,225 @@ dialog.pick159 .list159 button:disabled{opacity:.4}
 dialog.pick159 .acts159{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
 dialog.pick159 .acts159 button{min-height:44px}
 #dash159 .preview90{outline:none!important;box-shadow:none!important;border-color:transparent!important}
+/* 160: new live dashboards */
+#theme13{display:none!important}
+#dash160{position:absolute;z-index:5;overflow:hidden;container-type:size;border-radius:12px;background:#07090c;color:#eef2f6;display:flex;flex-direction:column;gap:1.2cqmin;padding:1.2cqmin;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#dash160[hidden]{display:none}
+#dash160 small{color:#9aa4b1;font-size:clamp(9px,2.6cqmin,14px);letter-spacing:.06em}
+#dash160 section{background:#0e1217;border:1px solid #232a33;border-radius:12px;padding:1.4cqmin;display:flex;flex-direction:column;min-height:0}
+.hdr160{display:flex;gap:2cqmin;align-items:center;font-size:clamp(10px,2.8cqmin,15px);color:#c8d0d9}
+.hdr160 [data-obd160]{color:#9aa4b1}.hdr160 .on160{color:#3ddc84}
+.hdr160 b{margin-left:auto;color:#ef4444;border:1px solid #ef4444;border-radius:6px;padding:0 6px;font-size:.85em}
+.ftr160{flex:0 0 auto;font-size:clamp(8px,2.3cqmin,12px);color:#8a94a3;border-top:1px solid #232a33;padding-top:.8cqmin;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* tiles */
+.dt160{position:relative;background:#11161c;border:1px solid #262e38;border-radius:10px;padding:1cqmin 1.4cqmin;display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;overflow:hidden}
+.dt160 .lb160{font-size:clamp(8px,2.4cqmin,13px);color:#a9b3bf;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dt160 .vv160{display:flex;align-items:baseline;gap:.3em;white-space:nowrap;min-width:0}
+.dt160 .vv160 b{font-weight:800;font-size:clamp(14px,6cqmin,40px);line-height:1.05;overflow:hidden;text-overflow:ellipsis}
+.dt160 .vv160 span{font-size:clamp(9px,2.8cqmin,16px);color:#c5ccd5}
+.dt160 .sub160{font-style:normal;font-size:clamp(8px,2.2cqmin,12px);color:#8a94a3}
+.dt160 .bar160{display:block;position:relative;height:clamp(4px,1.3cqmin,9px);background:#1d242c;border-radius:4px;margin-top:.6cqmin;overflow:hidden}
+.dt160 .bar160 s{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#4fc3f7,#3ddc84);border-radius:4px}
+.dt160 .bar160 u{position:absolute;top:0;bottom:0;width:2px;background:#fff;opacity:.8;text-decoration:none}
+.dt160.nobar160 .bar160{display:none}
+.dt160 .tag160{background:none;font-size:clamp(7px,2cqmin,11px);font-weight:700;letter-spacing:.06em;color:#8a94a3;border:1px solid currentColor;border-radius:4px;padding:0 4px;align-self:flex-start;margin-top:.5cqmin}
+.dt160 .tag160:empty{display:none}
+.dt160 .tag160.green{color:#3ddc84}.dt160 .tag160.amber{color:#f5a524}.dt160 .tag160.red{color:#ef4444}
+.dt160.meter .bar160{height:clamp(8px,2.6cqmin,16px);background:#1d242c}
+.dt160.meter .bar160 s{background:linear-gradient(90deg,#3aa0ff,#7fd3ff 45%,#ff6b4a 80%,#ef4444)}
+.dt160.meter .vv160{justify-content:flex-end;position:absolute;right:1.4cqmin;top:1cqmin}
+.dt160.chip{flex-direction:row;align-items:baseline;justify-content:flex-start;gap:.6em}
+.dt160.chip .vv160 b{font-size:clamp(11px,3.4cqmin,20px)}
+.dt160.footbar{flex-direction:row;align-items:center;gap:1em;justify-content:flex-start}
+.dt160.footbar .bar160{flex:1;margin:0}
+.dt160.footbar .vv160 b{font-size:clamp(11px,3.4cqmin,20px)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:1.2cqmin;flex:1;min-height:0}
+/* shared big parts */
+.gearbox160{display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #cfd8e3;border-radius:12px;padding:0 2cqmin;min-width:12cqmin}
+.gearbox160 b{font-size:clamp(28px,13cqmin,90px);font-weight:800;line-height:1}
+.big160{display:flex;align-items:baseline;gap:.3em}
+.big160 b{font-size:clamp(30px,14cqmin,100px);font-weight:800;line-height:1}
+.big160 span{font-size:clamp(11px,3.6cqmin,22px);color:#c5ccd5}
+.rpm160 b{font-size:clamp(14px,5cqmin,36px);font-weight:800}.rpm160 span{color:#9aa4b1;margin-left:.3em;font-size:clamp(9px,2.6cqmin,15px)}
+.arc160{width:100%;flex:1 1 auto;min-height:0}
+.arc160 path{fill:none;stroke-linecap:butt}
+.arc160 text{fill:#c9d2dc;font:600 13px system-ui;text-anchor:middle}
+.arc160.main .bg{stroke:#2a3038;stroke-width:26}
+.arc160.main .red{stroke:#5a1d1d;stroke-width:26}
+.arc160.main .fg{stroke:url(#none);stroke:#ef4444;stroke-width:26;filter:drop-shadow(0 0 6px #ef444488)}
+.arc160.jdm .bg{stroke:#2b2620;stroke-width:34;stroke-dasharray:5 3}
+.arc160.jdm .red{stroke:#5c1414;stroke-width:34;stroke-dasharray:5 3}
+.arc160.jdm .fg{stroke:#ff9f1a;stroke-width:34;stroke-dasharray:5 3;filter:drop-shadow(0 0 5px #ff9f1a88)}
+.arc160.jdm text{fill:#f2f2f2;font:700 16px system-ui}
+.gm160{width:100%;height:100%}
+.gm160 circle,.gm160 line{fill:none;stroke:#566070;stroke-width:1.5}
+.gm160 .dot{fill:#ffb020;stroke:none}
+/* MAIN */
+.st-main.port .clu160{flex:1.5 1 0}
+.st-main.port .clurow160{display:flex;align-items:center;justify-content:space-between;gap:2cqmin}
+.st-main.port .vit160{flex:2 1 0}
+.st-main.port .trip160{flex:1.2 1 0;gap:1cqmin}
+.st-main.port section:nth-of-type(2){flex:.8 1 0}
+.st-main .dt160.vital .vv160 b{font-size:clamp(16px,7.5cqmin,48px)}
+.mainL160{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1.25fr 1.2fr;gap:1.2cqmin}
+.st-main.land .spd160{align-items:center;justify-content:space-between}
+.st-main.land .tach160{align-items:center}
+.st-main.land .tach160 .arc160{max-height:45cqh}
+.glat160{text-align:center}.glat160 b{font-size:clamp(14px,6cqmin,40px);display:block}
+.st-main.land .trip160{display:flex;gap:1cqmin;width:100%}
+.st-main.land .trip160 .dt160{flex:1}
+.st-main.land .vit160 .g2{grid-template-rows:1fr 1fr}
+/* RACE */
+.leds160{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:.8cqmin;flex:0 0 auto}
+.leds160 i{height:clamp(10px,4cqmin,26px);border-radius:3px;background:#1a1f25;border:1px solid #2a3038}
+.leds160.race i:nth-child(-n+6).on{background:#2ee66b;box-shadow:0 0 8px #2ee66b}
+.leds160.race i:nth-child(n+7).on{background:#ffb020;box-shadow:0 0 8px #ffb020}
+.leds160.race i:nth-child(n+12).on{background:#ff3b3b;box-shadow:0 0 8px #ff3b3b}
+.leds160.race.flash160 i{animation:flash160 .25s steps(1) infinite}
+@keyframes flash160{50%{background:#fff;box-shadow:0 0 10px #fff}}
+.rl160{display:flex;justify-content:space-between;font-size:clamp(9px,2.6cqmin,14px);color:#c8d0d9}
+.gearbig160{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1 1 0;min-height:0}
+.gearbig160 b{font-size:clamp(50px,30cqmin,240px);font-weight:900;line-height:.9}
+.lt160{display:flex;flex-direction:column;align-items:center}
+.lt160 b{font-size:clamp(22px,10cqmin,70px);font-weight:800;font-variant-numeric:tabular-nums}
+.lt160.box{border:1px solid #2a3038;border-radius:12px;padding:1cqmin}
+.delta160{display:flex;align-items:center;gap:1.5cqmin}
+.delta160 i{flex:1;position:relative;height:clamp(18px,7cqmin,44px);background:#14191f;border:1px solid #2a3038;border-radius:6px;overflow:hidden}
+.delta160 i s{position:absolute;top:0;bottom:0;background:#2ee66b}
+.delta160 i s.slow160{background:#ff3b3b}
+.delta160 i u{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#fff}
+.delta160 > b{font-size:clamp(18px,7cqmin,46px);font-weight:800;color:#2ee66b}
+.delta160 > b.slow160,.f1delta160 > b.slow160{color:#ff3b3b}
+.st-race.port .delta160{flex-wrap:wrap}.st-race.port .delta160 small{width:100%}
+.raceT160{display:grid;grid-template-columns:repeat(4,1fr);gap:1cqmin}
+.raceT160.p{grid-template-columns:repeat(3,1fr);flex:1.1 1 0}
+.raceT160 .dt160 .vv160 b{font-size:clamp(13px,5cqmin,32px)}
+.gtile160{align-items:center;text-align:center}
+.gtile160 svg{height:55%;width:auto;max-width:100%}
+.gtile160 b{font-size:clamp(12px,4cqmin,26px)}
+.raceL160{display:grid;grid-template-columns:1fr 1.2fr;flex:1 1 0;min-height:0;gap:2cqmin;align-items:center}
+.lapcol160{display:flex;flex-direction:column;gap:1cqmin}
+.st-race.land .lt160{align-items:flex-start}
+/* F1 */
+.st-f1{background:repeating-linear-gradient(45deg,#0b0e12 0 3px,#0e1217 3px 6px)!important}
+.leds160.f1 i{border-radius:50%;aspect-ratio:1;height:auto;max-height:clamp(10px,5cqmin,26px);justify-self:center;width:100%}
+.leds160.f1 i:nth-child(-n+5).on{background:#2ee66b;box-shadow:0 0 8px #2ee66b}
+.leds160.f1 i:nth-child(n+6).on{background:#ff3b3b;box-shadow:0 0 8px #ff3b3b}
+.leds160.f1 i:nth-child(n+11).on{background:#6aa8ff;box-shadow:0 0 8px #6aa8ff}
+.leds160.f1.flash160 i{animation:flash160 .25s steps(1) infinite}
+.cap160{display:block}
+.f1rpm160{text-align:center}.f1rpm160 b,.f1top160 b{font-size:clamp(14px,5cqmin,34px);font-weight:700}
+.f1gp160{display:flex;align-items:center;justify-content:center;gap:4cqmin;flex:1.3 1 0;min-height:0}
+.f1gear160{display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid #e8edf3;border-radius:14px;padding:0 4cqmin;background:#0b0d10}
+.f1gear160 b{font-size:clamp(44px,24cqmin,200px);font-weight:900;line-height:1}
+.f1spd160 b{display:block;font-size:clamp(18px,7cqmin,46px);font-weight:800}
+.f1lap160 > div{display:flex;justify-content:space-between;align-items:baseline}
+.f1lap160 > div b{font-size:clamp(20px,8cqmin,54px);font-weight:800;font-variant-numeric:tabular-nums}
+.f1lap160 > div span{font-size:clamp(14px,5cqmin,34px);font-weight:700}
+.delta160.f1{flex-direction:column;align-items:stretch;gap:.6cqmin}
+.delta160.f1 > b{align-self:flex-end}
+.f1panel160{display:grid;grid-template-columns:1fr 1fr;gap:1cqmin}
+.f1panel160.p{flex:.9 1 0}
+.dt160.mini .vv160 b{font-size:clamp(12px,4.4cqmin,30px);color:#3ddc84}
+.dt160.ers .bar160{height:clamp(8px,2.8cqmin,18px)}
+.dt160.ers .bar160 s{background:linear-gradient(90deg,#3d8bff,#4fc3f7)}
+.dt160.ers .vv160{position:absolute;right:1.4cqmin;top:.8cqmin}
+.dt160.ers .vv160 b{color:#4fc3f7;font-size:clamp(11px,3.6cqmin,22px)}
+.f1grid160{display:grid;grid-template-columns:repeat(3,1fr);gap:1cqmin}
+.f1grid160.p{flex:1.4 1 0}
+.f1grid160 .dt160{align-items:center;text-align:center}
+.f1grid160 .vv160 b{font-size:clamp(12px,4.6cqmin,30px)}
+.f1top160{display:flex;align-items:center;gap:2cqmin}.f1top160 .leds160{flex:1}
+.f1L160{flex:1;min-height:0;display:grid;grid-template-columns:1.2fr .9fr 1.1fr 1.6fr;grid-template-rows:1.6fr 1fr;gap:1.2cqmin}
+.f1L160 .f1panel160{grid-row:1;grid-column:1}
+.f1L160 .f1gear160{grid-row:1;grid-column:2}
+.f1L160 .f1mid160{grid-row:1;grid-column:3;display:grid;gap:1.2cqmin}
+.f1box160{background:#0b0d10;border:1px solid #2a3038;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.f1box160 b{font-size:clamp(16px,7cqmin,48px);font-weight:800}
+.f1L160 .f1grid160{grid-row:1/3;grid-column:4;grid-template-columns:1fr 1fr}
+.f1L160 .f1bar160{grid-row:2;grid-column:1;display:flex}.f1L160 .f1bar160 .dt160{flex:1}
+.f1delta160{grid-row:2;grid-column:2/4;background:#2ee66b;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#062}
+.f1delta160 b{font-size:clamp(20px,10cqmin,70px);font-weight:900;color:#04140a}
+.f1delta160 > b.slow160{color:#fff}.f1delta160:has(b.slow160){background:#c62828}
+.f1delta160 small{color:#0b3!important}
+/* JDM */
+.st-jdm{background:#060606!important;font-family:"Avenir Next Condensed","Arial Narrow",system-ui,sans-serif}
+.st-jdm .dt160 .vv160 b,.seg160 b,.st-jdm [data-rpm160x],.st-jdm [data-gtot160]{color:#ffa31a;font-family:ui-monospace,"SF Mono",Menlo,monospace;font-style:italic;font-weight:800;text-shadow:0 0 8px #ff8c0066}
+.jdmarc160{position:relative;flex:2.2 1 0;min-height:0}
+.jdmarc160 .arc160{position:absolute;inset:0;height:100%}
+.jdmrpm160.p{position:absolute;right:2cqmin;top:20%;text-align:right}
+.jdmrpm160.p b{display:block;font-size:clamp(14px,5.5cqmin,36px)}
+.jdmgs160.p{position:absolute;left:28%;right:2cqmin;bottom:2cqmin;display:flex;gap:3cqmin;align-items:flex-end;justify-content:space-between}
+.seg160{display:flex;flex-direction:column;align-items:center}
+.seg160 b{font-size:clamp(30px,15cqmin,110px);line-height:1}
+.seg160.box{border:2px solid #ffa31a;border-radius:8px;padding:0 2cqmin}
+.seg160.spd{flex-direction:row;align-items:baseline;gap:.3em}.seg160.spd span{color:#ffa31a}
+.seg160 small{color:#ffb84d!important}
+.st-jdm .dt160{background:#0d0b08;border-color:#3a2c18}
+.st-jdm .dt160 .bar160{background:repeating-linear-gradient(90deg,#2a2318 0 5px,#0d0b08 5px 7px)}
+.st-jdm .dt160 .bar160 s{background:repeating-linear-gradient(90deg,#ffa31a 0 5px,transparent 5px 7px)}
+.st-jdm .dt160.meter .bar160 s{background:repeating-linear-gradient(90deg,#41d65a 0 5px,transparent 5px 7px)}
+.st-jdm .sub160{color:#c9a46a!important}
+.jdmgrid160{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:1.2cqmin;flex:3 1 0;min-height:0}
+.jdmgrid160 .dt160 .vv160{justify-content:flex-end}
+.jdmgrid160 .dt160 .vv160 b{font-size:clamp(16px,8cqmin,52px)}
+.jdmgrid160 .gtile160{flex-direction:row;gap:2cqmin;justify-content:space-around}
+.jdmgrid160 .gtile160 svg{height:80%}
+.jdmtop160{flex:1.1 1 0;min-height:0}.jdmtop160 .arc160{height:100%}
+.jdmrpm160:not(.p){display:flex;align-items:baseline;gap:1.5cqmin;font-size:clamp(11px,3.4cqmin,20px)}
+.jdmrpm160:not(.p) b{font-size:clamp(16px,6cqmin,40px)}
+.jdmrpm160 mark{margin-left:auto;background:none;color:#5a4a33;font-weight:700}.jdmrpm160 mark.on{color:#ffa31a}
+.jdmL160{flex:3 1 0;min-height:0;display:grid;grid-template-columns:1fr 2fr;gap:1.2cqmin}
+.jdmleft160{display:grid;grid-template-rows:1fr 1fr;gap:1.2cqmin;min-height:0}
+.jdmleft160 .jdmgs160{display:flex;align-items:center;justify-content:space-around;border:1px solid #3a2c18;border-radius:10px}
+.jdmg160{display:flex;align-items:center;gap:2cqmin;border:1px solid #3a2c18;border-radius:10px;padding:1cqmin}
+.jdmg160 svg{height:90%;width:auto}.jdmg160 b{display:block;font-size:clamp(14px,6cqmin,40px)}
+.jdmrows160{display:grid;grid-template-rows:repeat(6,1fr);gap:.8cqmin;min-height:0}
+.dt160.row{display:grid;grid-template-columns:1.1fr 1fr 1.6fr;align-items:center;gap:1cqmin;padding:.4cqmin 1.2cqmin}
+.dt160.row .lb160{grid-column:1;grid-row:1}
+.dt160.row .sub160{grid-column:1;grid-row:2;font-size:clamp(7px,1.8cqmin,10px)}
+.dt160.row .vv160{grid-column:2;grid-row:1/3;justify-content:flex-end}
+.dt160.row .vv160 b{font-size:clamp(12px,5cqmin,32px)}
+.dt160.row .bar160{grid-column:3;grid-row:1/3;height:60%;margin:0}
+.dt160.row .tag160{display:none}
+.dt160 .sub160:empty::before{content:attr(data-kana)}
+/* 160 layout fixes */
+body.dash160on #powerBar53{display:none!important}
+.dt160.meter,.dt160.ers{display:grid!important;grid-template-columns:1fr auto;align-items:baseline;column-gap:1cqmin}
+.dt160.meter .vv160,.dt160.ers .vv160{position:static!important;grid-column:2;grid-row:1}
+.dt160.meter .lb160,.dt160.ers .lb160{grid-column:1;grid-row:1}
+.dt160.meter .bar160,.dt160.ers .bar160{grid-column:1/-1;grid-row:2}
+.dt160.meter .sub160,.dt160.ers .sub160{grid-column:1;grid-row:3}
+.dt160.meter .tag160,.dt160.ers .tag160{grid-column:2;grid-row:3;justify-self:end}
+.dt160.meter .vv160 b{font-size:clamp(13px,4.4cqmin,28px)}
+.st-main.port .clu160{flex:2.4 1 0}
+.st-main.port .vit160{flex:1.9 1 0}
+.st-main.port section:nth-of-type(2){flex:.65 1 0}
+.st-main.port .trip160{flex:1.05 1 0}
+.st-main.land .spd160{justify-content:space-evenly}
+.st-main.land .spd160 .dt160{width:100%}
+.st-main.land .big160 b{font-size:clamp(24px,13cqmin,90px)}
+.st-main.land .gearbox160 b{font-size:clamp(20px,10cqmin,70px)}
+.st-race.land .raceL160{flex:1.5 1 0}
+.st-race.land .raceT160{flex:1 1 0;min-height:0;grid-template-columns:repeat(7,1fr);grid-template-rows:1fr}
+.st-race.land .gearbig160 b{font-size:clamp(40px,34cqh,220px)}
+.st-race.land .lt160 b{font-size:clamp(20px,16cqh,80px)}
+.st-race .raceT160 .dt160{min-height:0}
+.st-race.port .raceT160.p{grid-template-rows:1fr 1fr 1fr}
+.st-jdm.land .jdmtop160{flex:1.3 1 0}
+.st-jdm.land .jdmL160{flex:3 1 0}
+.st-jdm.land .jdmg160 svg{height:100%;max-height:100%}
+.st-jdm.land .jdmleft160 > *{min-height:0;overflow:hidden}
+.st-jdm.land .seg160 b{font-size:clamp(22px,16cqh,90px)}
+.st-f1.land .f1gear160 b{font-size:clamp(36px,30cqh,180px)}
+.raceT160.p > :last-child:nth-child(3n+1){grid-column:1/-1}
+#dash159 .fixed159{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+#dash159 .fixed159 span{font-size:12px;color:#9aa4b1;border:1px dashed #3a424d;border-radius:8px;padding:4px 8px}
+#dash159 .slots159{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#dash159 .slots159 > :last-child:nth-child(odd){grid-column:1/-1}
+#dash159 .sty159.st-jdm .alt159 b{color:#ffa31a}
+#dash159 .sty159.st-f1 .alt159 b{color:#3ddc84}
+#dash159 .sty159.st-race .alt159{border-color:#3a2a2a}
 </style>
 <script>
 // ============================================================
@@ -25534,7 +25753,9 @@ function warnTick148() {
     }
   };
   // The Primary view (without the half map) already shows cautions in its own tiles.
-  if (!recording || (dv === "Primary" && mapMode90 !== "half")) return hide();
+  // The new dashboards (160) and Telemetry cover the old view, so they use this overlay too.
+  const covered = $("dash160")?.hidden === false || $("tele157")?.hidden === false;
+  if (!recording || (dv === "Primary" && mapMode90 !== "half" && !covered)) return hide();
   const c = ctx90(),
     cfg = modeCfg90(c.mode),
     warn = warnings95(c, cfg);
@@ -26727,7 +26948,7 @@ function sample157() {
   const P = T157.pk;
   // Peaks count only while the car is moving and the reading is physically possible for a road
   // vehicle (handling the phone while parked can read several g).
-  const ok = (r.speed ?? 0) > 1.5 && (r.g ?? 0) <= 2.5 && Math.abs(lat ?? 0) <= 2.5 && Math.abs(lon ?? 0) <= 2.5;
+  const ok = (!fin90(r.speed) || r.speed > 1.5) && (r.g ?? 0) <= 2.5 && Math.abs(lat ?? 0) <= 2.5 && Math.abs(lon ?? 0) <= 2.5;
   if (!ok) return T157.on && !document.hidden && safe91(paint157);
   if (r.g != null) P.g = Math.max(P.g, r.g);
   if (lat != null) lat > 0 ? (P.latR = Math.max(P.latR, lat)) : (P.latL = Math.max(P.latL, -lat));
@@ -26837,6 +27058,7 @@ function gCircle157(id) {
   <text x="180" y="20" class="ax157">BRAKE</text><text x="180" y="354" class="ax157">ACCEL</text>
   <text x="12" y="180" class="ax157" transform="rotate(-90 12 180)">RIGHT TURN</text><text x="348" y="180" class="ax157" transform="rotate(90 348 180)">LEFT TURN</text>
   <path id="${id}env" fill="none" stroke="${C157.orange}" stroke-width="3" opacity=".9"/><g id="${id}pk"></g>
+  <path id="${id}trail" fill="none" stroke="${C157.cyan}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
   <line id="${id}vec" x1="180" y1="180" x2="180" y2="180" stroke="${C157.cyan}" stroke-width="4" stroke-linecap="round"/>
   <circle id="${id}dot" cx="180" cy="180" r="11" fill="${C157.cyan}" stroke="#d8f3ff" stroke-width="3"/><path d="M172,180h16M180,172v16" stroke="#9fdcff" stroke-width="2"/></svg>`;
 }
@@ -26885,6 +27107,11 @@ function paintCircle157(id) {
     k = Math.min(1, (S * 1.02) / Math.max(1e-6, Math.hypot(lat, lon))),
     x = 180 - px(lat * Math.min(1, k)),
     y = 180 + px(lon * Math.min(1, k));
+  // Live trace: where the dot has been over the last 3 seconds.
+  const tr = T157.buf
+    .filter((b) => b.t > Date.now() - 3000 && b.lat != null && b.lon != null)
+    .map((b) => [180 - px(Math.max(-S, Math.min(S, b.lat))), 180 + px(Math.max(-S, Math.min(S, b.lon)))]);
+  $(id + "trail")?.setAttribute("d", tr.length > 1 ? "M" + tr.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join("L") : "");
   $(id + "vec")?.setAttribute("x2", x.toFixed(1));
   $(id + "vec")?.setAttribute("y2", y.toFixed(1));
   $(id + "dot")?.setAttribute("cx", x.toFixed(1));
@@ -27138,6 +27365,341 @@ function placeTele157() {
   build157();
 }
 // ============================================================
+// SECTION 160 (Overhaul item 2a): new live dashboards — Main (general use), Race car, Modern F1
+// and JDM digital — replacing the older Primary / Detail / Driving DNA layouts.
+// Each drive mode picks one as its Primary view; swiping moves through the others, then Telemetry
+// and Map. Each has fixed parts (shift lights, gear, speed, rev arc, lap and delta) and tiles you
+// choose in Studio → Dashboards. A reading the car doesn't send shows "—", never a made-up value.
+// ============================================================
+const STYLES160 = {
+  main: { n: "Main", slots: ["boost", "oil", "coolant", "iat", "voltage", "distance", "time", "fuel"] },
+  race: { n: "Race car", slots: ["oil", "coolant", "boost", "voltage", "iat", "throttle"] },
+  f1: { n: "Modern F1", slots: ["coolant", "oil", "iat", "cat", "fuel", "voltage", "throttle", "load", "boost", "gForce", "lastLap"] },
+  jdm: { n: "JDM digital", slots: ["boost", "oil", "coolant", "iat", "throttle", "voltage"] },
+};
+// What each slot is used for, by position (so the editor and the dashboard agree).
+const SLOTNAMES160 = {
+  main: ["Meter bar", "Vital 1", "Vital 2", "Vital 3", "Vital 4", "Trip 1", "Trip 2", "Footer bar"],
+  race: ["Tile 1", "Tile 2", "Tile 3", "Tile 4", "Tile 5", "Tile 6"],
+  f1: ["Panel 1", "Panel 2", "Panel 3", "Panel 4", "Bar", "Grid 1", "Grid 2", "Grid 3", "Grid 4", "Grid 5", "Grid 6"],
+  jdm: ["Meter bar", "Row 1", "Row 2", "Row 3", "Row 4", "Row 5"],
+};
+const MODESTYLE160 = { Circuit: "race", Rally: "race", Drag: "jdm" };
+const D160 = { view: null, built: "", peak: {} };
+function dashCfg160(style) {
+  const all = read("apexDash160", {}),
+    d = STYLES160[style].slots,
+    s = all[style]?.slots;
+  // Keep the saved choice when it has the right number of slots and no repeats.
+  return Array.isArray(s) && s.length === d.length && new Set(s).size === s.length ? s.slice() : d.slice();
+}
+function saveDash160(style, slots) {
+  const all = read("apexDash160", {});
+  all[style] = { slots };
+  write("apexDash160", all);
+  D160.built = "";
+}
+function primaryStyle160(mode = metadata?.mode || $("mode")?.value || "Daily") {
+  const s = read("apexDashMode160", {})[mode];
+  return STYLES160[s] ? s : MODESTYLE160[mode] || "main";
+}
+
+// ---------- Values ----------
+// Splits a tile's text into a big number and its unit ("198°F/92°C" → 198, °F, 92°C).
+function parts160(key, c) {
+  const m = M90[key];
+  let t = "—";
+  try {
+    t = m ? String(m.f(c) ?? "—") : "—";
+  } catch {}
+  const tm = /^(-?[\d.,]+)\s*(°F)\/(-?[\d.,]+°C)$/.exec(t);
+  if (tm) return { v: tm[1], u: tm[2], sub: tm[3], t };
+  const nm = /^([-+]?[\d.,:]+)\s*(.*)$/.exec(t);
+  return nm ? { v: nm[1], u: nm[2], sub: "", t } : { v: t, u: "", sub: "", t };
+}
+// Numbers for bars and status tags (only for readings with a sensible range).
+const BAR160 = {
+  coolant: { get: (c) => c.o.coolant, lo: 40, hi: 130, st: (v) => (v < 70 ? ["WARMING UP", "amber"] : v > 108 ? ["HOT", "red"] : ["NORMAL", "green"]) },
+  oil: { get: (c) => c.o.oil, lo: 40, hi: 150, st: (v) => (v < 70 ? ["WARMING UP", "amber"] : v > 130 ? ["HOT", "red"] : ["OPTIMAL", "green"]) },
+  iat: { get: (c) => c.o.iat, lo: -10, hi: 80, st: (v) => (v > 60 ? ["HOT AIR", "amber"] : ["NORMAL", "green"]) },
+  cat: { get: (c) => c.o.cat, lo: 200, hi: 950 },
+  voltage: { get: (c) => c.o.voltage, lo: 11, hi: 15.5, st: (v) => (v < 12.2 ? ["LOW", "red"] : v >= 13.3 ? ["CHARGING", "green"] : ["BATTERY", "amber"]) },
+  fuel: { get: (c) => c.o.fuel, lo: 0, hi: 100, st: (v) => (v < 12 ? ["LOW FUEL", "red"] : null) },
+  throttle: { get: (c) => c.o.throttle, lo: 0, hi: 100 },
+  pedal: { get: (c) => c.o.pedal, lo: 0, hi: 100 },
+  load: { get: (c) => c.o.load, lo: 0, hi: 100 },
+  boost: { get: (c) => (fin90(c.o.map) && fin90(c.o.baro) ? (c.o.map - c.o.baro) * 0.145038 : null), lo: -15, hi: 25 },
+  map: { get: (c) => c.o.map, lo: 0, hi: 250 },
+  rpm: { get: (c) => c.o.rpm, lo: 0, hi: 8000 },
+  gForce: { get: (c) => c.s?.gForce46, lo: 0, hi: 1.5 },
+};
+const KANA160 = { oil: "油温", coolant: "水温", iat: "吸気温度", boost: "ブースト", throttle: "アクセル開度", voltage: "電圧", fuel: "燃料", load: "負荷" };
+function redline160(c) {
+  const cfg = modeCfg90(metadata?.mode || $("mode")?.value || "Daily"),
+    shift = shiftPoint90(cfg, c.box || {}),
+    red = c.box?.redline || (shift ? shift / 0.97 : null);
+  return { red: red || 7000, shift: shift || (red ? red * 0.97 : 6500), known: !!red, start: (cfg.startPct || 70) / 100 };
+}
+const num160 = (s) => {
+  const m = /-?\d+(\.\d+)?/.exec(String(s || ""));
+  return m ? +m[0] : null;
+};
+
+// ---------- Building blocks ----------
+function tileHTML160(style, i, variant = "") {
+  return `<div class="dt160 ${variant}" data-slot160="${i}"><small class="lb160"></small><div class="vv160"><b></b><span></span></div><em class="sub160"></em><i class="bar160"><s></s><u></u></i><mark class="tag160"></mark></div>`;
+}
+// A curved rev band along a Bezier: P0 → C → P1 (viewBox 400×200).
+function bez160(t, P) {
+  const [a, c, b] = P,
+    u = 1 - t;
+  return [u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]];
+}
+function bandPath160(P, f) {
+  const n = Math.max(2, Math.round(60 * f)),
+    pts = [];
+  for (let i = 0; i <= n; i++) pts.push(bez160((i / n) * f, P));
+  return "M" + pts.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join("L");
+}
+function arcSVG160(id, P, scheme) {
+  return `<svg class="arc160 ${scheme}" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet"><path class="bg" d="${bandPath160(P, 1)}"/><path class="red" id="${id}red"/><path class="fg" id="${id}fg"/><g id="${id}tk"></g></svg>`;
+}
+function ledsHTML160(n, scheme) {
+  return `<div class="leds160 ${scheme}" data-leds160="${n}">${Array.from({ length: n }, () => "<i></i>").join("")}</div>`;
+}
+function gMini160() {
+  return `<svg class="gm160" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="12"/><line x1="4" y1="50" x2="96" y2="50"/><line x1="50" y1="4" x2="50" y2="96"/><circle class="dot" data-gdot160 cx="50" cy="50" r="6"/></svg>`;
+}
+
+// ---------- Layouts (portrait / landscape) ----------
+const ARC160 = {
+  main: [[20, 175], [150, 40], [385, 30]],
+  jdm: [[30, 195], [35, 25], [385, 18]],
+  jdmL: [[10, 120], [200, 95], [390, 70]],
+};
+function layout160(style, land) {
+  const T = (i, v) => tileHTML160(style, i, v),
+    head = `<div class="hdr160"><span data-clock160></span><span data-obd160></span><b data-mode160></b></div>`;
+  if (style === "main")
+    return land
+      ? `${head}<div class="mainL160"><section class="spd160"><small>SPEED</small><div class="gearbox160"><b data-gear160>—</b><small>GEAR</small></div><div class="big160"><b data-speed160>—</b><span data-sunit160></span></div><small>SPEED</small>${T(0, "meter")}</section>
+      <section class="tach160"><small>TACHOMETER &amp; LOAD</small>${arcSVG160("mA", ARC160.main, "main")}<div class="rpm160"><b data-rpm160>—</b><span>RPM</span></div><div class="glat160"><b data-glat160>—</b><small>LATERAL G</small></div><div class="trip160">${T(5, "chip")}${T(6, "chip")}</div></section>
+      <section class="vit160"><small>DAILY VITALS</small><div class="g2">${T(1, "vital")}${T(2, "vital")}${T(3, "vital")}${T(4, "vital")}</div></section></div>
+      <div class="ftr160">${T(7, "footbar")}</div>`
+      : `${head}<section class="clu160"><small>PRIMARY DRIVE CLUSTER</small>${arcSVG160("mA", ARC160.main, "main")}<div class="clurow160"><div class="rpm160 sm"><b data-rpm160>—</b><span>RPM</span></div><div class="gearbox160"><b data-gear160>—</b><small>GEAR</small></div><div class="big160"><b data-speed160>—</b><span data-sunit160></span></div></div></section>
+      <section><small>METER</small>${T(0, "meter")}</section>
+      <section class="vit160"><small>DAILY VITALS</small><div class="g2">${T(1, "vital")}${T(2, "vital")}${T(3, "vital")}${T(4, "vital")}</div></section>
+      <section class="trip160"><small>TRIP &amp; EFFICIENCY</small>${T(7, "footbar")}<div class="g2">${T(5, "chip")}${T(6, "chip")}</div></section>`;
+  if (style === "race")
+    return land
+      ? `${ledsHTML160(20, "race")}<div class="rl160"><span data-rpm160x></span><span data-red160></span></div>
+      <div class="raceL160"><div class="gearbig160"><b data-gear160>—</b><small>GEAR</small></div><div class="lapcol160"><div class="lt160"><b data-lap160>—</b><small data-lapn160></small></div><div class="delta160"><i><s data-dbar160></s><u></u></i><b data-delta160>—</b></div><small data-best160></small></div></div>
+      <div class="raceT160">${T(0)}${T(1)}<div class="dt160 gtile160">${gMini160()}<b data-gtot160>—</b><small>G</small></div>${T(2)}${T(3)}${T(4)}${T(5)}</div>
+      <div class="ftr160 txt" data-foot160></div>`
+      : `${ledsHTML160(16, "race")}<div class="rl160"><span data-rpm160x></span><span data-red160></span></div>
+      <div class="gearbig160"><b data-gear160>—</b><small>GEAR</small></div>
+      <div class="lt160 box"><b data-lap160>—</b><small data-lapn160></small></div>
+      <div class="delta160"><i><s data-dbar160></s><u></u></i><b data-delta160>—</b><small data-best160></small></div>
+      <div class="raceT160 p">${T(0)}${T(1)}<div class="dt160 gtile160">${gMini160()}<b data-gtot160>—</b><small>G</small></div>${T(2)}${T(3)}${T(4)}${T(5)}</div>
+      <div class="ftr160 txt" data-foot160></div>`;
+  if (style === "f1")
+    return land
+      ? `<div class="f1top160">${ledsHTML160(15, "f1")}<b data-rpm160x></b></div>
+      <div class="f1L160"><div class="f1panel160">${T(0, "mini")}${T(1, "mini")}${T(2, "mini")}${T(3, "mini")}</div>
+      <div class="f1gear160"><b data-gear160>—</b><small>GEAR</small></div>
+      <div class="f1mid160"><div class="f1box160"><b data-speed160>—</b><span data-sunit160></span><small>SPEED</small></div><div class="f1box160"><b data-lap160>—</b><small data-lapn160></small></div></div>
+      <div class="f1grid160">${T(5)}${T(6)}${T(7)}${T(8)}${T(9)}${T(10)}</div>
+      <div class="f1bar160">${T(4, "ers")}</div><div class="f1delta160"><b data-delta160>—</b><small>DELTA (VS BEST)</small></div></div>
+      <div class="ftr160 txt" data-foot160></div>`
+      : `<small class="cap160">SHIFT LIGHTS</small>${ledsHTML160(15, "f1")}<div class="f1rpm160"><b data-rpm160x></b></div>
+      <div class="f1gp160"><div class="f1gear160"><b data-gear160>—</b><small>GEAR</small></div><div class="f1spd160"><small>SPEED</small><b data-speed160>—</b><span data-sunit160></span></div></div>
+      <section class="f1lap160"><small>CURRENT LAP</small><div><b data-lap160>—</b><span data-lapn160></span></div><small>DELTA</small><div class="delta160 f1"><b data-delta160>—</b><i><s data-dbar160></s><u></u></i></div></section>
+      <small class="cap160">TEMPERATURES</small><div class="f1panel160 p">${T(0, "mini")}${T(1, "mini")}${T(2, "mini")}${T(3, "mini")}</div>
+      ${T(4, "ers")}
+      <small class="cap160">MULTI-METRIC GRID</small><div class="f1grid160 p">${T(5)}${T(6)}${T(7)}${T(8)}${T(9)}${T(10)}</div>
+      <div class="ftr160 txt" data-foot160></div>`;
+  // JDM digital
+  return land
+    ? `<div class="jdmtop160">${arcSVG160("jA", ARC160.jdmL, "jdm")}</div><div class="jdmrpm160"><span>ENGINE RPM:</span><b data-rpm160x></b><small>エンジン回転数</small><mark data-shift160>● SHIFT</mark></div>
+    <div class="jdmL160"><div class="jdmleft160"><div class="jdmgs160"><div class="seg160"><b data-gear160>—</b><small>GEAR [速]</small></div><div class="seg160 spd"><b data-speed160>—</b><span data-sunit160></span><small>SPEED [車速]</small></div></div><div class="jdmg160">${gMini160()}<div><small>G-METER</small><b data-gtot160>—</b></div></div></div>
+    <div class="jdmrows160">${[0, 1, 2, 3, 4, 5].map((i) => T(i, "row")).join("")}</div></div>
+    <div class="ftr160 txt" data-foot160></div>`
+    : `<div class="jdmarc160">${arcSVG160("jA", ARC160.jdm, "jdm")}<div class="jdmrpm160 p"><small>エンジン回転数 RPM</small><b data-rpm160x></b></div><div class="jdmgs160 p"><div class="seg160 box"><b data-gear160>—</b><small>GEAR</small></div><div class="seg160 spd"><b data-speed160>—</b><span data-sunit160></span></div></div></div>
+    ${T(0, "meter jdm")}
+    <div class="jdmgrid160">${T(1, "jtile")}${T(2, "jtile")}${T(3, "jtile")}${T(4, "jtile")}<div class="dt160 jtile gtile160">${gMini160()}<b data-gtot160>—</b><small>G-METER</small></div>${T(5, "jtile")}</div>
+    <div class="ftr160 txt" data-foot160></div>`;
+}
+
+// ---------- Painting ----------
+function build160(el, style) {
+  const land = matchMedia("(orientation: landscape)").matches,
+    slots = dashCfg160(style),
+    sig = style + "|" + land + "|" + slots.join();
+  if (D160.built === sig && el.firstChild) return slots;
+  D160.built = sig;
+  el.className = `dash160 st-${style} ${land ? "land" : "port"}`;
+  el.innerHTML = layout160(style, land);
+  for (const t of el.querySelectorAll("[data-slot160]")) {
+    const k = slots[+t.dataset.slot160];
+    t.dataset.k160 = k;
+    t.querySelector(".lb160").textContent = (M90[k]?.n || k).toUpperCase() + (style === "jdm" && KANA160[k] ? " " : "");
+    if (style === "jdm" && KANA160[k]) t.querySelector(".sub160").dataset.kana = KANA160[k];
+    if (!BAR160[k]) t.classList.add("nobar160");
+  }
+  // Rev arc ticks
+  for (const svg of el.querySelectorAll(".arc160")) {
+    const id = svg.querySelector(".fg").id.replace("fg", ""),
+      P = style === "main" ? ARC160.main : land ? ARC160.jdmL : ARC160.jdm,
+      { red } = redline160(ctx90()),
+      max = Math.ceil((red * 1.05) / 1000) * 1000,
+      tk = [];
+    for (let r = 0; r <= max; r += 1000) {
+      const [x, y] = bez160(r / max, P),
+        lab = style === "main" ? (r ? r.toLocaleString() : "0") : String(r / 1000);
+      tk.push(`<text x="${x.toFixed(1)}" y="${(y - (style === "main" ? 16 : 14)).toFixed(1)}">${lab}</text>`);
+    }
+    $(id + "tk").innerHTML = tk.join("");
+    $(id + "red").setAttribute("d", subPath160(P, red / max, 1));
+    svg.dataset.max = max;
+  }
+  return slots;
+}
+function subPath160(P, a, b) {
+  const pts = [],
+    n = 30;
+  for (let i = 0; i <= n; i++) pts.push(bez160(a + ((b - a) * i) / n, P));
+  return "M" + pts.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join("L");
+}
+function set160(el, sel, v) {
+  for (const e of el.querySelectorAll(sel)) if (e.textContent !== v) e.textContent = v;
+}
+function paint160() {
+  const el = $("dash160");
+  if (!el || el.hidden) return;
+  const style = D160.view || primaryStyle160(),
+    c = ctx90(),
+    slots = build160(el, style),
+    rl = redline160(c),
+    rpm = fin90(c.o.rpm) ? c.o.rpm : null,
+    sp = parts160("speed", c),
+    gear = parts160("gear", c).t;
+  set160(el, "[data-gear160]", gear && gear !== "—" ? gear.replace(/^Gear\s*/i, "") : "—");
+  set160(el, "[data-speed160]", sp.v);
+  set160(el, "[data-sunit160]", sp.u || (imperial90() ? "mph" : "km/h"));
+  set160(el, "[data-rpm160]", rpm != null ? Math.round(rpm).toLocaleString() : "—");
+  set160(el, "[data-rpm160x]", rpm != null ? Math.round(rpm).toLocaleString() + " RPM" : "— RPM");
+  set160(el, "[data-red160]", (rl.known ? "" : "~") + Math.round(rl.shift).toLocaleString() + " SHIFT");
+  set160(el, "[data-mode160]", (metadata?.mode || "").toUpperCase() + " MODE");
+  set160(el, "[data-clock160]", new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }));
+  set160(el, "[data-obd160]", OBD90.connected() ? "OBD-II · CONNECTED" : "OBD-II · NOT CONNECTED");
+  el.querySelector("[data-obd160]")?.classList.toggle("on160", OBD90.connected());
+  // Rev arc fill
+  for (const svg of el.querySelectorAll(".arc160")) {
+    const id = svg.querySelector(".fg").id.replace("fg", ""),
+      P = style === "main" ? ARC160.main : svg.closest(".jdmtop160") ? ARC160.jdmL : ARC160.jdm,
+      f = rpm != null ? Math.max(0.001, Math.min(1, rpm / +svg.dataset.max)) : 0.001;
+    $(id + "fg").setAttribute("d", bandPath160(P, f));
+  }
+  // Shift lights: start at the chosen share of the shift point, all lit (flashing) at the shift point.
+  for (const L of el.querySelectorAll("[data-leds160]")) {
+    const n = +L.dataset.leds160,
+      a = rl.shift * rl.start,
+      lit = rpm == null ? 0 : rpm >= rl.shift ? n : Math.max(0, Math.round(((rpm - a) / (rl.shift - a)) * n));
+    L.classList.toggle("flash160", rpm != null && rpm >= rl.shift);
+    [...L.children].forEach((d, i) => d.classList.toggle("on", i < lit));
+  }
+  el.querySelector("[data-shift160]")?.classList.toggle("on", rpm != null && rpm >= rl.shift);
+  // Lap and delta
+  const lap = parts160("lapTime", c).t,
+    laps = parts160("lapCount", c).t,
+    best = parts160("bestLap", c).t,
+    dl = parts160("delta", c).t,
+    dn = num160(dl);
+  set160(el, "[data-lap160]", lap);
+  set160(el, "[data-lapn160]", laps !== "—" ? "LAP " + laps : "LAP —");
+  set160(el, "[data-best160]", "BEST: " + best);
+  set160(el, "[data-delta160]", dl === "—" ? "Δ —" : dl);
+  for (const b of el.querySelectorAll("[data-dbar160]")) {
+    const f = dn == null ? 0 : Math.max(-1, Math.min(1, -dn / 2)) * 50;
+    b.style.left = (f < 0 ? 50 + f : 50) + "%";
+    b.style.width = Math.abs(f) + "%";
+    b.classList.toggle("slow160", dn != null && dn > 0);
+  }
+  for (const d of el.querySelectorAll(".delta160 > b, .f1delta160 > b")) d.classList.toggle("slow160", dn != null && dn > 0);
+  // G mini meters (moves like a ball, as the other g-meters)
+  const lat = c.s?.lateral46,
+    lon = c.s?.longitudinal46,
+    gt = fin90(lat) && fin90(lon) ? Math.hypot(lat, lon) : null;
+  for (const d of el.querySelectorAll("[data-gdot160]")) {
+    d.setAttribute("cx", (50 - Math.max(-1, Math.min(1, lat || 0)) * 40).toFixed(1));
+    d.setAttribute("cy", (50 + Math.max(-1, Math.min(1, lon || 0)) * 40).toFixed(1));
+  }
+  set160(el, "[data-gtot160]", gt != null ? gt.toFixed(2) + " G" : "—");
+  set160(el, "[data-glat160]", fin90(lat) ? Math.abs(lat).toFixed(2) + " G" : "—");
+  // Customizable tiles
+  for (const t of el.querySelectorAll("[data-slot160]")) {
+    const k = t.dataset.k160,
+      p = parts160(k, c),
+      B = BAR160[k],
+      n = B ? B.get(c) : null;
+    t.querySelector(".vv160 b").textContent = p.v;
+    t.querySelector(".vv160 span").textContent = p.u;
+    const sub = t.querySelector(".sub160");
+    sub.textContent = p.sub || sub.dataset.kana || "";
+    if (B && fin90(n)) {
+      const f = Math.max(0, Math.min(1, (n - B.lo) / (B.hi - B.lo)));
+      t.querySelector(".bar160 s").style.width = (f * 100).toFixed(1) + "%";
+      D160.peak[k] = Math.max(D160.peak[k] ?? -Infinity, n);
+      const pk = Math.max(0, Math.min(1, (D160.peak[k] - B.lo) / (B.hi - B.lo)));
+      t.querySelector(".bar160 u").style.left = (pk * 100).toFixed(1) + "%";
+    } else t.querySelector(".bar160 s").style.width = "0%";
+    const st = B?.st && fin90(n) ? B.st(n) : null,
+      tag = t.querySelector(".tag160");
+    tag.textContent = st ? st[0] : "";
+    tag.className = "tag160 " + (st ? st[1] : "");
+  }
+  const f = [OBD90.connected() ? "OBD-II CONNECTED" : "OBD-II NOT CONNECTED", fin90(c.o.voltage) ? "VOLTS " + c.o.voltage.toFixed(1) + "V" : "", laps !== "—" ? "LAP " + laps : "", (metadata?.mode || "").toUpperCase()].filter(Boolean).join(" · ");
+  set160(el, "[data-foot160]", f);
+}
+setInterval(() => {
+  if (recording && !document.hidden) safe91(paint160);
+}, 200);
+
+// ---------- Showing it ----------
+function dashOn160() {
+  return recording && !T157.on && mapMode90 !== "full";
+}
+function placeDash160() {
+  const cc = $("clusterContent");
+  if (!cc) return;
+  let el = $("dash160");
+  const on = dashOn160();
+  // The power strip above makes room for the dashboard while it is shown.
+  document.body.classList.toggle("dash160on", on);
+  if (!on) {
+    if (el) el.hidden = true;
+    if (!T157.on) cc.style.visibility = "";
+    return;
+  }
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "dash160";
+  }
+  const host = cc.offsetParent || cc.parentElement;
+  if (el.parentElement !== host) host.append(el);
+  el.hidden = false;
+  cc.style.visibility = "hidden";
+  Object.assign(el.style, { top: cc.offsetTop + "px", left: cc.offsetLeft + "px", width: cc.offsetWidth + "px", height: cc.offsetHeight + "px" });
+  paint160();
+}
+// New recordings start their bar peaks fresh.
+const begin160 = begin61;
+begin61 = function () {
+  D160.peak = {};
+  D160.built = "";
+  return begin160.apply(this, arguments);
+};
+// ============================================================
 // SECTION 156 (Phase 1): display foundation and one-button start.
 // - Live display orientation: Auto / Portrait / Landscape (port right or left). While recording, a
 //   landscape choice on a phone held in portrait (or with rotation lock on) turns the display.
@@ -27280,6 +27842,7 @@ function relayout156() {
       fitRows91?.();
       dots156();
       placeTele157();
+      placeDash160();
     }),
   );
 }
@@ -27317,19 +27880,24 @@ cluster12 = function () {
   const out = cluster156.apply(this, arguments);
   if (recording) safe91(dots156);
   safe91(placeTele157);
+  safe91(placeDash160);
   return out;
 };
 
 // ---------- Views: swipe and page dots ----------
-const VIEWS156 = { Primary: "Primary", Detail: "Detail", Telemetry: "Telemetry", Map: "Map", DNA: "Driving DNA" };
+// Views: the mode's Primary dashboard, the other dashboards (160), Telemetry and Map.
+const VIEWS156 = { Primary: "Primary", main: "Main", race: "Race car", f1: "Modern F1", jdm: "JDM digital", Telemetry: "Telemetry", Map: "Map" };
 function viewList156(mode = metadata?.mode || $("mode")?.value) {
   const v = read("apexViews156", {})[mode];
-  return Array.isArray(v) && v.length ? ["Primary", ...v.filter((x) => x !== "Primary" && VIEWS156[x])] : ["Primary", "Detail", "Telemetry", "Map"];
+  const ps = primaryStyle160(mode),
+    def = ["Primary", ...Object.keys(STYLES160).filter((k) => k !== ps), "Telemetry", "Map"];
+  const ok = Array.isArray(v) ? v.filter((x) => x !== "Primary" && x !== ps && VIEWS156[x]) : [];
+  return ok.length ? ["Primary", ...ok] : def;
 }
 function curView156() {
   if (T157.on) return "Telemetry";
   if (mapMode90 === "full") return "Map";
-  return dv === "Alternate" ? "Detail" : dv === "DNA" ? "DNA" : "Primary";
+  return D160.view || "Primary";
 }
 function setMap156(m) {
   if (mapMode90 === m) return;
@@ -27341,15 +27909,15 @@ function setMap156(m) {
 }
 function goView156(name) {
   T157.on = name === "Telemetry";
+  D160.view = STYLES160[name] && name !== primaryStyle160() ? name : null;
   if (name === "Map") setMap156("full");
-  else {
-    if (mapMode90 === "full") setMap156("off");
-    dv = name === "Detail" ? "Alternate" : name === "DNA" ? "DNA" : "Primary";
-  }
+  else if (mapMode90 === "full") setMap156("off");
+  dv = "Primary";
   layout90 = "";
   cluster12();
   dots156();
   placeTele157();
+  placeDash160();
 }
 function stepView156(d) {
   const list = viewList156(),
@@ -27462,7 +28030,7 @@ function openCustom156() {
     if (a === "tiles" || a === "reset") {
       tab("studio");
       setTimeout(() => {
-        page159 = curView156() === "Detail" ? "Detail" : "Primary";
+        page159 = D160.view || primaryStyle160();
         safe91(drawDash159);
         $("dash159")?.scrollIntoView({ block: "start" });
         if (a === "reset") $("reset159")?.click();
@@ -27634,9 +28202,7 @@ fitButtons91 = function (box, max = 16, min = 8) {
 // be on a dashboard only once (no doubled-up tiles). Every page has "Reset to default".
 // Colour, texture, shift lights and caution angles stay under "More display settings".
 // ============================================================
-const PAGES159 = { Primary: "Primary", Detail: "Detail" };
-let page159 = "Primary",
-  land159 = false;
+let page159 = "main";
 
 // ---------- No doubled-up tiles: a two-item tile becomes two tiles (once) ----------
 (function splitDuals159() {
@@ -27659,29 +28225,15 @@ saveModeCfg90 = function (m, patch) {
   return saveModeCfg159.call(this, m, patch);
 };
 
-// ---------- Detail (Alternate) layout helpers ----------
-function altProfile159() {
-  const o = land159 ? "Landscape" : "Portrait";
-  return { o, p: studioState[o][activePreset()[o]] };
-}
-function altFields159() {
-  const { o, p } = altProfile159();
-  return (p.views.Alternate || studioDefaults(o, "Alternate")).slice();
-}
-function saveAlt159(fields) {
-  const { o, p } = altProfile159();
-  p.views.Alternate = fields;
-  p.saved23 = true;
-  persistStudio();
-  applyStudioPreset();
-  layout90 = "";
-}
-function groupOf159(name) {
-  const m = Object.values(M90).find((x) => x.n === name);
-  return m?.g || (/weather|wind|temp|humid|pressure|rain/i.test(name) ? "Weather" : "Other");
-}
-
-// ---------- Page drawing ----------
+// ---------- Pages: one per dashboard style (160) ----------
+const PAGES159 = Object.fromEntries(Object.entries(STYLES160).map(([k, v]) => [k, v.n]));
+// The fixed parts of each style (not editable), listed in the preview so the page matches Live.
+const FIXED159 = {
+  main: ["Rev arc · RPM · Gear · Speed", "Lateral G (landscape)"],
+  race: ["Shift lights · RPM", "Gear", "Lap time · Delta · Best lap", "G-meter"],
+  f1: ["Shift lights · RPM", "Gear · Speed", "Current lap · Delta"],
+  jdm: ["Rev arc · RPM · Shift light", "Gear · Speed", "G-meter"],
+};
 function dashPanel159() {
   let el = $("dash159");
   if (!el) {
@@ -27696,89 +28248,62 @@ function dashPanel159() {
 function drawDash159() {
   // Keep the settings panel safe while this page is redrawn.
   if (md90.parentElement?.id === "more159") document.body.append(md90);
+  if (!PAGES159[page159]) page159 = "main";
   const el = dashPanel159(),
-    m = (mdMode90 ??= $("mode").value || "Daily");
+    m = (mdMode90 ??= $("mode").value || "Daily"),
+    st = page159,
+    slots = dashCfg160(st),
+    prim = primaryStyle160(m);
   el.innerHTML = `<h2>Dashboards</h2>
-  <p class="muted">Tap any tile or the main display to choose what it shows. Swipe left or right to move between dashboards.</p>
+  <p class="muted">Tap a tile to choose what it shows. Swipe left or right to move between dashboards. On Live, swipe to see the others.</p>
   <div class="setupGrid"><label>Driving mode<select id="mode159">${modes90()
     .map((x) => `<option ${x === m ? "selected" : ""}>${esc(x)}</option>`)
-    .join("")}</select></label><label>Preview<select id="orient159"><option value="p">Portrait</option><option value="l" ${land159 ? "selected" : ""}>Landscape</option></select></label></div>
+    .join("")}</select></label><label>Primary dashboard for ${esc(m)}<select id="prim159">${Object.entries(PAGES159)
+    .map(([k, n]) => `<option value="${k}" ${k === prim ? "selected" : ""}>${esc(n)}</option>`)
+    .join("")}</select></label></div>
   <div class="tabs159" role="tablist">${Object.entries(PAGES159)
-    .map(([k, n]) => `<button type="button" role="tab" data-p159="${k}" aria-selected="${k === page159}">${n}</button>`)
+    .map(([k, n]) => `<button type="button" role="tab" data-p159="${k}" aria-selected="${k === st}">${esc(n)}${k === prim ? " ★" : ""}</button>`)
     .join("")}</div>
-  <div class="page159" id="page159"></div>
-  <div class="setupGrid"><button type="button" id="add159">+ Add tile</button><button type="button" id="reset159">Reset ${page159} to default</button></div>
-  <details class="more159"><summary>More display settings (colour, shift lights, cautions)</summary><div id="more159"></div></details>`;
-  const pg = $("page159");
-  if (page159 === "Primary") {
-    const c = modeCfg90(m),
-      ap = { ...defaults84(), ...(c.appearance || {}) };
-    pg.innerHTML = `<div class="preview90 ${land159 ? "land90" : ""}"><div class="mode90 pv90 pv159">${heroHTML90(c.hero, m)}${
-      c.tiles.length ? `<div class="tiles90">${c.tiles.map(tileHTML90).join("")}</div>` : ""
-    }</div></div><p class="muted count159">${c.tiles.length} of 9 tiles</p>`;
-    const pv = pg.querySelector(".pv90");
-    tileLayout94(pv, c.tiles.length, land159);
-    update90(pv, { ...preview90(), mode: m }, c);
-    apply84(pv, ap);
-    pv.onclick = (e) => {
-      const t = e.target.closest(".tiles90 > *");
-      if (t) return pickTile159("Primary", [...t.parentElement.children].indexOf(t));
-      if (e.target.closest(".h90")) pickHero159();
-    };
-    $("add159").disabled = c.tiles.length >= 9;
-  } else {
-    const f = altFields159(),
-      top = land159 ? 0 : 2,
-      main = mainProfile();
-    const tile = (n, i) =>
-      `<button type="button" class="alt159 ${n === "Empty" ? "empty" : ""}" data-i159="${i}"><small>Tile ${i + 1}</small><b>${esc(n === "Empty" ? "Empty · tap to add" : n)}</b></button>`;
-    pg.innerHTML = `<div class="altpv159 ${land159 ? "land" : ""}">${top ? `<div class="altrow159">${f.slice(0, top).map(tile).join("")}</div>` : ""}
-      <button type="button" class="althero159" data-hero159="1"><small>Main display</small><b>${esc(main.primary)}</b></button>
-      <div class="altgrid159">${f.slice(top).map((n, i) => tile(n, i + top)).join("")}</div></div>
-      <p class="muted count159">${f.filter((x) => x !== "Empty").length} of ${f.length} tiles in use</p>`;
-    pg.onclick = (e) => {
-      const b = e.target.closest("[data-i159]");
-      if (b) return pickTile159("Detail", +b.dataset.i159);
-      if (e.target.closest("[data-hero159]")) pickHero159();
-    };
-    $("add159").disabled = !f.includes("Empty");
-  }
-  // Events
+  <div class="page159 sty159 st-${st}" id="page159">
+    <div class="fixed159">${FIXED159[st].map((f) => `<span>${esc(f)}</span>`).join("")}</div>
+    <div class="slots159">${slots
+      .map(
+        (k, i) =>
+          `<button type="button" class="alt159" data-i159="${i}"><small>${esc(SLOTNAMES160[st][i])}</small><b>${esc(M90[k]?.n || k)}</b></button>`,
+      )
+      .join("")}</div>
+    <p class="muted count159">${esc(PAGES159[st])}: ${slots.length} tiles you can choose · ★ = Primary for ${esc(m)}</p></div>
+  <div class="setupGrid"><button type="button" id="reset159">Reset ${esc(PAGES159[st])} to default</button></div>
+  <details class="more159"><summary>More display settings (shift lights, cautions)</summary><div id="more159"></div></details>`;
+  $("page159").onclick = (e) => {
+    const b = e.target.closest("[data-i159]");
+    if (b) pickTile159(st, +b.dataset.i159);
+  };
   $("mode159").onchange = () => {
     mdMode90 = $("mode159").value;
     drawDash159();
   };
-  $("orient159").onchange = () => {
-    land159 = $("orient159").value === "l";
+  $("prim159").onchange = () => {
+    const all = read("apexDashMode160", {});
+    all[m] = $("prim159").value;
+    write("apexDashMode160", all);
+    D160.built = "";
     drawDash159();
   };
   el.querySelector(".tabs159").onclick = (e) => {
     const b = e.target.closest("[data-p159]");
     if (b) goPage159(b.dataset.p159);
   };
-  $("add159").onclick = () => {
-    if (page159 === "Primary") {
-      const c = modeCfg90(m);
-      pickTile159("Primary", c.tiles.length, true);
-    } else pickTile159("Detail", altFields159().indexOf("Empty"));
-  };
   $("reset159").onclick = () => {
-    if (!confirm(`Reset the ${page159} dashboard${page159 === "Primary" ? " for " + m : ""} to its default tiles?`)) return;
-    if (page159 === "Primary") {
-      delete modeStore90[m];
-      write("apexModeDash90", modeStore90);
-      layout90 = "";
-    } else {
-      const { p } = altProfile159();
-      delete p.views.Alternate;
-      persistStudio();
-      layout90 = "";
-    }
+    if (!confirm(`Reset the ${PAGES159[st]} dashboard to its default tiles?`)) return;
+    const all = read("apexDash160", {});
+    delete all[st];
+    write("apexDash160", all);
+    D160.built = "";
     drawDash159();
   };
-  // The older settings panel (colour, texture, shift lights, cautions) lives under "More".
+  // Shift-light point and caution angles still apply; the older layout controls are retired.
   $("more159").append(md90);
-  // The older Studio dashboard editor is replaced by this page.
   const old = $("studioEditor")?.closest(".panel");
   if (old && old !== el) old.hidden = true;
 }
@@ -27817,25 +28342,15 @@ function goPage159(p) {
 }
 
 // ---------- Tile pop-up ----------
-function pickTile159(page, i, adding = false) {
-  const m = mdMode90 || $("mode").value || "Daily";
-  let items, current, used;
-  if (page === "Primary") {
-    const tiles = modeCfg90(m).tiles;
-    current = adding ? null : tiles[i];
-    used = new Map(tiles.map((k, j) => [String(k).split("|")[0], j]));
-    items = Object.entries(M90).map(([k, x]) => ({ k, n: x.n, g: x.g }));
-  } else {
-    const f = altFields159();
-    current = f[i];
-    used = new Map(f.map((n, j) => [n, j]).filter(([n]) => n !== "Empty"));
-    items = studioFields.filter((n) => n !== "Empty").map((n) => ({ k: n, n, g: groupOf159(n) }));
-  }
-  const groups = {};
-  for (const it of items) (groups[it.g || "Other"] ??= []).push(it);
+function pickTile159(st, i) {
+  const slots = dashCfg160(st),
+    current = slots[i],
+    used = new Map(slots.map((k, j) => [k, j])),
+    groups = {};
+  for (const [k, x] of Object.entries(M90)) (groups[x.g || "Other"] ??= []).push({ k, n: x.n });
   const d = document.createElement("dialog");
   d.className = "pick159";
-  d.innerHTML = `<h3>${adding ? "Add a tile" : `Tile ${i + 1}`} · choose what it shows</h3>
+  d.innerHTML = `<h3>${esc(SLOTNAMES160[st][i])} · choose what it shows</h3>
   <input type="search" id="find159" placeholder="Search readings" aria-label="Search readings">
   <div class="list159">${Object.keys(groups)
     .sort()
@@ -27846,13 +28361,13 @@ function pickTile159(page, i, adding = false) {
           .map((it) => {
             const j = used.get(it.k),
               taken = j != null && j !== i,
-              cur = it.k === (current && String(current).split("|")[0]);
-            return `<button type="button" data-k159="${esc(it.k)}" ${taken ? "disabled" : ""} class="${cur ? "on" : ""}">${esc(it.n)}${taken ? `<small>in tile ${j + 1}</small>` : cur ? "<small>current</small>" : ""}</button>`;
+              cur = it.k === current;
+            return `<button type="button" data-k159="${esc(it.k)}" ${taken ? "disabled" : ""} class="${cur ? "on" : ""}">${esc(it.n)}${taken ? `<small>in ${esc(SLOTNAMES160[st][j])}</small>` : cur ? "<small>current</small>" : ""}</button>`;
           })
           .join("")}`,
     )
     .join("")}</div>
-  <div class="acts159">${adding ? "" : `<button type="button" data-a159="up">Move earlier</button><button type="button" data-a159="down">Move later</button><button type="button" data-a159="remove">Remove tile</button>`}<button type="button" data-a159="cancel">Cancel</button></div>`;
+  <div class="acts159"><button type="button" data-a159="cancel">Cancel</button></div>`;
   document.body.append(d);
   d.querySelector("#find159").oninput = (e) => {
     const q = e.target.value.trim().toLowerCase();
@@ -27867,58 +28382,14 @@ function pickTile159(page, i, adding = false) {
       h.hidden = !any;
     }
   };
-  const done = () => {
-    d.close();
-    d.remove();
-    drawDash159();
-  };
   d.addEventListener("click", (e) => {
     const k = e.target.closest("[data-k159]")?.dataset.k159,
       a = e.target.closest("[data-a159]")?.dataset.a159;
     if (!k && !a) return;
-    if (page === "Primary") {
-      const t = modeCfg90(m).tiles.map((x) => String(x).split("|")[0]);
-      if (k) adding ? t.push(k) : (t[i] = k);
-      else if (a === "remove") t.splice(i, 1);
-      else if (a === "up" && i > 0) [t[i - 1], t[i]] = [t[i], t[i - 1]];
-      else if (a === "down" && i < t.length - 1) [t[i + 1], t[i]] = [t[i], t[i + 1]];
-      if (a !== "cancel") saveModeCfg90(m, { tiles: t, enabled: true });
-      layout90 = "";
-    } else {
-      const f = altFields159();
-      if (k) f[i] = k;
-      else if (a === "remove") f[i] = "Empty";
-      else if (a === "up" && i > 0) [f[i - 1], f[i]] = [f[i], f[i - 1]];
-      else if (a === "down" && i < f.length - 1) [f[i + 1], f[i]] = [f[i], f[i + 1]];
-      if (a !== "cancel") saveAlt159(f);
-    }
-    done();
-  });
-  d.addEventListener("close", () => d.remove());
-  d.showModal();
-}
-function pickHero159() {
-  const m = mdMode90 || $("mode").value || "Daily",
-    prim = page159 === "Primary",
-    opts = prim ? Object.entries(HEROES90) : [["Speed", "Speed"], ["RPM", "RPM"]],
-    cur = prim ? modeCfg90(m).hero : mainProfile().primary;
-  const d = document.createElement("dialog");
-  d.className = "pick159";
-  d.innerHTML = `<h3>Main display · choose what it shows</h3><div class="list159">${opts
-    .map(([k, n]) => `<button type="button" data-h159="${esc(k)}" class="${k === cur ? "on" : ""}">${esc(n)}${k === cur ? "<small>current</small>" : ""}</button>`)
-    .join("")}</div><div class="acts159"><button type="button" data-a159="cancel">Cancel</button></div>`;
-  document.body.append(d);
-  d.addEventListener("click", (e) => {
-    const h = e.target.closest("[data-h159]")?.dataset.h159;
-    if (!h && !e.target.closest("[data-a159]")) return;
-    if (h) {
-      if (prim) saveModeCfg90(m, { hero: h, enabled: true });
-      else {
-        mainProfile().primary = h;
-        persistStudio();
-        applyStudioPreset();
-      }
-      layout90 = "";
+    if (k) {
+      const next = dashCfg160(st);
+      next[i] = k;
+      saveDash160(st, next);
     }
     d.close();
     d.remove();
