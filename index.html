@@ -1,5 +1,5 @@
-<!doctype html><!-- APEX 155 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
-<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 155</title><meta name="apex-build" content="155"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
+<!doctype html><!-- APEX 156 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
+<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 156</title><meta name="apex-build" content="156"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
 body.driving:has(#live:not([hidden])){padding:0;max-width:none;height:100dvh;overflow:hidden;box-sizing:border-box}body.driving:has(#live:not([hidden])) header{display:none}body.driving:has(#live:not([hidden])) main{padding:0;height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));box-sizing:border-box}body.driving #live:not([hidden]){height:100%;display:flex;flex-direction:column;padding:8px 12px;box-sizing:border-box;gap:5px}body.driving #preDrive,body.driving #start,body.driving #demo{display:none}body.driving #live .speed{flex:1;display:grid;place-items:center;min-height:0;font-size:clamp(48px,15dvh,130px);line-height:1}body.driving #live .grid{flex:3;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));margin:3px 0;gap:5px}body.driving #live .tile{padding:4px 9px;display:flex;flex-direction:column;justify-content:center;min-width:0}body.driving #live .tile small{font-size:clamp(10px,1.7dvh,15px)}body.driving #live .tile strong{font-size:clamp(13px,3dvh,25px);overflow-wrap:anywhere}body.driving #live .row{flex-wrap:nowrap;gap:8px}body.driving #stop{background:#b91c1c;border-color:#ef4444;font-weight:bold;flex:1}body.driving #mark{flex:1}body.driving #msg{font-size:11px;margin:0;line-height:1.2}body.driving #status{font-size:13px}body.driving nav{padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;box-sizing:border-box}body.driving nav button{min-width:0;padding:10px 3px;font-size:11px} @media (orientation:landscape) and (max-height:550px){body.driving #live:not([hidden]){display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto 1fr auto auto;gap:4px}body.driving #status{grid-column:1/-1}body.driving #speed{grid-column:1;grid-row:2;font-size:clamp(48px,20dvh,110px)}body.driving #speedUnit{grid-column:1;grid-row:3}body.driving #tiles{grid-column:2;grid-row:2/4;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));margin:0}body.driving #live .row{grid-column:1/-1}body.driving #msg{display:none}body.driving #live .tile strong{font-size:clamp(11px,3.8dvh,19px)}}
 nav button[aria-current="page"]{background:#b91c1c;border-color:#ef4444;color:white;font-weight:700}#buildTag{position:fixed;right:8px;top:4px;font-size:10px;color:#aab7c5;z-index:1000;pointer-events:none}#streetMap{position:relative;isolation:isolate;overflow:hidden;z-index:0;contain:paint;width:100%;height:300px;max-width:100%;touch-action:none}nav{z-index:1200}#buildTag{z-index:1300}.apex-car-icon{background:transparent;border:0}.apex-car-icon svg{display:block;width:36px;height:36px;filter:drop-shadow(0 1px 3px #000)}#mapLegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#bac6d3;margin:6px 0}#streetMap[hidden],#map[hidden]{display:none!important} .setupGrid,.channelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setupGrid label{margin:0;min-width:0;font-size:14px}.setupGrid select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:48px;padding:8px;font-size:16px}.channelGrid label{margin:0;display:flex;align-items:center;gap:6px;background:#1c2530;padding:9px;border-radius:8px;font-size:13px}.channelGrid input{accent-color:#55d9a1}.channelPlot{margin:8px 0}.channelPlot canvas{display:block;touch-action:pan-y}.channelPlot small{display:block;margin:4px 0}.row>button:not(.primary){flex:1;min-width:0}#analysis .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#analysis .row button{font-size:13px;padding:10px 4px;min-height:48px}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;box-sizing:border-box}nav button{min-width:0;width:100%;padding:10px 2px;font-size:clamp(10px,2.8vw,14px)}#history{max-width:100%}#graph[hidden]{display:none}#replayDock{position:fixed;left:0;right:0;bottom:var(--nav-height,64px);z-index:1199;background:#10151c;border-top:1px solid #526174;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px;box-sizing:border-box}#replayDock[hidden]{display:none}#replayDock input{width:100%;min-width:0;margin:0;accent-color:#55d9a1}#replayDock span{font-size:12px;font-variant-numeric:tabular-nums}#replayDock button{white-space:nowrap;min-height:44px}body.replay-open{padding-bottom:calc(var(--nav-height,64px) + 90px)}#playback{display:none!important}summary{cursor:pointer;padding:12px 0;color:#55d9a1;font-weight:bold}#quickSummary{font-size:16px;line-height:1.5}#readiness{margin-top:10px}#presets button{min-width:0}#weatherEnabled,#weatherProvider{width:100%}#garage> .garageActions{margin-inline:14px}#garage .garageActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}#garage .garageActions>select,#garage .garageActions>button{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:10px 6px;font-size:clamp(12px,3.6vw,16px)}#garage .garageActions>button{justify-self:end}#garage #lockBaseline{display:block;width:100%;box-sizing:border-box;margin-top:10px;background:#b91c1c;border-color:#ef4444;color:#fff;font-weight:700}
 :root{--control-gap:10px;--control-radius:8px;--control-height:48px}
@@ -249,7 +249,7 @@ body.driving #driveCluster #clusterContent .tile.dual43[data-stack43=true]{grid-
 #protection56 #interval56{width:auto;min-width:64px;margin:0;flex:none;}
 #protection56 label:not(.backupInterval58),#updates57 label{display:flex;align-items:center;gap:8px;}
 #protection56 input[type=checkbox],#updates57 input[type=checkbox]{flex:none;margin:0;}
-</style><header><h1>APEX <small style="font-size:12px">155</small></h1></header><span id="buildTag">APEX 155</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</style><header><h1>APEX <small style="font-size:12px">156</small></h1></header><span id="buildTag">APEX 156</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
 // SECTION 01: DOM helpers, telemetry state, GPS sampling and display.
 function timeout35(){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(15000);const c=new AbortController();setTimeout(()=>c.abort(),15000);return c.signal;}
 const $=id=>document.getElementById(id);let resumeGap74=false;let samples=[],watch=null,current=null,isDemo=false;let unit='MPH';try{unit=localStorage.getItem('apexUnit')||unit}catch{}$('unit').value=unit;const fmt=(v,d=1)=>Number.isFinite(v)?((Math.abs(v)<0.5*10**(-d)?0:v).toFixed(d)):'—';const sp=v=>Number.isFinite(v)?v*(unit==='MPH'?2.236936:unit==='M/S'?1:unit==='KNOTS'?1.943844:3.6):null;const tile=(n,v)=>`<div class="tile"><small>${n}</small><strong>${v}</strong></div>`;function show(s){$('speed').textContent=fmt(sp(s?.speed),0);$('speedUnit').textContent=unit;$('tiles').innerHTML=tile('Acceleration',fmt(s?.accel,2)+' g')+tile('Heading',fmt(s?.heading,0)+'°')+tile('Latitude',fmt(s?.lat,5))+tile('Longitude',fmt(s?.lon,5))+tile('GPS accuracy',fmt(s?.accuracy,0)+' m')+tile('RPM','—')+tile('Pitch / roll',fmt(s?.pitch,0)+'° / '+fmt(s?.roll,0)+'°')+tile('Vibration RMS',fmt(s?.vibration,2)+' g')+tile('Sound RMS',fmt(s?.sound,1)+' dBFS')+tile('Weather',weatherLabel(s))};function append(p){const c=p.coords;let s={t:p.timestamp,lat:c.latitude,lon:c.longitude,speed:c.speed,heading:c.heading,accuracy:c.accuracy,altitude:c.altitude,accel:null};const gap=resumeGap74;resumeGap74=false;if(gap)s.gapBefore74=true;correctGPS(s,gap?null:samples.at(-1));let prev=gap?null:samples.at(-1);if(prev&&s.t-prev.t<=3000&&Number.isFinite(prev.speed)&&Number.isFinite(s.speed)&&s.t>prev.t)s.accel=(s.speed-prev.speed)/((s.t-prev.t)/1000)/9.80665;Object.assign(s, sensorSnapshot());s.weather=weatherFor(s);power53(s,prev);samples.push(s);current=s;autoZero56(s);show(s);requestWeather(s);$('status').textContent='Recording · '+samples.length+' GPS samples';}function save(){if(!recording)put56('legacy73',{samples,isDemo}).catch(e=>storageNotice73('Session save failed: '+e.message));}$('start').onclick=()=>{if(!navigator.geolocation||!isSecureContext){$('msg').textContent='GPS requires a secure HTTPS page and supported browser.';return}samples=[];isDemo=false;current=null;show(null);$('start').disabled=true;$('demo').disabled=true;$('stop').disabled=false;$('status').textContent='Waiting for GPS';watch=navigator.geolocation.watchPosition(append,e=>{$('msg').textContent='GPS: '+e.message;if(e.code===1)$('stop').click();else resumeGap74=true;},{enableHighAccuracy:true,maximumAge:0,timeout:20000})};function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('start').disabled=false;$('demo').disabled=false;$('stop').disabled=true;$('status').textContent='Stopped · '+samples.length+' samples';save();render()};$('stop').onclick=stop;$('demo').onclick=()=>{isDemo=true;samples=Array.from({length:61},(_,i)=>({t:1700000000000+i*1000,lat:30.7+.003*Math.sin(i/60*2*Math.PI),lon:-88.1+.004*Math.cos(i/60*2*Math.PI),speed:20+8*Math.sin(i/5),heading:(i*6)%360,accuracy:null,accel:i?8*(Math.sin(i/5)-Math.sin((i-1)/5))/9.80665:null}));current=samples.at(-1);show(current);$('status').textContent='SIMULATED SESSION';save();tab('analysis')};function tab(id){document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});for(let x of ['live','route','race','analysis','garage','vehicle'])$(x).hidden=x!==id;if(id==='analysis')render();if(id==='garage')garage();if(id==='live'&&document.body.classList.contains('driving'))window.scrollTo(0,0)};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));$('unit').onchange=()=>{unit=$('unit').value;try{localStorage.setItem('apexUnit',unit)}catch{}show(current);render()};function plot(id,xy,idx){let c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.strokeStyle='#55d9a1';ctx.lineWidth=3;ctx.beginPath();let active=false;xy.forEach(p=>{if(!p){active=false;return}if(active)ctx.lineTo(...p);else ctx.moveTo(...p);active=true});ctx.stroke();if(id==='graph'){let x=30+idx/Math.max(1,samples.length-1)*(c.width-60);ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke()}if(xy[idx]){ctx.fillStyle='white';ctx.beginPath();ctx.arc(...xy[idx],7,0,Math.PI*2);ctx.fill()}}function routeXY(){if(!samples.length)return [];let a=samples[0],cos=Math.cos(a.lat*Math.PI/180),pts=samples.map(s=>[(s.lon-a.lon)*111195*cos,(s.lat-a.lat)*111195]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys),scale=Math.min(640/Math.max(50,maxX-minX),220/Math.max(50,maxY-minY));return pts.map(p=>[350+(p[0]-(minX+maxX)/2)*scale,140-(p[1]-(minY+maxY)/2)*scale])}function render(){let n=samples.length;$('cursor').max=Math.max(0,n-1);let i=Math.min(+ $('cursor').value,Math.max(0,n-1));let s=samples[i];$('summary').textContent=(isDemo?'SIMULATED · ':'GPS · ')+n+' samples · '+(s?new Date(s.t).toLocaleTimeString():'No session');if(!n){plot('map',[],0);plot('graph',[],0);$('replay').innerHTML='';return}plot('map',routeXY(),i);let key=$('channel').value, val=s=>key==='speed'?sp(s.speed):s[key],lo=Infinity,hi=-Infinity;for(const s of samples){let v=val(s);if(Number.isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}plot('graph',samples.map((s,j)=>Number.isFinite(val(s))?[30+j/Math.max(1,n-1)*640,210-(val(s)-lo)/(hi-lo||1)*180]:null),i);$('replay').innerHTML=tile('Speed',fmt(sp(s.speed),0)+' '+unit)+tile('Elapsed',fmt((s.t-samples[0].t)/1000,0)+' s')+tile('Latitude',fmt(s.lat,5))+tile('Longitude',fmt(s.lon,5))+tile('Acceleration',fmt(s.accel,2)+' g')+tile('Vibration RMS',fmt(s.vibration,2)+' g')+tile('Sound RMS',fmt(s.sound,1)+' dBFS')+tile('Pitch / roll',fmt(s.pitch,0)+'° / '+fmt(s.roll,0)+'°')+tile('Weather',weatherLabel(s))+tile('Weather source',esc(s.weather?.source||'Unavailable'))+tile('Wind',fmt(s.weather?.wind,1)+' km/h')+tile('Humidity',fmt(s.weather?.humidity,0)+' %')+tile('Pressure',fmt(s.weather?.pressure,1)+' hPa')};$('cursor').oninput=render;$('map').onclick=e=>{if(!samples.length)return;let r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*700,y=(e.clientY-r.top)/r.height*280;let best=Infinity,k=0;routeXY().forEach((p,i)=>{let d=(p[0]-x)**2+(p[1]-y)**2;if(d<best){best=d;k=i}});$('cursor').value=k;render()};$('graph').onclick=e=>{let r=e.target.getBoundingClientRect();$('cursor').value=Math.max(0,Math.min(samples.length-1,Math.round(((e.clientX-r.left)/r.width*700-30)/640*(samples.length-1))));render()};$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:2,isDemo,samples,metadata,events,motionLog,soundLog},null,2)],{type:'application/json'}));a.download='APEX-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};try{let s=JSON.parse(localStorage.getItem('apexSession'));if(s&&Array.isArray(s.samples)){samples=s.samples;isDemo=s.isDemo;current=samples.at(-1);$('status').textContent=isDemo?'SIMULATED SESSION':'Saved session'}}catch{}show(current);
@@ -5666,6 +5666,37 @@ body.driving #driveCluster #clusterContent.mode90[data-tiles="0"]:has(.tap90) {
 #clusterControls button{touch-action:manipulation}
 #clusterStop{min-height:52px!important;height:52px!important;font-weight:800}
 #replay,.panel:has(#replayG46){display:none!important}
+/* 156: display foundation, GO, view dots, customize sheet */
+html.rot156 body{position:fixed!important;top:0;left:0;width:var(--rw156)!important;height:var(--rh156)!important;max-width:none!important;overflow:hidden;transform-origin:0 0}
+html.rot156.r90 body{transform:rotate(90deg) translateY(-100%)}
+html.rot156.rm90 body{transform:rotate(-90deg) translateX(-100%)}
+#cycleView18,#lock45{display:none!important}
+body #clusterControls{grid-template-columns:repeat(auto-fit,minmax(0,1fr))!important;grid-auto-flow:column}
+#dots156{display:flex;justify-content:center;gap:4px;padding:2px 0}
+#dots156 button{display:flex;align-items:center;gap:6px;background:none!important;border:0!important;box-shadow:none!important;min-height:28px;padding:2px 8px;color:#9da3ad;font-size:12px}
+#dots156 i{width:8px;height:8px;border-radius:50%;background:#55595f;display:block}
+#dots156 [aria-selected=true]{color:#fff}
+#dots156 [aria-selected=true] i{background:#ef4444;width:20px;border-radius:4px}
+#dots156 span{display:none}
+#dots156 [aria-selected=true] span{display:inline}
+body #live #start.go156{font-size:clamp(30px,9vw,48px)!important;min-height:clamp(88px,14vh,130px)!important;letter-spacing:.14em;font-weight:900}
+.goBar156{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 2px 8px;font-size:14px;color:#c8ccd2}
+.goBar156 button{min-height:40px;padding:6px 16px;flex:0 0 auto}
+#custom156{max-width:min(520px,94vw)}
+#custom156 .grid156{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+#custom156 label{display:flex;gap:8px;align-items:center}
+#custom156 .primary156{width:100%;margin-top:6px}
+.setup156[hidden]{display:none!important}
+@media (orientation:landscape) and (max-height:500px){#dots156 button{min-height:20px;padding:0 6px}}
+/* Larger screens (tablets, inner screens): labels and controls grow with the screen. */
+@media (min-width:700px) and (min-height:700px){
+body.driving #clusterStatus{font-size:calc(12px*var(--s156))!important}
+body.driving #clusterContent .tile > small,body.driving #warn148 .tile > small{font-size:calc(11px*var(--s156))!important}
+body.driving #powerBar53{font-size:calc(13px*var(--s156))!important}
+body.driving #powerBar53 small,body.driving #powerBar53 span{font-size:inherit!important}
+body.driving #clusterControls button{font-size:calc(15px*var(--s156))!important;min-height:calc(52px*var(--s156))!important}
+body.driving #dots156 button{font-size:calc(12px*var(--s156))}
+}
 </style>
 <script>
 // ============================================================
@@ -26495,6 +26526,484 @@ $("clusterStop")?.addEventListener(
   },
   true,
 );
+// ============================================================
+// SECTION 156 (Phase 1): display foundation and one-button start.
+// - Live display orientation: Auto / Portrait / Landscape (port right or left). While recording, a
+//   landscape choice on a phone held in portrait (or with rotation lock on) turns the display.
+// - Re-layout whenever the screen changes size (foldables opened or closed, rotation, split view).
+// - Small screens: Primary shows at most 6 tiles so they stay readable (fewer tiles = bigger tiles).
+// - GO: one tap starts recording with the last vehicle, mode and options once the vehicle is
+//   calibrated; closed-course confirmations are asked once per vehicle and mode.
+// - Swipe left/right between this mode's views, with page dots; long-press (parked) to customize.
+// ============================================================
+
+// ---------- Orientation ----------
+const ORIENT156 = {
+  auto: "Auto (follow the phone)",
+  portrait: "Portrait",
+  landR: "Landscape · charging port on the right",
+  landL: "Landscape · charging port on the left",
+};
+const mm156 = window.matchMedia.bind(window);
+let st156 = { land: innerWidth > innerHeight, rot: 0 };
+function orientState156() {
+  const o = read("apexOrient156", "auto"),
+    driving = document.body.classList.contains("driving"),
+    real = innerWidth > innerHeight;
+  // The choice applies to the live display while recording; other screens follow the phone.
+  if (!driving || o === "auto") return { land: real, rot: 0 };
+  if (o === "portrait") return { land: false, rot: real ? 0 : 0 };
+  return { land: true, rot: real ? 0 : o === "landR" ? 90 : -90 };
+}
+// Media queries are answered for the chosen layout; when the display is turned, width and height swap.
+function rwQuery156(q, st) {
+  let t = String(q)
+    .replace(/\(\s*orientation\s*:\s*landscape\s*\)/gi, st.land ? "(min-width: 0px)" : "(max-width: 0px)")
+    .replace(/\(\s*orientation\s*:\s*portrait\s*\)/gi, st.land ? "(max-width: 0px)" : "(min-width: 0px)");
+  if (st.rot) t = t.replace(/(min|max)-(width|height)/gi, (m, a, b) => a + "-" + (/width/i.test(b) ? "height" : "width"));
+  return t;
+}
+window.matchMedia = (q) => mm156(rwQuery156(q, st156));
+const ORIGQ156 = new WeakMap();
+function eachRule156(list, fn) {
+  for (const r of list || []) {
+    fn(r);
+    if (r.cssRules) eachRule156(r.cssRules, fn);
+  }
+}
+function sheets156() {
+  return [...document.styleSheets].filter((s) => {
+    try {
+      return !!s.cssRules && s.ownerNode?.id !== "rot156css";
+    } catch {
+      return false;
+    }
+  });
+}
+function applyMedia156() {
+  for (const sh of sheets156())
+    eachRule156(sh.cssRules, (r) => {
+      if (!(r instanceof CSSMediaRule)) return;
+      if (!ORIGQ156.has(r)) {
+        if (!/orientation|width|height/i.test(r.media.mediaText)) return;
+        ORIGQ156.set(r, r.media.mediaText);
+      }
+      const want = rwQuery156(ORIGQ156.get(r), st156);
+      if (r.media.mediaText !== want) r.media.mediaText = want;
+    });
+}
+// When turned, sizes written in screen units (vh, dvh, vw) are re-expressed in the turned frame.
+function splitSel156(sel) {
+  const out = [];
+  let depth = 0,
+    cur = "";
+  for (const ch of sel) {
+    if (ch === "(") depth++;
+    if (ch === ")") depth--;
+    if (ch === "," && !depth) {
+      out.push(cur);
+      cur = "";
+    } else cur += ch;
+  }
+  out.push(cur);
+  return out.map((s) => s.trim()).filter(Boolean);
+}
+function prefix156(sel) {
+  return splitSel156(sel)
+    .map((p) => (/^:root\b/.test(p) ? p.replace(/^:root/, "html.rot156") : /^html\b/.test(p) ? p.replace(/^html/, "html.rot156") : "html.rot156 " + p))
+    .join(",");
+}
+function vpUnits156(css) {
+  return css
+    .replace(/(-?\d*\.?\d+)(?:d|s|l)?vh\b/g, "calc(var(--rh156) * $1 / 100)")
+    .replace(/(-?\d*\.?\d+)(?:d|s|l)?vw\b/g, "calc(var(--rw156) * $1 / 100)");
+}
+function rotCss156() {
+  const parts = [];
+  const visit = (list, wrap) => {
+    for (const r of list || []) {
+      if (r instanceof CSSStyleRule && /\d(?:d|s|l)?v[hw]\b/.test(r.style.cssText))
+        parts.push(wrap(`${prefix156(r.selectorText)}{${vpUnits156(r.style.cssText)}}`));
+      else if (r instanceof CSSMediaRule) visit(r.cssRules, (x) => wrap(`@media ${r.media.mediaText}{${x}}`));
+    }
+  };
+  for (const sh of sheets156()) visit(sh.cssRules, (x) => x);
+  return parts.join("\n");
+}
+function applyOrient156() {
+  const next = orientState156(),
+    changed = next.land !== st156.land || next.rot !== st156.rot;
+  st156 = next;
+  const h = document.documentElement;
+  h.classList.toggle("rot156", !!st156.rot);
+  h.classList.toggle("r90", st156.rot === 90);
+  h.classList.toggle("rm90", st156.rot === -90);
+  h.style.setProperty("--rw156", (st156.rot ? innerHeight : innerWidth) + "px");
+  h.style.setProperty("--rh156", (st156.rot ? innerWidth : innerHeight) + "px");
+  // Text scale for labels and controls: 1 on a typical phone, larger on tablets and big screens.
+  h.style.setProperty("--s156", Math.min(2, Math.max(1, Math.min(innerWidth, innerHeight) / 400)).toFixed(2));
+  if (changed) {
+    applyMedia156();
+    let el = $("rot156css");
+    if (st156.rot) {
+      if (!el) {
+        el = document.createElement("style");
+        el.id = "rot156css";
+        document.head.append(el);
+      }
+      el.textContent = rotCss156();
+    } else if (el) el.textContent = "";
+    relayout156();
+  }
+}
+
+// ---------- Re-layout on any screen change ----------
+let relay156 = 0;
+function relayout156() {
+  cancelAnimationFrame(relay156);
+  relay156 = requestAnimationFrame(() =>
+    safe91(() => {
+      layout90 = "";
+      if (recording) cluster12();
+      fitTiles44?.();
+      fitRows91?.();
+      dots156();
+    }),
+  );
+}
+for (const ev of ["resize", "orientationchange"]) addEventListener(ev, () => safe91(applyOrient156));
+visualViewport?.addEventListener("resize", () => safe91(applyOrient156));
+new MutationObserver(() => safe91(applyOrient156)).observe(document.body, {
+  attributes: true,
+  attributeFilter: ["class"],
+});
+
+// ---------- Small screens: at most 6 tiles on Primary ----------
+let trim156 = false;
+const modeCfg156 = modeCfg90;
+modeCfg90 = function () {
+  const cfg = modeCfg156.apply(this, arguments);
+  if (!trim156 || !cfg?.tiles || cfg.tiles.length <= 6) return cfg;
+  return { ...cfg, tiles: cfg.tiles.slice(0, 6) };
+};
+function small156() {
+  const w = st156.rot ? innerHeight : innerWidth,
+    h = st156.rot ? innerWidth : innerHeight;
+  return st156.land ? h < 340 : w < 360;
+}
+const paint156 = paintMode90;
+paintMode90 = function () {
+  trim156 = dv === "Primary" && small156();
+  try {
+    return paint156.apply(this, arguments);
+  } finally {
+    trim156 = false;
+  }
+};
+const cluster156 = cluster12;
+cluster12 = function () {
+  const out = cluster156.apply(this, arguments);
+  if (recording) safe91(dots156);
+  return out;
+};
+
+// ---------- Views: swipe and page dots ----------
+const VIEWS156 = { Primary: "Primary", Detail: "Detail", Map: "Map", DNA: "Driving DNA" };
+function viewList156(mode = metadata?.mode || $("mode")?.value) {
+  const v = read("apexViews156", {})[mode];
+  return Array.isArray(v) && v.length ? ["Primary", ...v.filter((x) => x !== "Primary" && VIEWS156[x])] : ["Primary", "Detail", "Map"];
+}
+function curView156() {
+  if (mapMode90 === "full") return "Map";
+  return dv === "Alternate" ? "Detail" : dv === "DNA" ? "DNA" : "Primary";
+}
+function setMap156(m) {
+  if (mapMode90 === m) return;
+  mapMode90 = m;
+  write("apexLiveMap90", m);
+  splitIdx90 = 0;
+  mapLabel90();
+  if (m !== "off" && recording && current) roadUpdate90(current);
+}
+function goView156(name) {
+  if (name === "Map") setMap156("full");
+  else {
+    if (mapMode90 === "full") setMap156("off");
+    dv = name === "Detail" ? "Alternate" : name === "DNA" ? "DNA" : "Primary";
+  }
+  layout90 = "";
+  cluster12();
+  dots156();
+}
+function stepView156(d) {
+  const list = viewList156(),
+    i = Math.max(0, list.indexOf(curView156()));
+  goView156(list[(i + d + list.length) % list.length]);
+}
+function dots156() {
+  const ctl = $("clusterControls");
+  if (!ctl) return;
+  let el = $("dots156");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "dots156";
+    el.setAttribute("role", "tablist");
+    el.setAttribute("aria-label", "Live views");
+    el.onclick = (e) => {
+      const b = e.target.closest("button[data-v156]");
+      if (b) goView156(b.dataset.v156);
+    };
+    ctl.before(el);
+  }
+  const list = viewList156(),
+    cur = curView156(),
+    sig = list.join() + "|" + cur;
+  if (el.dataset.sig === sig) return;
+  el.dataset.sig = sig;
+  el.innerHTML = list
+    .map(
+      (v) =>
+        `<button type="button" role="tab" data-v156="${v}" aria-selected="${v === cur}" aria-label="${VIEWS156[v]} view"><i></i><span>${VIEWS156[v]}</span></button>`,
+    )
+    .join("");
+}
+// Swipes are read in the display's own frame, so they still work when the display is turned.
+{
+  const host = $("driveCluster") || $("clusterContent");
+  let s = null;
+  const pt = (e) => {
+    const t = e.changedTouches?.[0] || e;
+    return { x: t.clientX, y: t.clientY, at: Date.now() };
+  };
+  host?.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length !== 1) return (s = null);
+      const p = pt(e),
+        onMap = curView156() === "Map" && e.target.closest("canvas,.map90,.liveMap90,#liveMap90");
+      const edge = Math.min(p.x, innerWidth - p.x, p.y, innerHeight - p.y) < 32;
+      s = onMap && !edge ? null : p;
+    },
+    { passive: true },
+  );
+  host?.addEventListener(
+    "touchend",
+    (e) => {
+      if (!s) return;
+      const p = pt(e);
+      let dx = p.x - s.x,
+        dy = p.y - s.y;
+      if (st156.rot === 90) [dx, dy] = [dy, -dx];
+      else if (st156.rot === -90) [dx, dy] = [-dy, dx];
+      const quick = p.at - s.at < 700;
+      s = null;
+      if (quick && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) safe91(() => stepView156(dx < 0 ? 1 : -1));
+    },
+    { passive: true },
+  );
+}
+
+// ---------- Long-press to customize (only when parked) ----------
+function parked156() {
+  const v = liveSample13?.()?.speed;
+  return !recording || !fin90(v) || v < 1;
+}
+function openCustom156() {
+  const mode = metadata?.mode || $("mode")?.value || "Daily",
+    on = viewList156(mode),
+    d = document.createElement("dialog");
+  d.id = "custom156";
+  d.innerHTML = `<h2>Customize ${esc(mode)} views</h2>
+  <p class="muted">Swipe left or right on Live to move between these views.</p>
+  <div class="grid156">${Object.entries(VIEWS156)
+    .map(
+      ([k, n]) =>
+        `<label><input type="checkbox" value="${k}" ${on.includes(k) ? "checked" : ""} ${k === "Primary" ? "disabled" : ""}> ${n}</label>`,
+    )
+    .join("")}</div>
+  <label>Live display orientation<select id="orient156b">${Object.entries(ORIENT156)
+    .map(([k, n]) => `<option value="${k}">${n}</option>`)
+    .join("")}</select></label>
+  <div class="grid156"><button type="button" data-a="tiles">Edit tiles in Studio</button><button type="button" data-a="reset">Reset to base view</button></div>
+  <button type="button" data-a="done" class="primary156">Done</button>`;
+  document.body.append(d);
+  const o = d.querySelector("#orient156b");
+  o.value = read("apexOrient156", "auto");
+  o.onchange = () => setOrient156(o.value);
+  d.addEventListener("change", (e) => {
+    if (e.target.type !== "checkbox") return;
+    const all = read("apexViews156", {});
+    all[mode] = [...d.querySelectorAll("input[type=checkbox]:checked")].map((x) => x.value);
+    write("apexViews156", all);
+    if (!viewList156(mode).includes(curView156())) goView156("Primary");
+    dots156();
+  });
+  d.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-a]")?.dataset.a;
+    if (!a) return;
+    d.close();
+    d.remove();
+    if (a === "tiles" || a === "reset") {
+      tab("studio");
+      setTimeout(() => {
+        $("md90")?.scrollIntoView({ block: "start" });
+        if (a === "reset") $("mdReset90")?.click();
+      }, 300);
+    }
+  });
+  d.addEventListener("close", () => d.remove());
+  d.showModal();
+}
+{
+  const host = $("clusterContent");
+  let t = 0,
+    s = null;
+  const clear = () => {
+    clearTimeout(t);
+    s = null;
+  };
+  host?.addEventListener("pointerdown", (e) => {
+    clear();
+    if (!parked156()) return;
+    s = { x: e.clientX, y: e.clientY };
+    t = setTimeout(() => {
+      s = null;
+      safe91(openCustom156);
+    }, 700);
+  });
+  host?.addEventListener("pointermove", (e) => {
+    if (s && Math.hypot(e.clientX - s.x, e.clientY - s.y) > 10) clear();
+  });
+  for (const ev of ["pointerup", "pointercancel", "pointerleave"]) host?.addEventListener(ev, clear);
+}
+
+// ---------- Settings: orientation ----------
+function setOrient156(v) {
+  write("apexOrient156", v);
+  for (const id of ["orient156", "orient156b"]) if ($(id)) $(id).value = v;
+  applyOrient156();
+}
+(function mountOrient156() {
+  const after = $("xpStyle155")?.closest("label") || $("unit")?.closest("label");
+  if (!after || $("orient156")) return;
+  const l = document.createElement("label");
+  l.innerHTML = `Live display orientation<select id="orient156">${Object.entries(ORIENT156)
+    .map(([k, n]) => `<option value="${k}">${n}</option>`)
+    .join("")}</select><small class="muted">Landscape turns the live display even with the phone's rotation lock on.</small>`;
+  after.after(l);
+  $("orient156").value = read("apexOrient156", "auto");
+  $("orient156").onchange = (e) => setOrient156(e.target.value);
+})();
+
+// ---------- GO: one tap to record ----------
+function goReady156() {
+  const sel = snapshot61(),
+    calibrated = !!read("apexCal12:" + sel.vehicle, null);
+  return {
+    sel,
+    ok:
+      !recording &&
+      read("apexAgreement22", false) &&
+      isSecureContext &&
+      !!navigator.geolocation &&
+      (calibrated || !$("motion")?.checked),
+    calibrated,
+  };
+}
+function goSummary156() {
+  const el = $("goSum156");
+  if (!el) return;
+  const v = vehicles.find((x) => x.id === $("sessionVehicle")?.value),
+    r = goReady156();
+  el.textContent = [
+    v?.name || "Guest vehicle",
+    $("mode")?.value,
+    unit,
+    $("motion")?.checked ? "Motion on" : "Motion off",
+    r.calibrated || !$("motion")?.checked ? "" : "calibrate once on first GO",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
+(function mountGo156() {
+  const start = $("start"),
+    panel = $("sessionVehicle")?.closest(".panel, section > div, fieldset") || $("sessionVehicle")?.parentElement?.parentElement;
+  if (!start) return;
+  start.textContent = "GO";
+  start.classList.add("go156");
+  const sum = document.createElement("div");
+  sum.className = "goBar156";
+  sum.innerHTML = `<span id="goSum156"></span><button type="button" id="goChange156" aria-expanded="false">Change</button>`;
+  start.before(sum);
+  if (panel && panel !== document.body && !panel.contains(start)) {
+    panel.classList.add("setup156");
+    panel.hidden = true;
+  }
+  $("goChange156").onclick = () => {
+    if (!panel) return;
+    panel.hidden = !panel.hidden;
+    $("goChange156").setAttribute("aria-expanded", String(!panel.hidden));
+    $("goChange156").textContent = panel.hidden ? "Change" : "Done";
+    if (!panel.hidden) panel.scrollIntoView({ block: "nearest" });
+  };
+  goSummary156();
+  every(1000, "live", goSummary156);
+})();
+$("start")?.addEventListener(
+  "click",
+  (e) => {
+    const r = goReady156();
+    if (!r.ok || $("pre61")?.open) return; // first drive with this vehicle: the calibration sheet opens as before
+    e.stopImmediatePropagation();
+    e.preventDefault();
+    const key = r.sel.vehicle + ":" + r.sel.mode,
+      okd = read("apexOK156", {});
+    selection61 = r.sel;
+    const c = window.confirm;
+    if (okd[key]) window.confirm = () => true;
+    try {
+      begin61(true);
+    } finally {
+      window.confirm = c;
+    }
+    // A closed-course confirmation accepted once is remembered for this vehicle and mode.
+    setTimeout(() => {
+      if (recording && !okd[key]) write("apexOK156", { ...read("apexOK156", {}), [key]: true });
+    }, 2500);
+  },
+  true,
+);
+
+applyOrient156();
+
+// ---------- Narrow tiles: °F above °C instead of cutting the reading off ----------
+// Runs whenever a tile's text changes (before the screen is drawn), so there is no flicker.
+function splitTemps156() {
+  for (const e of $("clusterContent")?.querySelectorAll(".t90 > strong, .tile > strong") || []) {
+    const m = /^(.+°F)\/(.+°C)$/.exec(e.textContent);
+    if (!m) continue;
+    const r = document.createRange();
+    r.selectNodeContents(e);
+    // The text's real width (ellipsis hides the overflow from scrollWidth on some browsers).
+    if (r.getBoundingClientRect().width > (e.parentElement?.clientWidth || 0) - 12) {
+      e.textContent = m[1] + "\n" + m[2];
+      e.classList.add("ml152");
+    }
+  }
+}
+if ($("clusterContent"))
+  new MutationObserver(() => safe91(splitTemps156)).observe($("clusterContent"), {
+    subtree: true,
+    childList: true,
+    characterData: true,
+  });
+
+// Buttons grow with the screen on tablets and inner screens (the fitter's size cap scales too).
+const fitButtons156 = fitButtons91;
+fitButtons91 = function (box, max = 16, min = 8) {
+  const s = +getComputedStyle(document.documentElement).getPropertyValue("--s156") || 1;
+  return fitButtons156.call(this, box, max * s, min);
+};
 // ============================================================
 // Late hooks: wrap functions after every feature has added its own wrapper.
 // When a tab opens or the Garage redraws, its screen helpers run straight away, so panels appear
