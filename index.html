@@ -1,5 +1,5 @@
-<!doctype html><!-- APEX 168 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
-<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 168</title><meta name="apex-build" content="168"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
+<!doctype html><!-- APEX 169 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
+<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 169</title><meta name="apex-build" content="169"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
 body.driving:has(#live:not([hidden])){padding:0;max-width:none;height:100dvh;overflow:hidden;box-sizing:border-box}body.driving:has(#live:not([hidden])) header{display:none}body.driving:has(#live:not([hidden])) main{padding:0;height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));box-sizing:border-box}body.driving #live:not([hidden]){height:100%;display:flex;flex-direction:column;padding:8px 12px;box-sizing:border-box;gap:5px}body.driving #preDrive,body.driving #start,body.driving #demo{display:none}body.driving #live .speed{flex:1;display:grid;place-items:center;min-height:0;font-size:clamp(48px,15dvh,130px);line-height:1}body.driving #live .grid{flex:3;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));margin:3px 0;gap:5px}body.driving #live .tile{padding:4px 9px;display:flex;flex-direction:column;justify-content:center;min-width:0}body.driving #live .tile small{font-size:clamp(10px,1.7dvh,15px)}body.driving #live .tile strong{font-size:clamp(13px,3dvh,25px);overflow-wrap:anywhere}body.driving #live .row{flex-wrap:nowrap;gap:8px}body.driving #stop{background:#b91c1c;border-color:#ef4444;font-weight:bold;flex:1}body.driving #mark{flex:1}body.driving #msg{font-size:11px;margin:0;line-height:1.2}body.driving #status{font-size:13px}body.driving nav{padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;box-sizing:border-box}body.driving nav button{min-width:0;padding:10px 3px;font-size:11px} @media (orientation:landscape) and (max-height:550px){body.driving #live:not([hidden]){display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto 1fr auto auto;gap:4px}body.driving #status{grid-column:1/-1}body.driving #speed{grid-column:1;grid-row:2;font-size:clamp(48px,20dvh,110px)}body.driving #speedUnit{grid-column:1;grid-row:3}body.driving #tiles{grid-column:2;grid-row:2/4;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));margin:0}body.driving #live .row{grid-column:1/-1}body.driving #msg{display:none}body.driving #live .tile strong{font-size:clamp(11px,3.8dvh,19px)}}
 nav button[aria-current="page"]{background:#b91c1c;border-color:#ef4444;color:white;font-weight:700}#buildTag{position:fixed;right:8px;top:4px;font-size:10px;color:#aab7c5;z-index:1000;pointer-events:none}#streetMap{position:relative;isolation:isolate;overflow:hidden;z-index:0;contain:paint;width:100%;height:300px;max-width:100%;touch-action:none}nav{z-index:1200}#buildTag{z-index:1300}.apex-car-icon{background:transparent;border:0}.apex-car-icon svg{display:block;width:36px;height:36px;filter:drop-shadow(0 1px 3px #000)}#mapLegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#bac6d3;margin:6px 0}#streetMap[hidden],#map[hidden]{display:none!important} .setupGrid,.channelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setupGrid label{margin:0;min-width:0;font-size:14px}.setupGrid select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:48px;padding:8px;font-size:16px}.channelGrid label{margin:0;display:flex;align-items:center;gap:6px;background:#1c2530;padding:9px;border-radius:8px;font-size:13px}.channelGrid input{accent-color:#55d9a1}.channelPlot{margin:8px 0}.channelPlot canvas{display:block;touch-action:pan-y}.channelPlot small{display:block;margin:4px 0}.row>button:not(.primary){flex:1;min-width:0}#analysis .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#analysis .row button{font-size:13px;padding:10px 4px;min-height:48px}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;box-sizing:border-box}nav button{min-width:0;width:100%;padding:10px 2px;font-size:clamp(10px,2.8vw,14px)}#history{max-width:100%}#graph[hidden]{display:none}#replayDock{position:fixed;left:0;right:0;bottom:var(--nav-height,64px);z-index:1199;background:#10151c;border-top:1px solid #526174;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px;box-sizing:border-box}#replayDock[hidden]{display:none}#replayDock input{width:100%;min-width:0;margin:0;accent-color:#55d9a1}#replayDock span{font-size:12px;font-variant-numeric:tabular-nums}#replayDock button{white-space:nowrap;min-height:44px}body.replay-open{padding-bottom:calc(var(--nav-height,64px) + 90px)}#playback{display:none!important}summary{cursor:pointer;padding:12px 0;color:#55d9a1;font-weight:bold}#quickSummary{font-size:16px;line-height:1.5}#readiness{margin-top:10px}#presets button{min-width:0}#weatherEnabled,#weatherProvider{width:100%}#garage> .garageActions{margin-inline:14px}#garage .garageActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}#garage .garageActions>select,#garage .garageActions>button{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:10px 6px;font-size:clamp(12px,3.6vw,16px)}#garage .garageActions>button{justify-self:end}#garage #lockBaseline{display:block;width:100%;box-sizing:border-box;margin-top:10px;background:#b91c1c;border-color:#ef4444;color:#fff;font-weight:700}
 :root{--control-gap:10px;--control-radius:8px;--control-height:48px}
@@ -249,7 +249,7 @@ body.driving #driveCluster #clusterContent .tile.dual43[data-stack43=true]{grid-
 #protection56 #interval56{width:auto;min-width:64px;margin:0;flex:none;}
 #protection56 label:not(.backupInterval58),#updates57 label{display:flex;align-items:center;gap:8px;}
 #protection56 input[type=checkbox],#updates57 input[type=checkbox]{flex:none;margin:0;}
-</style><header><h1>APEX <small style="font-size:12px">168</small></h1></header><span id="buildTag">APEX 168</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</style><header><h1>APEX <small style="font-size:12px">169</small></h1></header><span id="buildTag">APEX 169</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
 // SECTION 01: DOM helpers, telemetry state, GPS sampling and display.
 function timeout35(){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(15000);const c=new AbortController();setTimeout(()=>c.abort(),15000);return c.signal;}
 const $=id=>document.getElementById(id);let resumeGap74=false;let samples=[],watch=null,current=null,isDemo=false;let unit='MPH';try{unit=localStorage.getItem('apexUnit')||unit}catch{}$('unit').value=unit;const fmt=(v,d=1)=>Number.isFinite(v)?((Math.abs(v)<0.5*10**(-d)?0:v).toFixed(d)):'—';const sp=v=>Number.isFinite(v)?v*(unit==='MPH'?2.236936:unit==='M/S'?1:unit==='KNOTS'?1.943844:3.6):null;const tile=(n,v)=>`<div class="tile"><small>${n}</small><strong>${v}</strong></div>`;function show(s){$('speed').textContent=fmt(sp(s?.speed),0);$('speedUnit').textContent=unit;$('tiles').innerHTML=tile('Acceleration',fmt(s?.accel,2)+' g')+tile('Heading',fmt(s?.heading,0)+'°')+tile('Latitude',fmt(s?.lat,5))+tile('Longitude',fmt(s?.lon,5))+tile('GPS accuracy',fmt(s?.accuracy,0)+' m')+tile('RPM','—')+tile('Pitch / roll',fmt(s?.pitch,0)+'° / '+fmt(s?.roll,0)+'°')+tile('Vibration RMS',fmt(s?.vibration,2)+' g')+tile('Sound RMS',fmt(s?.sound,1)+' dBFS')+tile('Weather',weatherLabel(s))};function append(p){const c=p.coords;let s={t:p.timestamp,lat:c.latitude,lon:c.longitude,speed:c.speed,heading:c.heading,accuracy:c.accuracy,altitude:c.altitude,accel:null};const gap=resumeGap74;resumeGap74=false;if(gap)s.gapBefore74=true;correctGPS(s,gap?null:samples.at(-1));let prev=gap?null:samples.at(-1);if(prev&&s.t-prev.t<=3000&&Number.isFinite(prev.speed)&&Number.isFinite(s.speed)&&s.t>prev.t)s.accel=(s.speed-prev.speed)/((s.t-prev.t)/1000)/9.80665;Object.assign(s, sensorSnapshot());s.weather=weatherFor(s);power53(s,prev);samples.push(s);current=s;autoZero56(s);show(s);requestWeather(s);$('status').textContent='Recording · '+samples.length+' GPS samples';}function save(){if(!recording)put56('legacy73',{samples,isDemo}).catch(e=>storageNotice73('Session save failed: '+e.message));}$('start').onclick=()=>{if(!navigator.geolocation||!isSecureContext){$('msg').textContent='GPS requires a secure HTTPS page and supported browser.';return}samples=[];isDemo=false;current=null;show(null);$('start').disabled=true;$('demo').disabled=true;$('stop').disabled=false;$('status').textContent='Waiting for GPS';watch=navigator.geolocation.watchPosition(append,e=>{$('msg').textContent='GPS: '+e.message;if(e.code===1)$('stop').click();else resumeGap74=true;},{enableHighAccuracy:true,maximumAge:0,timeout:20000})};function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('start').disabled=false;$('demo').disabled=false;$('stop').disabled=true;$('status').textContent='Stopped · '+samples.length+' samples';save();render()};$('stop').onclick=stop;$('demo').onclick=()=>{isDemo=true;samples=Array.from({length:61},(_,i)=>({t:1700000000000+i*1000,lat:30.7+.003*Math.sin(i/60*2*Math.PI),lon:-88.1+.004*Math.cos(i/60*2*Math.PI),speed:20+8*Math.sin(i/5),heading:(i*6)%360,accuracy:null,accel:i?8*(Math.sin(i/5)-Math.sin((i-1)/5))/9.80665:null}));current=samples.at(-1);show(current);$('status').textContent='SIMULATED SESSION';save();tab('analysis')};function tab(id){document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});for(let x of ['live','route','race','analysis','garage','vehicle'])$(x).hidden=x!==id;if(id==='analysis')render();if(id==='garage')garage();if(id==='live'&&document.body.classList.contains('driving'))window.scrollTo(0,0)};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));$('unit').onchange=()=>{unit=$('unit').value;try{localStorage.setItem('apexUnit',unit)}catch{}show(current);render()};function plot(id,xy,idx){let c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.strokeStyle='#55d9a1';ctx.lineWidth=3;ctx.beginPath();let active=false;xy.forEach(p=>{if(!p){active=false;return}if(active)ctx.lineTo(...p);else ctx.moveTo(...p);active=true});ctx.stroke();if(id==='graph'){let x=30+idx/Math.max(1,samples.length-1)*(c.width-60);ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke()}if(xy[idx]){ctx.fillStyle='white';ctx.beginPath();ctx.arc(...xy[idx],7,0,Math.PI*2);ctx.fill()}}function routeXY(){if(!samples.length)return [];let a=samples[0],cos=Math.cos(a.lat*Math.PI/180),pts=samples.map(s=>[(s.lon-a.lon)*111195*cos,(s.lat-a.lat)*111195]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys),scale=Math.min(640/Math.max(50,maxX-minX),220/Math.max(50,maxY-minY));return pts.map(p=>[350+(p[0]-(minX+maxX)/2)*scale,140-(p[1]-(minY+maxY)/2)*scale])}function render(){let n=samples.length;$('cursor').max=Math.max(0,n-1);let i=Math.min(+ $('cursor').value,Math.max(0,n-1));let s=samples[i];$('summary').textContent=(isDemo?'SIMULATED · ':'GPS · ')+n+' samples · '+(s?new Date(s.t).toLocaleTimeString():'No session');if(!n){plot('map',[],0);plot('graph',[],0);$('replay').innerHTML='';return}plot('map',routeXY(),i);let key=$('channel').value, val=s=>key==='speed'?sp(s.speed):s[key],lo=Infinity,hi=-Infinity;for(const s of samples){let v=val(s);if(Number.isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}plot('graph',samples.map((s,j)=>Number.isFinite(val(s))?[30+j/Math.max(1,n-1)*640,210-(val(s)-lo)/(hi-lo||1)*180]:null),i);$('replay').innerHTML=tile('Speed',fmt(sp(s.speed),0)+' '+unit)+tile('Elapsed',fmt((s.t-samples[0].t)/1000,0)+' s')+tile('Latitude',fmt(s.lat,5))+tile('Longitude',fmt(s.lon,5))+tile('Acceleration',fmt(s.accel,2)+' g')+tile('Vibration RMS',fmt(s.vibration,2)+' g')+tile('Sound RMS',fmt(s.sound,1)+' dBFS')+tile('Pitch / roll',fmt(s.pitch,0)+'° / '+fmt(s.roll,0)+'°')+tile('Weather',weatherLabel(s))+tile('Weather source',esc(s.weather?.source||'Unavailable'))+tile('Wind',fmt(s.weather?.wind,1)+' km/h')+tile('Humidity',fmt(s.weather?.humidity,0)+' %')+tile('Pressure',fmt(s.weather?.pressure,1)+' hPa')};$('cursor').oninput=render;$('map').onclick=e=>{if(!samples.length)return;let r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*700,y=(e.clientY-r.top)/r.height*280;let best=Infinity,k=0;routeXY().forEach((p,i)=>{let d=(p[0]-x)**2+(p[1]-y)**2;if(d<best){best=d;k=i}});$('cursor').value=k;render()};$('graph').onclick=e=>{let r=e.target.getBoundingClientRect();$('cursor').value=Math.max(0,Math.min(samples.length-1,Math.round(((e.clientX-r.left)/r.width*700-30)/640*(samples.length-1))));render()};$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:2,isDemo,samples,metadata,events,motionLog,soundLog},null,2)],{type:'application/json'}));a.download='APEX-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};try{let s=JSON.parse(localStorage.getItem('apexSession'));if(s&&Array.isArray(s.samples)){samples=s.samples;isDemo=s.isDemo;current=samples.at(-1);$('status').textContent=isDemo?'SIMULATED SESSION':'Saved session'}}catch{}show(current);
@@ -6939,6 +6939,74 @@ label.full168{grid-column:1/-1}
 .f167mid .lcd166.spd b{font-size:min(30cqh,10cqw)}
 .f167mid .lcd166 span{font-size:min(14cqh,4cqw)}
 .f167mid .f166sw small{font-size:min(9cqh,3cqw)!important}
+
+/* ===== 169 ===== */
+/* The 7-segment font travels inside the app, so it works offline and looks the same everywhere. */
+@font-face{font-family:"DSEG7";src:url(data:font/woff2;base64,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) format("woff2");font-weight:normal;font-style:normal;font-display:block}
+[data-fit169] b{display:inline-block;text-align:right;white-space:nowrap;line-height:1!important}
+/* JDM portrait: gear and speed each own a fixed area inside the arc, clear of the scale and the RPM. */
+.j166top .j166rpm{top:30%!important;right:0}
+.j166top .j166gear{left:25%!important;right:auto;width:19%;top:50%;bottom:3%!important;transform:none!important;padding:.4cqmin .8cqmin!important;justify-content:center}
+.j166top .j166gear b{width:100%;text-align:center!important}
+.j166top .j166spd{left:47%;right:0!important;top:50%;bottom:0!important;align-items:flex-end;justify-content:flex-end}
+/* Digital muscle: JDM proportions - gear box and a speed box sized for three digits. */
+.d167gs{display:grid!important;grid-template-columns:30% 1fr;gap:3cqmin!important;align-items:stretch!important;padding:0 2cqmin}
+.d167gs .d167gear{justify-content:center;min-height:0;padding:0 3cqmin}
+.d167gs .d167gear b{width:100%;text-align:center!important}
+.d167gs .d167sp{justify-content:center;align-items:flex-end;min-height:0;min-width:0}
+/* Retro F1: gear box as large as the JDM gear; speed box fixed. */
+.f167mid{grid-template-columns:27% 1fr auto!important}
+.f167mid .brk166{min-width:0!important;width:100%;padding:0 1.4cqmin!important}
+.f167mid .brk166 b{width:100%;text-align:center!important}
+.f167mid .f166sw{min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.f167mid .lcd166.spd{min-width:0!important;flex:1 1 0;min-height:0;display:flex;align-items:flex-end;justify-content:flex-end}
+.fl166l .f167mid{grid-template-columns:42% 1fr 0!important}
+.fl166l .f167mid .brk166{height:100%}
+.fl166l .dt160.f166turbo .vv160{min-width:0}
+/* Retro tiles: every number stays inside its box. */
+.st-retrof1 .dt160 .vv160{max-width:100%;overflow:hidden}
+/* Race car: the delta number has a fixed width, so the bar never changes length. */
+.r166dl .d166{flex:0 0 6.4ch;width:6.4ch;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
+.r166dl .db166{flex:1 1 0;min-width:0}
+/* Modern F1 dials: ring at the top, value inside it, label underneath. */
+.dt160.w168d::before{top:43%!important;width:min(80cqh,90cqw)!important}
+.dt160.w168d .lb160{position:absolute!important;left:0;right:0;bottom:1%;text-align:center;z-index:2}
+.dt160.w168d .vv160{position:absolute!important;left:0;right:0;top:43%;transform:translateY(-50%);justify-content:center}
+.dt160.w168d .vv160 b{font-size:min(19cqh,17cqw)!important}
+.dt160.w168d .vv160 span{font-size:min(8cqh,7cqw)!important}
+/* Primary: RPM reading twice the size. */
+.p166rpm{font-size:clamp(14px,5.6cqmin,32px)!important;bottom:0!important}
+.pl166rpm{font-size:clamp(18px,10cqh,46px)!important}
+/* Modern analogue: small gauges sit in a fixed column, so they don't shift as values change. */
+.dt160.dl162{grid-template-columns:minmax(0,1fr)!important;justify-items:center}
+.dt160.dl162 .ma162{justify-self:center}
+.dt160.dl162 .vv160{width:100%;justify-content:center}
+.st-manalog .dial162{flex:none}
+/* Military: heading and roll numbers twice the size. */
+.st-military .tape162{height:clamp(30px,10cqmin,58px)!important}
+.st-military .tape162 b{font-size:clamp(18px,5.6cqmin,30px)!important;padding:0 6px!important}
+.st-military .tn164{height:clamp(22px,7cqmin,40px)!important}
+.st-military .tn164 [data-tnum164]{font-size:clamp(16px,4.8cqmin,26px)!important}
+/* Off-road / Telemetry generic vehicle */
+.gen169 svg g{stroke-linejoin:round}
+/* Analysis: map boxes only as wide as their longest reading. */
+#ana97 .srg97>div{min-width:0!important;width:max-content}
+#ana97 .srg97 b{font-variant-numeric:tabular-nums;text-align:left}
+#ana97 .tiles97{right:auto!important;display:flex!important;flex-wrap:wrap;gap:6px!important;max-width:calc(100% - 20px)}
+#ana97 .tiles97 .t97{width:max-content!important;max-width:none!important;flex:none;height:auto!important;min-height:0!important;padding:3px 8px!important}
+#ana97 .tiles97 strong{font-variant-numeric:tabular-nums;justify-content:flex-start}
+.f167mid .f166sw{justify-self:stretch!important;align-items:stretch!important}
+.f167mid .f166sw small{text-align:right}
+.f167mid .lcd166.spd{width:100%;box-sizing:border-box}
+.j166top .j166gear{left:27%!important;width:15%;top:56%}
+.j166top .j166spd{left:47%;top:56%}
+.st-retrof1 .f166grid .dt160 .lb160{justify-self:start!important;align-self:start!important;text-align:left!important;margin:0!important;width:100%;left:auto}
+.pl166a{padding-left:6px;box-sizing:border-box}.pl166a .dt160,.pl166f{padding-left:6px!important}
+.gen169 svg>path{fill:none!important}
+.gen169 svg [stroke="none"]{fill:#f59e0b!important;stroke:none!important}
+#ana97 .tiles97 .t97{container-type:normal!important;align-items:flex-start!important}
+#ana97 .srg97>div{padding:3px 7px!important}
+#ana97 .srg97>div{text-align:left!important}
 </style>
 <script>
 // ============================================================
@@ -27956,9 +28024,9 @@ function spark157(key, color, w = 300, h = 70, sym = true) {
 function sparkBox157(id, color) {
   return `<svg class="sp157" viewBox="0 0 300 70" preserveAspectRatio="none"><line x1="0" y1="35" x2="300" y2="35" stroke="${C157.grid}" stroke-dasharray="4 4"/><path id="${id}" fill="none" stroke="${color}" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>`;
 }
-const CAR_SIDE157 = `<g fill="none" stroke="#cfd8e3" stroke-width="3" stroke-linejoin="round"><path d="M-62,6 L-58,-10 L-34,-14 L-18,-30 L22,-30 L40,-14 L60,-10 L64,6 Z" fill="#1d2630"/><path d="M-14,-26 L18,-26 L32,-14 L-28,-14 Z" fill="#2c3a48"/><circle cx="-36" cy="8" r="11" fill="#11161c"/><circle cx="38" cy="8" r="11" fill="#11161c"/></g>`;
-const CAR_REAR157 = `<g fill="none" stroke="#cfd8e3" stroke-width="3" stroke-linejoin="round"><path d="M-44,10 L-44,-10 L-32,-34 L32,-34 L44,-10 L44,10 Z" fill="#1d2630"/><path d="M-28,-30 L28,-30 L36,-12 L-36,-12 Z" fill="#2c3a48"/><rect x="-40" y="-6" width="14" height="6" fill="${C157.orange}" stroke="none"/><rect x="26" y="-6" width="14" height="6" fill="${C157.orange}" stroke="none"/><rect x="-44" y="10" width="14" height="12" fill="#11161c"/><rect x="30" y="10" width="14" height="12" fill="#11161c"/></g>`;
-const CAR_TOP157 = `<g fill="none" stroke="#cfd8e3" stroke-width="3" stroke-linejoin="round"><rect x="-22" y="-46" width="44" height="92" rx="16" fill="#1d2630"/><path d="M-16,-22 L16,-22 L13,-6 L-13,-6 Z" fill="#2c3a48"/><path d="M-14,26 L14,26 L12,36 L-12,36 Z" fill="#2c3a48"/></g>`;
+const CAR_SIDE157 = `<g fill="#1a212b" stroke="#c9d2dc" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-64,8 C-66,-2 -64,-8 -58,-10 L-42,-13 C-32,-22 -18,-30 -2,-31 C14,-31 26,-27 37,-17 L57,-13 C63,-11 66,-5 66,3 L64,8 Z"/><path d="M-30,-14 C-21,-23 -10,-27 2,-27 C12,-27 20,-24 29,-15 Z" fill="#243040"/><path d="M-2,-27 L-4,-14 M-4,-14 L-4,6 M-44,-2 L48,-2" fill="none" stroke="#7f8a97" stroke-width="1.4"/><path d="M-62,-7 L-55,-8 L-56,-3 L-62,-3 Z" fill="${C157.orange}" stroke="none"/><path d="M60,-8 L65,-5" stroke="#c9d2dc"/><circle cx="-38" cy="8" r="12" fill="#0f141a"/><circle cx="-38" cy="8" r="6" fill="none" stroke="#7f8a97" stroke-width="1.4"/><circle cx="40" cy="8" r="12" fill="#0f141a"/><circle cx="40" cy="8" r="6" fill="none" stroke="#7f8a97" stroke-width="1.4"/></g>`;
+const CAR_REAR157 = `<g fill="#1a212b" stroke="#c9d2dc" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-46,14 L-46,-8 C-46,-14 -41,-16 -36,-18 L-28,-34 C-26,-38 -22,-40 -18,-40 L18,-40 C22,-40 26,-38 28,-34 L36,-18 C41,-16 46,-14 46,-8 L46,14 Z"/><path d="M-25,-35 L25,-35 L31,-21 L-31,-21 Z" fill="#243040"/><path d="M-42,-13 L-21,-13 L-25,-7 L-42,-8 Z M42,-13 L21,-13 L25,-7 L42,-8 Z" fill="${C157.orange}" stroke="none"/><path d="M-34,5 L34,5 M-16,-2 L16,-2" fill="none" stroke="#7f8a97" stroke-width="1.4"/><path d="M-46,-20 L-52,-22 L-52,-16 L-46,-16" fill="none"/><path d="M46,-20 L52,-22 L52,-16 L46,-16" fill="none"/><rect x="-42" y="14" width="13" height="10" rx="2" fill="#0f141a"/><rect x="29" y="14" width="13" height="10" rx="2" fill="#0f141a"/></g>`;
+const CAR_TOP157 = `<g fill="#1a212b" stroke="#c9d2dc" stroke-width="2.4" stroke-linejoin="round"><path d="M-23,-44 C-23,-50 -14,-54 0,-54 C14,-54 23,-50 23,-44 L24,44 C24,50 15,54 0,54 C-15,54 -24,50 -24,44 Z"/><path d="M-18,-24 C-9,-28 9,-28 18,-24 L14,-6 L-14,-6 Z" fill="#243040"/><path d="M-14,22 L14,22 L17,33 C9,36 -9,36 -17,33 Z" fill="#243040"/><path d="M-14,-6 L-14,22 M14,-6 L14,22" fill="none" stroke="#7f8a97" stroke-width="1.4"/><path d="M-23,-14 L-29,-16 L-29,-11 L-23,-10 M23,-14 L29,-16 L29,-11 L23,-10" fill="none"/><path d="M-21,44 L-16,50 M21,44 L16,50" stroke="${C157.orange}" stroke-width="3"/></g>`;
 
 // G-force circle. The dot moves like a ball in a bowl (same as the classic g-meter): it goes back
 // (down) when accelerating, forward (up) when braking, right in a left turn and left in a right turn.
@@ -28041,7 +28109,7 @@ function gauge157(kind) {
     return `<svg class="ga157" viewBox="0 0 240 240"><circle cx="120" cy="120" r="98" fill="none" stroke="#7d8896" stroke-width="2"/>${[0, 90, 180, 270]
       .map((d) => `<text x="${120 + Math.sin((d * Math.PI) / 180) * 112}" y="${124 - Math.cos((d * Math.PI) / 180) * 112}" class="tk157">${d}°</text>`)
       .join("")}<g transform="translate(120 120)">${car}</g>
-      <path id="yawCW157" d="M162,70 A62,62 0 0 1 176,150" fill="none" stroke="${C157.orange}" stroke-width="7" marker-end="url(#ah157)"/><path id="yawCCW157" d="M78,170 A62,62 0 0 1 64,90" fill="none" stroke="${C157.orange}" stroke-width="7" marker-end="url(#ah157)"/>
+      <path id="yawCW157" d="M162,70 A62,62 0 0 1 176,150" fill="none" stroke="${C157.orange}" stroke-width="7" marker-end="url(#ah157)"/><path id="yawCCW157" d="M78,70 A62,62 0 0 0 64,150" fill="none" stroke="${C157.orange}" stroke-width="7" marker-end="url(#ah157)"/>
       <defs><marker id="ah157" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0,0L10,5L0,10Z" fill="${C157.orange}"/></marker></defs></svg>`;
   return `<svg class="ga157" viewBox="0 0 240 240"><path d="M${120 + Math.cos(-150 * Math.PI / 180) * 98},${120 + Math.sin(-150 * Math.PI / 180) * 98} A98,98 0 0 1 ${120 + Math.cos(-30 * Math.PI / 180) * 98},${120 + Math.sin(-30 * Math.PI / 180) * 98}" fill="none" stroke="#7d8896" stroke-width="2"/>${ticks.join("")}
   <text x="120" y="14" class="tk157">0°</text><text x="30" y="58" class="tk157">−30°</text><text x="210" y="58" class="tk157">+30°</text>
@@ -31735,6 +31803,324 @@ land163 = function (el) {
     h = el.clientHeight;
   return w > 0 && h > 0 ? w > h * 1.4 : matchMedia("(orientation: landscape)").matches;
 };
+// ===== Build 169 =====
+// iPhone Duo dashboard fixes (portrait and landscape), Preview over-revs now and then, re-zero at
+// any time with an automatic zero at the start of every drive, the yaw arrow, the generic vehicle in
+// Telemetry and Off-road, and Analysis map boxes sized to their longest expected reading.
+
+// ---------- Re-zero at any time ----------
+// The mount reference used to need GPS speed and a GPS accuracy of 20 m or better before the automatic
+// zero would take; iPhones often report no speed when parked, so the zero never happened. The phone's
+// own motion sensor now decides "held still"; GPS only vetoes it when it clearly shows movement.
+// A tap while moving arms a zero for the next stop instead of refusing.
+let pend169 = { since: 0, manual: false, frames: [] };
+function still169() {
+  const s = current || {};
+  return !(Number.isFinite(s.speed) && s.speed > 0.5);
+}
+function takeZero169(kind) {
+  if (!raw12) return false;
+  const before = cal;
+  cal = raw12.map((r) => r.slice());
+  // Preview runs never save anything.
+  const pv = typeof preview149 !== "undefined" && preview149;
+  if (!pv) safe91(() => saveMountAngle45());
+  safe91(() => cluster12());
+  if (!pv) write("apexCal12:" + $("sessionVehicle").value, cal);
+  if (metadata) {
+    metadata.calibration56 ??= [];
+    metadata.calibration56.push({ t: Date.now(), type: kind, result: "accepted", speed: current?.speed ?? null, before, after: cal });
+  }
+  zeroPending56 = false;
+  pend169 = { since: 0, manual: false, frames: [] };
+  const z = $("zero13");
+  if (z) {
+    z.textContent = "Zeroed";
+    setTimeout(() => (z.textContent = "Re-zero"), 1800);
+  }
+  if ($("zeroStatus")) $("zeroStatus").textContent = kind === "automatic" ? "Automatic stationary reference saved" : "Mount reference saved";
+  return true;
+}
+function arm169(manual) {
+  pend169 = { since: Date.now(), manual, frames: [] };
+  zeroPending56 = true;
+  zeroStart56 = Date.now();
+  const z = $("zero13");
+  if (z) z.textContent = raw12 ? "Zero at stop" : "Hold still…";
+}
+// Watch the sensor itself: 1.5 s with the reference matrix steady and no GPS movement.
+function zeroWatch169() {
+  if (!zeroPending56 || !pend169.since) return;
+  if (!raw12 || !still169()) {
+    pend169.frames = [];
+    return;
+  }
+  const now = Date.now(),
+    m = raw12.map((r) => r.slice()),
+    F = pend169.frames;
+  F.push({ t: now, m });
+  while (F.length && now - F[0].t > 2500) F.shift();
+  const first = F[0].m;
+  if (F.some((f) => f.m.some((r, i) => r.some((n, j) => Math.abs(n - first[i][j]) > 0.03)))) {
+    pend169.frames = [{ t: now, m }];
+    return;
+  }
+  if (now - F[0].t >= 1500) takeZero169(pend169.manual ? "manual" : "automatic");
+}
+setInterval(() => safe91(zeroWatch169), 150);
+// The old GPS-based automatic zero gave up after 15 s; ours keeps waiting for the first stop.
+autoZero56 = function () {};
+const resetAuto169 = resetAuto56;
+resetAuto56 = function () {
+  resetAuto169.apply(this, arguments);
+  arm169(false);
+};
+safe91(() => {
+  const z = $("zero13");
+  if (!z) return;
+  z.onclick = (e) => {
+    // GO taps this button by itself a moment after the start: that only arms the automatic zero.
+    if (e && e.isTrusted === false) {
+      if (!pend169.since) arm169(false);
+      return;
+    }
+    if (!raw12) {
+      arm169(true);
+      return;
+    }
+    if (still169()) {
+      // Parked: zero straight away (no question, it can be repeated any time).
+      if (!takeZero169("manual")) arm169(true);
+    } else arm169(true);
+  };
+  z.disabled = false;
+});
+// Keep the button usable during a drive; it used to stay on "No sensor".
+every(1000, "live", () => {
+  const z = $("zero13");
+  if (!z) return;
+  z.disabled = false;
+  if (z.textContent === "No sensor" || z.textContent === "Park first") z.textContent = zeroPending56 && pend169.since ? "Zero at stop" : "Re-zero";
+});
+
+// ---------- Preview: over-rev now and then ----------
+// About every 20-35 s the driver holds a gear past the limit for about a second, so the shift light
+// and the red end of the rev scale can be checked.
+const step169 = simStep167;
+simStep167 = function (p, dt) {
+  const S = p.sim,
+    before = S.g168;
+  step169(p, dt);
+  const rl = redline160({ box: gearbox90?.() || {} }),
+    rpmAt = (g) => (S.v / TIRE167) * 60 * GEARS167[g] * FD167;
+  S.t169 = (S.t169 || 0) + dt;
+  S.next169 ??= 12;
+  if (S.hold169 != null) {
+    S.g168 = S.gear = S.hold169;
+    S.rpm = Math.min(rl.red * 1.05, rpmAt(S.hold169));
+    if (S.t169 > S.end169 || rpmAt(S.hold169) > rl.red * 1.06 || S.lonG < -0.15) {
+      S.g168 = S.gear = Math.min(GEARS167.length - 1, S.hold169 + 1);
+      S.hold169 = null;
+      S.next169 = S.t169 + 20 + Math.random() * 15;
+    }
+    return;
+  }
+  if (S.t169 >= S.next169 && before != null && S.g168 > before && before < GEARS167.length - 1) {
+    S.hold169 = before;
+    S.end169 = S.t169 + 1.2;
+    S.g168 = S.gear = before;
+    S.rpm = Math.min(rl.red * 1.05, rpmAt(before));
+  }
+};
+
+// ---------- Off-road: the generic vehicle (same drawing as Telemetry) ----------
+carAtt162 = function () {
+  return `<div class="car162 gen169"><div><svg viewBox="0 0 80 54"><line class="gl" x1="4" y1="44" x2="76" y2="44"/><g data-pcar168 data-pcar162><g transform="translate(40 33) scale(.46)">${CAR_SIDE157}</g></g></svg><b data-pv162>—</b><small>PITCH</small></div>
+  <div><svg viewBox="0 0 80 54"><path d="M12,48 A30,30 0 0,1 68,48" fill="none" stroke="#3a4030" stroke-width="1.2"/><g data-rcar168 data-rcar162><g transform="translate(40 34) scale(.42)">${CAR_REAR157}</g></g></svg><b data-rv162>—</b><small>ROLL</small></div></div>`;
+};
+
+// ---------- Fixed boxes for big digits ----------
+// A box marked data-fit169 holds one big number. Its size is worked out once from the widest
+// reading it can show (data-ghost, e.g. "888" for speed), so it never grows, shrinks or pushes its
+// neighbours when the value changes.
+function fitBox169(box) {
+  const b = box.querySelector("b");
+  if (!b || !box.clientWidth) return;
+  const ghost = box.dataset.fit169 || b.dataset.ghost || "888",
+    key = box.clientWidth + "x" + box.clientHeight + "|" + ghost;
+  if (box.dataset.fk169 === key) return;
+  box.dataset.fk169 = key;
+  const cs = getComputedStyle(box),
+    padX = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight),
+    padY = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom),
+    row = box.classList.contains("row169");
+  let otherH = 0,
+    otherW = 0;
+  for (const ch of box.children) {
+    if (ch === b || !ch.offsetHeight || getComputedStyle(ch).position === "absolute") continue;
+    otherH += ch.offsetHeight;
+    otherW += ch.offsetWidth + 4;
+  }
+  const availW = box.clientWidth - padX - (row ? otherW : 0) - 2,
+    availH = box.clientHeight - padY - (row ? 0 : otherH) - 2;
+  if (availW < 8 || availH < 8) return;
+  // Measure the widest reading at 100 px.
+  const keep = b.textContent;
+  b.style.setProperty("font-size", "100px", "important");
+  b.style.lineHeight = "1";
+  b.textContent = ghost;
+  const w = b.scrollWidth || 60 * ghost.length,
+    h = b.scrollHeight || 100;
+  b.textContent = keep;
+  const s = Math.max(10, Math.min((availW / w) * 100, (availH / h) * 100) * 0.97);
+  b.style.setProperty("font-size", s.toFixed(1) + "px", "important");
+  b.style.minWidth = ((w * s) / 100).toFixed(0) + "px";
+}
+function fitHeroes169(el) {
+  for (const box of el.querySelectorAll("[data-fit169]")) fitBox169(box);
+}
+function tagBoxes169(el, style) {
+  const tag = (sel, ghost, row) => {
+    for (const x of el.querySelectorAll(sel)) {
+      x.dataset.fit169 = ghost;
+      if (row) x.classList.add("row169");
+    }
+  };
+  if (style === "jdm") {
+    tag(".j166top .j166gear", "8");
+    tag(".j166top .j166spd", "888");
+  }
+  if (style === "muscledig") {
+    tag(".d167gear", "8");
+    tag(".d167sp", "888");
+  }
+  if (style === "retrof1") {
+    tag(".brk166", "8");
+    tag(".lcd166.spd", "888", true);
+  }
+}
+
+// ---------- Coordinates: two lines that always fit their tile ----------
+function fitCoords169(t) {
+  const b = t.querySelector(".vv160 b");
+  if (!b) return;
+  const lines = b.textContent.split("\n"),
+    key = b.textContent.length + "|" + t.clientWidth + "x" + t.clientHeight;
+  if (t.dataset.ck169 === key) return;
+  t.dataset.ck169 = key;
+  const cs = getComputedStyle(t),
+    vv = b.parentElement;
+  let other = 0,
+    n = 0;
+  for (const ch of t.children) {
+    if (ch === vv || !ch.offsetHeight || getComputedStyle(ch).position === "absolute") continue;
+    other += ch.offsetHeight;
+    n++;
+  }
+  const availW = t.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 10,
+    availH = t.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - other - n * 4;
+  b.style.whiteSpace = lines.length > 1 ? "pre" : "nowrap";
+  b.style.lineHeight = "1.08";
+  b.style.overflow = "visible";
+  b.style.fontSize = "40px";
+  const w = b.scrollWidth || 1,
+    h = b.scrollHeight || 1,
+    s = Math.max(8, Math.min(40, (availW / w) * 40, (availH / h) * 40) * 0.96);
+  b.style.fontSize = s.toFixed(1) + "px";
+  t.dataset.fs = s.toFixed(1);
+}
+const fit169 = fit165;
+fit165 = function (t) {
+  if (t?.dataset?.k160 === "coords") return fitCoords169(t);
+  return fit169.apply(this, arguments);
+};
+
+// ---------- Readings never spill out of their tile ----------
+function guard169(el) {
+  for (const t of el.querySelectorAll(".dt160[data-slot160]")) {
+    if (t.dataset.k160 === "coords" || t.offsetParent === null) continue;
+    const b = t.querySelector(".vv160 b"),
+      u = t.querySelector(".vv160 span");
+    if (!b || !b.style) continue;
+    const tr = t.getBoundingClientRect(),
+      r = (u && u.textContent ? u : b).getBoundingClientRect(),
+      l = b.getBoundingClientRect();
+    const over = Math.max(r.right - (tr.right - 3), tr.left + 3 - l.left);
+    if (over > 1) {
+      const fs = parseFloat(getComputedStyle(b).fontSize),
+        wd = r.right - l.left || 1,
+        s = Math.max(9, fs * ((wd - over) / wd) * 0.97);
+      b.style.fontSize = s.toFixed(1) + "px";
+      if (b.closest(".dt160").dataset.lock) b.closest(".dt160").dataset.lock = s.toFixed(0);
+    }
+  }
+}
+
+// ---------- Paint hook ----------
+const paint169 = paint160;
+paint160 = function () {
+  paint169();
+  const el = $("dash160");
+  if (!el || el.hidden || !el.offsetWidth) return;
+  safe91(() => {
+    const st = (/\bst-(\w+)/.exec(el.className) || [])[1] || "main";
+    if (el.dataset.b169 !== D160.built || !el.querySelector("[data-fit169]")) {
+      el.dataset.b169 = D160.built;
+      tagBoxes169(el, st);
+    }
+    fitHeroes169(el);
+    for (const t of el.querySelectorAll('.dt160[data-k160="coords"]')) fitCoords169(t);
+    guard169(el);
+  });
+};
+
+// ---------- Rev scales ----------
+// Primary: a band twice as tall in both orientations (modelled on the JDM band).
+const pa169 = ARCS166.pa;
+ARCS166.pa = (W, H) => {
+  const o = pa169(W, H);
+  o.w = Math.max(16, Math.min(52, 0.16 * Math.min(H, W * 0.6)));
+  o.seg = true;
+  return o;
+};
+// Retro F1 portrait: as many lights as fit edge to edge, so the arc reads as one continuous bar.
+const rf169 = ARCS166.rf;
+ARCS166.rf = (W, H) => {
+  const o = rf169(W, H),
+    P = o.P,
+    len = (t) => {
+      const a = 1 - t;
+      return [a * a * P[0][0] + 2 * a * t * P[1][0] + t * t * P[2][0], a * a * P[0][1] + 2 * a * t * P[1][1] + t * t * P[2][1]];
+    };
+  let L = 0,
+    prev = len(0);
+  for (let i = 1; i <= 40; i++) {
+    const q = len(i / 40);
+    L += Math.hypot(q[0] - prev[0], q[1] - prev[1]);
+    prev = q;
+  }
+  o.n = Math.max(16, Math.min(48, Math.round(L / (o.s * 1.08))));
+  return o;
+};
+
+// ---------- Analysis map boxes: sized for the longest expected reading ----------
+const W169 = [
+  [/^speed/i, 3],
+  [/^rpm/i, 5],
+  [/^gear/i, 1],
+  [/distance/i, 5],
+  [/wheel\s*hp|horsepower/i, 4],
+  [/wheel\s*t(q|orque)/i, 4],
+];
+const ch169 = (name) => (W169.find(([r]) => r.test(name)) || [0, 5])[1];
+every(800, "analysis", () => {
+  for (const b of document.querySelectorAll("#ana97 .srg97 b[data-k]")) b.style.minWidth = ch169(b.dataset.k) + 0.6 + "ch";
+  for (const t of document.querySelectorAll("#ana97 .tiles97 .t97")) {
+    const n = t.querySelector("small")?.textContent || "",
+      s = t.querySelector("strong");
+    if (s) s.style.minWidth = ch169(n) + 2.4 + "ch";
+  }
+});
 // ============================================================
 // Late hooks: wrap functions after every feature has added its own wrapper.
 // When a tab opens or the Garage redraws, its screen helpers run straight away, so panels appear
