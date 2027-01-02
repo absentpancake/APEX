@@ -1,5 +1,5 @@
-<!doctype html><!-- APEX 176 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
-<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 176</title><meta name="apex-build" content="176"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
+<!doctype html><!-- APEX 177 | Source guide: CSS and HTML interface; GPS and session storage; replay transport; weather; calibration and scoring; Garage workshop; SVG themes; Studio and adaptive display. Existing code retained for compatibility. -->
+<html lang="en"><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APEX 177</title><meta name="apex-build" content="177"><style>body{background:#10151c;color:#f4f7fa;font:16px system-ui;margin:0;padding:16px;max-width:850px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select{background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:12px;font:inherit}button:disabled{opacity:.5}main{padding-bottom:85px}.speed{text-align:center;font-size:clamp(85px,22vw,150px);font-weight:700;line-height:1.1}.unit{text-align:center;color:#55d9a1;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}.tile{background:#1c2530;padding:14px;border-radius:10px}.tile small{display:block;color:#aab7c5}.tile strong{font-size:24px}nav{position:fixed;bottom:0;left:0;right:0;background:#10151c;padding:10px;justify-content:center;border-top:1px solid #526174}canvas{width:100%;background:#1c2530;border-radius:8px}input[type=range]{width:100%}p{color:#bac6d3}#status{color:#55d9a1}h2{font-size:20px}input:not([type=range]):not([type=checkbox]),textarea{box-sizing:border-box;width:100%;background:#243344;color:white;border:1px solid #526174;border-radius:8px;padding:10px;font:inherit}label{display:block;color:#bac6d3;margin:8px 0}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav button{flex:1;padding:10px 6px;font-size:12px} .panel{background:#1c2530;padding:14px;border-radius:12px;margin:12px 0} .primary{background:#55d9a1;color:#10151c;font-weight:bold;width:100%} img{max-width:100%;max-height:200px;object-fit:contain} svg{width:100%;max-height:220px} .muted{color:#aab7c5;font-size:13px} 
 body.driving:has(#live:not([hidden])){padding:0;max-width:none;height:100dvh;overflow:hidden;box-sizing:border-box}body.driving:has(#live:not([hidden])) header{display:none}body.driving:has(#live:not([hidden])) main{padding:0;height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));box-sizing:border-box}body.driving #live:not([hidden]){height:100%;display:flex;flex-direction:column;padding:8px 12px;box-sizing:border-box;gap:5px}body.driving #preDrive,body.driving #start,body.driving #demo{display:none}body.driving #live .speed{flex:1;display:grid;place-items:center;min-height:0;font-size:clamp(48px,15dvh,130px);line-height:1}body.driving #live .grid{flex:3;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));margin:3px 0;gap:5px}body.driving #live .tile{padding:4px 9px;display:flex;flex-direction:column;justify-content:center;min-width:0}body.driving #live .tile small{font-size:clamp(10px,1.7dvh,15px)}body.driving #live .tile strong{font-size:clamp(13px,3dvh,25px);overflow-wrap:anywhere}body.driving #live .row{flex-wrap:nowrap;gap:8px}body.driving #stop{background:#b91c1c;border-color:#ef4444;font-weight:bold;flex:1}body.driving #mark{flex:1}body.driving #msg{font-size:11px;margin:0;line-height:1.2}body.driving #status{font-size:13px}body.driving nav{padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;box-sizing:border-box}body.driving nav button{min-width:0;padding:10px 3px;font-size:11px} @media (orientation:landscape) and (max-height:550px){body.driving #live:not([hidden]){display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto 1fr auto auto;gap:4px}body.driving #status{grid-column:1/-1}body.driving #speed{grid-column:1;grid-row:2;font-size:clamp(48px,20dvh,110px)}body.driving #speedUnit{grid-column:1;grid-row:3}body.driving #tiles{grid-column:2;grid-row:2/4;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,minmax(0,1fr));margin:0}body.driving #live .row{grid-column:1/-1}body.driving #msg{display:none}body.driving #live .tile strong{font-size:clamp(11px,3.8dvh,19px)}}
 nav button[aria-current="page"]{background:#b91c1c;border-color:#ef4444;color:white;font-weight:700}#buildTag{position:fixed;right:8px;top:4px;font-size:10px;color:#aab7c5;z-index:1000;pointer-events:none}#streetMap{position:relative;isolation:isolate;overflow:hidden;z-index:0;contain:paint;width:100%;height:300px;max-width:100%;touch-action:none}nav{z-index:1200}#buildTag{z-index:1300}.apex-car-icon{background:transparent;border:0}.apex-car-icon svg{display:block;width:36px;height:36px;filter:drop-shadow(0 1px 3px #000)}#mapLegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#bac6d3;margin:6px 0}#streetMap[hidden],#map[hidden]{display:none!important} .setupGrid,.channelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setupGrid label{margin:0;min-width:0;font-size:14px}.setupGrid select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:48px;padding:8px;font-size:16px}.channelGrid label{margin:0;display:flex;align-items:center;gap:6px;background:#1c2530;padding:9px;border-radius:8px;font-size:13px}.channelGrid input{accent-color:#55d9a1}.channelPlot{margin:8px 0}.channelPlot canvas{display:block;touch-action:pan-y}.channelPlot small{display:block;margin:4px 0}.row>button:not(.primary){flex:1;min-width:0}#analysis .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#analysis .row button{font-size:13px;padding:10px 4px;min-height:48px}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;box-sizing:border-box}nav button{min-width:0;width:100%;padding:10px 2px;font-size:clamp(10px,2.8vw,14px)}#history{max-width:100%}#graph[hidden]{display:none}#replayDock{position:fixed;left:0;right:0;bottom:var(--nav-height,64px);z-index:1199;background:#10151c;border-top:1px solid #526174;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px;box-sizing:border-box}#replayDock[hidden]{display:none}#replayDock input{width:100%;min-width:0;margin:0;accent-color:#55d9a1}#replayDock span{font-size:12px;font-variant-numeric:tabular-nums}#replayDock button{white-space:nowrap;min-height:44px}body.replay-open{padding-bottom:calc(var(--nav-height,64px) + 90px)}#playback{display:none!important}summary{cursor:pointer;padding:12px 0;color:#55d9a1;font-weight:bold}#quickSummary{font-size:16px;line-height:1.5}#readiness{margin-top:10px}#presets button{min-width:0}#weatherEnabled,#weatherProvider{width:100%}#garage> .garageActions{margin-inline:14px}#garage .garageActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}#garage .garageActions>select,#garage .garageActions>button{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:10px 6px;font-size:clamp(12px,3.6vw,16px)}#garage .garageActions>button{justify-self:end}#garage #lockBaseline{display:block;width:100%;box-sizing:border-box;margin-top:10px;background:#b91c1c;border-color:#ef4444;color:#fff;font-weight:700}
 :root{--control-gap:10px;--control-radius:8px;--control-height:48px}
@@ -249,7 +249,7 @@ body.driving #driveCluster #clusterContent .tile.dual43[data-stack43=true]{grid-
 #protection56 #interval56{width:auto;min-width:64px;margin:0;flex:none;}
 #protection56 label:not(.backupInterval58),#updates57 label{display:flex;align-items:center;gap:8px;}
 #protection56 input[type=checkbox],#updates57 input[type=checkbox]{flex:none;margin:0;}
-</style><header><h1>APEX <small style="font-size:12px">176</small></h1></header><span id="buildTag">APEX 176</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</style><header><h1>APEX <small style="font-size:12px">177</small></h1></header><span id="buildTag">APEX 177</span><main><section id="live"><div class="panel" id="preDrive"><div id="quickSummary" class="muted"></div><details id="quickDetails"><summary>Change session setup</summary><div class="setupGrid"><label>Select vehicle<select id="sessionVehicle"></select></label><label>Configuration<select id="sessionSetup"></select></label><label>Driving mode<select id="mode"><option>Daily</option><option>Circuit</option><option>Rally</option><option>Off-road</option></select></label><label>Speed units<select id="unit"><option>MPH</option><option>KM/H</option></select></label><label>Weather<select id="weatherEnabled"><option value="off">Off</option><option value="on">On</option></select></label><label>Weather provider<select id="weatherProvider"><option value="auto">Automatic</option><option value="noaa">NOAA / NWS</option><option value="open">Open-Meteo (personal)</option></select></label></div><p class="muted">Weather sends rounded coordinates to free providers. Automatic uses NOAA first, then Open-Meteo for personal use.</p><label><input type="checkbox" id="motion" checked> Record motion</label><label><input type="checkbox" id="audio"> Record cabin audio (permission required)</label><div id="sessionPhoto"></div></details><details id="dashEdit"><summary>Customize instruments</summary><div class="setupGrid"><label style="display:none">Theme<select id="dashTheme"><option>Modern</option><option>Retro</option><option>90s</option><option>Race</option></select></label><label style="display:none">Primary style<select id="dashStyle"><option>Digital</option><option>Analog</option><option>Bar</option></select></label><label>Primary size<select id="dashSize"><option>Large</option><option>Extra large</option><option>Standard</option></select></label><label>Edit view<select id="dashTarget"><option>Primary</option><option>Alternate</option></select></label></div><div id="dashItems"></div><p id="dashCapacity" class="muted"></p><button id="zeroAttitude">Calibrate</button><p id="zeroStatus" class="muted"></p></details><div id="readiness" class="muted"></div></div><div id="status">Not recording · phone only</div><div class="speed" id="speed">—</div><div class="unit" id="speedUnit">MPH</div><div class="grid" id="tiles"></div><div class="row"><button class="primary" id="start">START</button><button id="stop" disabled>Stop</button><button id="demo">Load demo</button><button id="mark" disabled>Mark event</button></div><p id="msg">Live GPS requires permission and HTTPS or localhost. Keep the phone securely mounted; operate controls only while parked.</p></section><section id="analysis" hidden><div id="presets" class="row" role="group" aria-label="Telemetry graph presets"></div><div id="scoreReport" class="panel"></div><h2>Synchronized replay</h2><select id="history"></select><div id="sessionInfo"></div><label>Graph channels · select any combination</label><div id="channels" class="channelGrid"></div><div hidden><select id="channel"><option value="speed">Speed</option><option value="accel">GPS acceleration</option><option value="vibration">Motion RMS (g)</option><option value="sound">Sound RMS (dBFS)</option><option value="pitch">Pitch estimate</option><option value="roll">Roll estimate</option></select></div><audio id="playback" hidden></audio><div id="events"></div><p id="summary">No session loaded.</p><div class="row"><button id="fitMap">Fit route</button><button id="followMap">Follow cursor: on</button><button id="mapToggle">Street map</button></div><p class="muted" id="gpsNote"></p><div id="streetMap" style="height:300px;border-radius:8px" hidden></div><div id="mapLegend">▲ Vehicle position · <span style="color:#55d9a1">━ Recorded path</span> · S Start · F Finish</div><canvas id="map" width="700" height="280" aria-label="Recorded route"></canvas><canvas id="graph" width="700" height="240" aria-label="Legacy graph" hidden></canvas><div id="multiGraphs"></div><div class="grid" id="replay"></div><button id="export">Export session JSON</button></section><section id="garage" hidden><h2>My Garage</h2><div class="garageActions"><select id="garageVehicle"></select><button id="addVehicle">Add vehicle</button></div><div id="garageEditor"></div></section><section id="route" hidden><h2>Route</h2><p>Recorded GPS route is available in Analysis. Online maps, weather and traffic are planned.</p></section><section id="race" hidden><h2>Race timing</h2><p>Open this tab to see drag runs, laps and saved timing lines for the loaded session.</p></section><section id="studio" hidden><h2>Dashboard Studio</h2><div id="studioEditor" class="panel"></div></section><section id="vehicle" hidden><h2>Data sources</h2><p>Phone GPS: available when permission is granted. OBD-II: not connected; adapter integration is planned. Engine data remains unavailable.</p><p>Motion and audio require browser permissions. Phone orientation is not calibrated vehicle attitude. Sound is relative digital level (dBFS), not calibrated dBA. Weather and traffic are planned.</p></section></main><div id="driveCluster"><div class="muted" id="clusterStatus">APEX · RECORDING</div><div id="clusterContent"></div><div id="clusterControls"><button id="cycleView18">Primary</button><button id="theme13">Theme</button><button id="zero13">Re-zero</button><button id="clusterStop">STOP</button></div><button id="style13" hidden>Native style</button></div><div id="replayDock" hidden><button id="replayPlay" aria-label="Play replay">▶ Play</button><span id="replayElapsed">0:00</span><input id="cursor" type="range" min="0" max="0" value="0" aria-label="Replay position"><span id="replayTotal">0:00</span></div><nav><button data-tab="live" aria-current="page">Live</button><button data-tab="race">Race</button><button data-tab="analysis">Analysis</button><button data-tab="maps">Maps</button><button data-tab="garage">Garage</button><button data-tab="studio">Studio</button><button data-tab="vehicle">Settings</button></nav><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
 // SECTION 01: DOM helpers, telemetry state, GPS sampling and display.
 function timeout35(){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(15000);const c=new AbortController();setTimeout(()=>c.abort(),15000);return c.signal;}
 const $=id=>document.getElementById(id);let resumeGap74=false;let samples=[],watch=null,current=null,isDemo=false;let unit='MPH';try{unit=localStorage.getItem('apexUnit')||unit}catch{}$('unit').value=unit;const fmt=(v,d=1)=>Number.isFinite(v)?((Math.abs(v)<0.5*10**(-d)?0:v).toFixed(d)):'—';const sp=v=>Number.isFinite(v)?v*(unit==='MPH'?2.236936:unit==='M/S'?1:unit==='KNOTS'?1.943844:3.6):null;const tile=(n,v)=>`<div class="tile"><small>${n}</small><strong>${v}</strong></div>`;function show(s){$('speed').textContent=fmt(sp(s?.speed),0);$('speedUnit').textContent=unit;$('tiles').innerHTML=tile('Acceleration',fmt(s?.accel,2)+' g')+tile('Heading',fmt(s?.heading,0)+'°')+tile('Latitude',fmt(s?.lat,5))+tile('Longitude',fmt(s?.lon,5))+tile('GPS accuracy',fmt(s?.accuracy,0)+' m')+tile('RPM','—')+tile('Pitch / roll',fmt(s?.pitch,0)+'° / '+fmt(s?.roll,0)+'°')+tile('Vibration RMS',fmt(s?.vibration,2)+' g')+tile('Sound RMS',fmt(s?.sound,1)+' dBFS')+tile('Weather',weatherLabel(s))};function append(p){const c=p.coords;let s={t:p.timestamp,lat:c.latitude,lon:c.longitude,speed:c.speed,heading:c.heading,accuracy:c.accuracy,altitude:c.altitude,accel:null};const gap=resumeGap74;resumeGap74=false;if(gap)s.gapBefore74=true;correctGPS(s,gap?null:samples.at(-1));let prev=gap?null:samples.at(-1);if(prev&&s.t-prev.t<=3000&&Number.isFinite(prev.speed)&&Number.isFinite(s.speed)&&s.t>prev.t)s.accel=(s.speed-prev.speed)/((s.t-prev.t)/1000)/9.80665;Object.assign(s, sensorSnapshot());s.weather=weatherFor(s);power53(s,prev);samples.push(s);current=s;autoZero56(s);show(s);requestWeather(s);$('status').textContent='Recording · '+samples.length+' GPS samples';}function save(){if(!recording)put56('legacy73',{samples,isDemo}).catch(e=>storageNotice73('Session save failed: '+e.message));}$('start').onclick=()=>{if(!navigator.geolocation||!isSecureContext){$('msg').textContent='GPS requires a secure HTTPS page and supported browser.';return}samples=[];isDemo=false;current=null;show(null);$('start').disabled=true;$('demo').disabled=true;$('stop').disabled=false;$('status').textContent='Waiting for GPS';watch=navigator.geolocation.watchPosition(append,e=>{$('msg').textContent='GPS: '+e.message;if(e.code===1)$('stop').click();else resumeGap74=true;},{enableHighAccuracy:true,maximumAge:0,timeout:20000})};function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('start').disabled=false;$('demo').disabled=false;$('stop').disabled=true;$('status').textContent='Stopped · '+samples.length+' samples';save();render()};$('stop').onclick=stop;$('demo').onclick=()=>{isDemo=true;samples=Array.from({length:61},(_,i)=>({t:1700000000000+i*1000,lat:30.7+.003*Math.sin(i/60*2*Math.PI),lon:-88.1+.004*Math.cos(i/60*2*Math.PI),speed:20+8*Math.sin(i/5),heading:(i*6)%360,accuracy:null,accel:i?8*(Math.sin(i/5)-Math.sin((i-1)/5))/9.80665:null}));current=samples.at(-1);show(current);$('status').textContent='SIMULATED SESSION';save();tab('analysis')};function tab(id){document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});for(let x of ['live','route','race','analysis','garage','vehicle'])$(x).hidden=x!==id;if(id==='analysis')render();if(id==='garage')garage();if(id==='live'&&document.body.classList.contains('driving'))window.scrollTo(0,0)};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));$('unit').onchange=()=>{unit=$('unit').value;try{localStorage.setItem('apexUnit',unit)}catch{}show(current);render()};function plot(id,xy,idx){let c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.strokeStyle='#55d9a1';ctx.lineWidth=3;ctx.beginPath();let active=false;xy.forEach(p=>{if(!p){active=false;return}if(active)ctx.lineTo(...p);else ctx.moveTo(...p);active=true});ctx.stroke();if(id==='graph'){let x=30+idx/Math.max(1,samples.length-1)*(c.width-60);ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke()}if(xy[idx]){ctx.fillStyle='white';ctx.beginPath();ctx.arc(...xy[idx],7,0,Math.PI*2);ctx.fill()}}function routeXY(){if(!samples.length)return [];let a=samples[0],cos=Math.cos(a.lat*Math.PI/180),pts=samples.map(s=>[(s.lon-a.lon)*111195*cos,(s.lat-a.lat)*111195]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys),scale=Math.min(640/Math.max(50,maxX-minX),220/Math.max(50,maxY-minY));return pts.map(p=>[350+(p[0]-(minX+maxX)/2)*scale,140-(p[1]-(minY+maxY)/2)*scale])}function render(){let n=samples.length;$('cursor').max=Math.max(0,n-1);let i=Math.min(+ $('cursor').value,Math.max(0,n-1));let s=samples[i];$('summary').textContent=(isDemo?'SIMULATED · ':'GPS · ')+n+' samples · '+(s?new Date(s.t).toLocaleTimeString():'No session');if(!n){plot('map',[],0);plot('graph',[],0);$('replay').innerHTML='';return}plot('map',routeXY(),i);let key=$('channel').value, val=s=>key==='speed'?sp(s.speed):s[key],lo=Infinity,hi=-Infinity;for(const s of samples){let v=val(s);if(Number.isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}plot('graph',samples.map((s,j)=>Number.isFinite(val(s))?[30+j/Math.max(1,n-1)*640,210-(val(s)-lo)/(hi-lo||1)*180]:null),i);$('replay').innerHTML=tile('Speed',fmt(sp(s.speed),0)+' '+unit)+tile('Elapsed',fmt((s.t-samples[0].t)/1000,0)+' s')+tile('Latitude',fmt(s.lat,5))+tile('Longitude',fmt(s.lon,5))+tile('Acceleration',fmt(s.accel,2)+' g')+tile('Vibration RMS',fmt(s.vibration,2)+' g')+tile('Sound RMS',fmt(s.sound,1)+' dBFS')+tile('Pitch / roll',fmt(s.pitch,0)+'° / '+fmt(s.roll,0)+'°')+tile('Weather',weatherLabel(s))+tile('Weather source',esc(s.weather?.source||'Unavailable'))+tile('Wind',fmt(s.weather?.wind,1)+' km/h')+tile('Humidity',fmt(s.weather?.humidity,0)+' %')+tile('Pressure',fmt(s.weather?.pressure,1)+' hPa')};$('cursor').oninput=render;$('map').onclick=e=>{if(!samples.length)return;let r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*700,y=(e.clientY-r.top)/r.height*280;let best=Infinity,k=0;routeXY().forEach((p,i)=>{let d=(p[0]-x)**2+(p[1]-y)**2;if(d<best){best=d;k=i}});$('cursor').value=k;render()};$('graph').onclick=e=>{let r=e.target.getBoundingClientRect();$('cursor').value=Math.max(0,Math.min(samples.length-1,Math.round(((e.clientX-r.left)/r.width*700-30)/640*(samples.length-1))));render()};$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:2,isDemo,samples,metadata,events,motionLog,soundLog},null,2)],{type:'application/json'}));a.download='APEX-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};try{let s=JSON.parse(localStorage.getItem('apexSession'));if(s&&Array.isArray(s.samples)){samples=s.samples;isDemo=s.isDemo;current=samples.at(-1);$('status').textContent=isDemo?'SIMULATED SESSION':'Saved session'}}catch{}show(current);
@@ -7300,6 +7300,57 @@ dialog.del175 small{color:#9aa4b1}
   .tb176>span,.tb176>b{font-size:clamp(11px,3.1vmin,15px);padding:3px 2px}
   .ack176{width:min(900px,100%);min-height:clamp(40px,10vmin,54px)}
 }
+/* ===== 177 ===== */
+/* Cautions: amber = caution, red = warning (all caution tiles) */
+.warn95 .w95[data-level="1"]{background:#5a3a06;border-color:#f5a524;animation-name:flash177a}
+.warn95 .w95[data-level="1"] small,.warn95 .w95[data-level="1"] em{color:#ffe7b3}
+@keyframes flash177a{0%{background:#5a3a06}100%{background:#a8650a}}
+/* Motorcycle: shift lights dimmed while leaned over */
+#dash160.lock177 [data-leds160],#dash160.lock177 [data-wl168],#dash160.lock177 .lamp166{opacity:.22;filter:grayscale(.6)}
+/* Motorcycle peripheral cues: full-screen wash and thick edge bars */
+#wash177{position:fixed;inset:0;pointer-events:none;z-index:8500;display:none;border:clamp(10px,3.2vmin,26px) solid transparent}
+#wash177[data-w177="amber"]{display:block;border-color:#f5a524;background:rgba(245,165,36,.16)}
+#wash177[data-w177="red"]{display:block;border-color:#ef4444;background:rgba(239,68,68,.26);animation:wash177 .5s steps(2,jump-none) infinite}
+#wash177[data-w177="shift"]{display:block;border-color:transparent;border-left-color:#e6f0ff;border-right-color:#e6f0ff;animation:wash177 .3s steps(2,jump-none) infinite}
+@keyframes wash177{0%{opacity:1}100%{opacity:.25}}
+/* Primary: RPM number with the letters under it; fixed two-digit gear box */
+#dash160.st-main .p166rpm{display:flex;flex-direction:column;align-items:flex-start;line-height:1.02;gap:.1em}
+#dash160.st-main .p166rpm b{font-variant-numeric:tabular-nums;min-width:4.4ch;display:block}
+#dash160.st-main .p166rpmlab{display:none!important}
+#dash160 .p166gear b{display:block;min-width:1.34em;text-align:center;font-variant-numeric:tabular-nums}
+/* Off-road and Tactical: fixed two-digit gear so speed never moves */
+#dash160 .sk162 .gear162 b{display:block;min-width:1.34em;text-align:center;font-variant-numeric:tabular-nums}
+#dash160 .sk162 .gear162{flex:0 0 auto}
+#dash160 .sk162 .spd162{flex:1 1 auto;justify-content:flex-start}
+/* Retro F1: no shift lamp; RPM and speed take the width; fixed gear column */
+#dash160.st-retrof1 .lamp166{display:none!important}
+#dash160.st-retrof1 .f167mid{grid-template-columns:minmax(0,31%) minmax(0,1fr);grid-template-areas:"gear rpm" "gear spd"}
+#dash160.st-retrof1 .f167mid .brk166{min-width:0;width:100%}
+#dash160.st-retrof1 .fl166l .f167mid,#dash160.st-retrof1.land .f167mid{grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-template-areas:"gear spd" "gear spd"}
+#dash160.st-retrof1 .f167mid .lcd166.red,#dash160.st-retrof1 .f167mid .f166sw{justify-self:stretch}
+#dash160.st-retrof1 .f167mid .lcd166.red{justify-content:flex-end}
+#dash160.st-retrof1 .f167mid .f166sw{align-items:flex-end}
+#dash160.st-retrof1 .fl166top .fl166bar{flex:1}
+/* JDM digital: gear box sized by script; digits centred */
+#dash160.st-jdm.port .j166top .j166gear{justify-content:center}
+/* Settings */
+.shift177 h3{margin:14px 0 6px;font-size:clamp(15px,4vw,18px)}
+.shift177 .chk177{display:flex;align-items:center;gap:8px}
+.shift177 .chk177 input{width:auto}
+.tab177{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:0;border:1px solid #263040;border-radius:10px;overflow:hidden;margin:8px 0;font-size:clamp(12px,3.3vw,14px)}
+.tab177>span{padding:7px 9px;border-bottom:1px solid #1f2834}
+.tab177>span:nth-child(odd){color:#9fb0c3;font-weight:700}
+.tab177.t4{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)}
+.tab177.t4>span:nth-child(odd){color:inherit;font-weight:400}
+.tab177.t4>span:nth-child(3n+1){color:#9fb0c3;font-weight:700}
+.tab177.t4>span:nth-child(3n+2){color:#f5a524}.tab177.t4>span:nth-child(3n){color:#ef4444}
+.tab177.t4>span:nth-child(-n+3){color:#9fb0c3;font-weight:700}
+.now177{font-weight:700;margin:6px 0 2px}
+#dash160.st-retrof1.land .f167mid .f166sw,#dash160.st-retrof1 .fl166l .f167mid .f166sw{align-self:stretch;justify-content:center;min-width:0}
+#dash160.st-retrof1.land .f167mid .f166sw .lcd166.spd,#dash160.st-retrof1 .fl166l .f167mid .f166sw .lcd166.spd{width:100%;height:62%;box-sizing:border-box;justify-content:flex-end}
+.flash167[data-lv177="1"]{outline-color:#f5a524;animation-name:flash177c}
+@keyframes flash177c{50%{background-color:rgba(245,165,36,.5);outline-color:#ffd27a}}
+#dash160.flash167[data-lv177="1"],#tele157.flash167[data-lv177="1"]{outline-color:#f5a524;animation-name:flashb167}
 </style>
 <script>
 // ============================================================
@@ -35100,6 +35151,749 @@ every(1500, "analysis", () => {
   testsPanel176();
   codesPanel176();
 });
+// ============================================================
+// APEX 177 layer
+//  • Preview: a 10-speed vehicle on an approximate Circuit de la Sarthe (Le Mans) lap built from the
+//    hypercar section breakdown (apex speeds, lateral g, braking g, straight lengths).
+//  • Shift lights: Auto / Manual logic (Performance, Economy, Custom) per drive setting.
+//  • Pitch and roll: caution (amber) and warning (red) by mode, with 350 ms debounce, hysteresis
+//    and lateral/longitudinal-g pairing on paved modes.
+//  • Motorcycle: lean from gyro yaw rate and speed, bike profiles, shift lockout at lean, full-screen
+//    colour wash and audio cues.
+//  • Dashboards: fixed two-digit gear boxes (ghost 88), Retro F1 fixes.
+// ============================================================
+const MPH177 = 0.44704,
+  G177 = 9.80665;
+
+// ---------- Preview: 10 gears ----------
+GEARS167.splice(0, GEARS167.length, 3.17, 2.66, 2.24, 1.88, 1.58, 1.33, 1.11, 0.94, 0.79, 0.66);
+
+// ---------- Preview: Le Mans (approx.) ----------
+// Each corner: apex speed (mph), lateral g at the apex, path angle (°, + right / − left).
+// Each straight: length (m), top speed allowed (mph), and a gentle bend (°) taken flat out.
+const LM177 = [
+  { s: 420, v: 190, bend: 6, n: "Pit straight" },
+  { c: 170, g: 2.2, a: 30, n: "Dunlop Curve" },
+  { s: 240, v: 175 },
+  { c: 68, g: 2.2, a: -60, n: "Dunlop Chicane" },
+  { c: 68, g: 2.2, a: 70 },
+  { s: 500, v: 155, bend: -8, n: "Dunlop Bridge" },
+  { c: 112, g: 2.6, a: -45, n: "Esses" },
+  { c: 112, g: 2.6, a: 50 },
+  { s: 430, v: 150 },
+  { c: 118, g: 2.5, a: 90, n: "Tertre Rouge" },
+  { s: 1800, v: 213, bend: 4, n: "Mulsanne Straight" },
+  { c: 83, g: 2.2, a: 40, n: "Chicane Daytona" },
+  { c: 83, g: 2.2, a: -40 },
+  { s: 1700, v: 213, bend: 4 },
+  { c: 84, g: 2.2, a: -40, n: "Chicane Michelin" },
+  { c: 84, g: 2.2, a: 40 },
+  { s: 1600, v: 210, bend: 6 },
+  { c: 57, g: 1.8, a: 105, n: "Mulsanne Corner" },
+  { s: 650, v: 200, bend: 10 },
+  { c: 195, g: 1.4, a: 12, n: "Mulsanne kink" },
+  { s: 650, v: 200, bend: 8 },
+  { c: 115, g: 2.6, a: 30, n: "Indianapolis" },
+  { c: 80, g: 2.6, a: -90 },
+  { s: 350, v: 130 },
+  { c: 55, g: 1.6, a: 95, n: "Arnage" },
+  { s: 1100, v: 190, bend: 20 },
+  { c: 155, g: 3.4, a: 35, n: "Porsche Curves" },
+  { s: 90, v: 160 },
+  { c: 150, g: 3.4, a: -40 },
+  { s: 90, v: 160 },
+  { c: 150, g: 3.4, a: 30 },
+  { s: 90, v: 160 },
+  { c: 148, g: 3.4, a: -30 },
+  { c: 128, g: 3.4, a: -30, n: "Corvette Corner" },
+  { s: 490, v: 180, bend: 30 },
+  { c: 63, g: 2.0, a: -55, n: "Ford Chicanes" },
+  { c: 63, g: 2.0, a: 55 },
+  { s: 60, v: 80 },
+  { c: 63, g: 2.0, a: -55 },
+  { c: 63, g: 2.0, a: 55 },
+  { s: 0, v: 190, bend: 43, n: "Pit straight" }, // length set so the lap is 13,626 m
+];
+COURSE167.lemans = { name: "Le Mans (approx.)", pts: [[47.9561, 0.2079]], elev: [52, 52], len: 13626, vcap: 96, alat: G177 * 3.4 };
+function accel177(v) {
+  // About 500 kW for 1,030 kg with downforce drag: strong low down, fading to a 210 mph top speed.
+  return Math.max(0.2, Math.min(G177 * 1.05, 470 / Math.max(v, 1)) - (0.5 * 1.2 * 0.92 * v * v) / 1030);
+}
+function buildLeMans177() {
+  const C = COURSE167.lemans,
+    step = 5,
+    rad = (d) => (d * Math.PI) / 180;
+  // Corner radii come from apex speed and lateral g; the last straight fills the lap length.
+  const segs = LM177.map((q) => (q.c ? { ...q, R: (q.c * MPH177) ** 2 / (G177 * q.g), L: 0 } : { ...q, L: q.s }));
+  for (const q of segs) if (q.R) q.L = q.R * rad(Math.abs(q.a));
+  const used = segs.reduce((a, q) => a + q.L, 0);
+  segs.at(-1).L = Math.max(200, C.len - used);
+  const xy = [],
+    vmax = [],
+    curv = [];
+  let x = 0,
+    y = 0,
+    h = 0;
+  for (const q of segs) {
+    const n = Math.max(1, Math.round(q.L / step)),
+      ds = q.L / n,
+      k = q.R ? Math.sign(q.a) / q.R : rad(q.bend || 0) / Math.max(q.L, 1),
+      cap = (q.R ? q.c : q.v) * MPH177;
+    for (let i = 0; i < n; i++) {
+      xy.push([x, y]);
+      vmax.push(cap);
+      curv.push(k);
+      h += k * ds;
+      x += Math.sin(h) * ds;
+      y += Math.cos(h) * ds;
+    }
+  }
+  xy.push([x, y]);
+  vmax.push(vmax[0]);
+  curv.push(curv[0]);
+  // Close the loop: spread the small end-point error along the lap.
+  const N = xy.length,
+    ex = xy[N - 1][0] - xy[0][0],
+    ey = xy[N - 1][1] - xy[0][1];
+  for (let i = 0; i < N; i++) {
+    xy[i][0] -= (ex * i) / (N - 1);
+    xy[i][1] -= (ey * i) / (N - 1);
+  }
+  // Rotate so the Mulsanne Straight runs south-south-east (about 150°), as on the real map.
+  const mi = segs.slice(0, 10).reduce((a, q) => a + Math.max(1, Math.round(q.L / step)), 0) + 40,
+    a = xy[mi],
+    b = xy[mi + 20],
+    now = Math.atan2(b[0] - a[0], b[1] - a[1]),
+    rot = rad(150) - now,
+    cs = Math.cos(rot),
+    sn = Math.sin(rot);
+  const out = xy.map(([px, py]) => [px * cs + py * sn, -px * sn + py * cs]);
+  const d = [0];
+  for (let i = 1; i < N; i++) d.push(d[i - 1] + Math.hypot(out[i][0] - out[i - 1][0], out[i][1] - out[i - 1][1]));
+  // Speed: flat out where allowed, braking at about 2.9 g, accelerating by the power curve.
+  const v = vmax.slice();
+  for (let i = N - 2; i >= 0; i--) v[i] = Math.min(v[i], Math.sqrt(v[i + 1] ** 2 + 2 * G177 * (v[i + 1] > 55 ? 2.6 : 3.0) * (d[i + 1] - d[i])));
+  v[0] = Math.min(v[0], 83); // flying lap start at ~185 mph
+  for (let i = 1; i < N; i++) v[i] = Math.min(v[i], Math.sqrt(v[i - 1] ** 2 + 2 * accel177(v[i - 1]) * (d[i] - d[i - 1])));
+  const t = [0];
+  for (let i = 1; i < N; i++) t.push(t[i - 1] + (d[i] - d[i - 1]) / Math.max(0.5, (v[i] + v[i - 1]) / 2));
+  const R = 6371000,
+    lat0 = C.pts[0][0],
+    lon0 = C.pts[0][1],
+    geo = out.map(([px, py]) => [lat0 + (py / R) * (180 / Math.PI), lon0 + (px / (R * Math.cos(rad(lat0)))) * (180 / Math.PI)]);
+  return { key: "lemans", C, xy: out, geo, d, v, t, curv, total: d.at(-1), lapT: t.at(-1) };
+}
+course167 = function () {
+  const off = /rally|off/i.test(String(metadata?.mode || $("mode")?.value || ""));
+  if (off) return (SIM167.courses.ouninpohja ||= buildCourse167("ouninpohja"));
+  return (SIM167.courses.lemans ||= buildLeMans177());
+};
+// Hypercar limits on the Le Mans course: braking near 3 g, up to 3.5 g cornering, power-limited
+// acceleration. The older sim caps braking at 1 g, so the speed is corrected after it runs.
+const sim177 = simStep167;
+simStep167 = function (p, dt) {
+  const K = p.course,
+    S = p.sim;
+  if (!K?.lim) return sim177(p, dt);
+  S.run174 = { next: Infinity, until: 0 }; // the lap already reaches about 210 mph on the Mulsanne
+  const v0 = S.v,
+    i0 = Math.max(0, Math.min(K.v.length - 1, Math.floor(S.i)));
+  sim177(p, dt);
+  if ((TD174.sel && preview149) || S.hold169 != null || dt <= 0) return;
+  const lap0 = S.lapDist === 0 && S.laps.length && i0 > K.v.length - 30;
+  if (lap0) {
+    S.v = Math.max(S.v, v0); // flying laps: no stop at the line
+    return;
+  }
+  const vt = K.v[Math.min(K.v.length - 1, i0 + 3)] * S.pace,
+    L = K.lim,
+    brk = G177 * (v0 > 55 ? L.brk[0] : L.brk[1]),
+    v1 = Math.max(0.5, v0 + Math.max(-brk * dt, Math.min(L.acc(v0) * dt, vt - v0))),
+    dv = v1 - S.v;
+  S.v = v1;
+  S.dist += dv * dt;
+  S.lapDist += dv * dt;
+  while (S.i < K.d.length - 1 && K.d[Math.floor(S.i) + 1] <= S.lapDist) S.i++;
+  const k = K.curv[Math.floor(S.i)] || 0,
+    along = (v1 - v0) / dt;
+  S.latG = Math.max(-L.lat, Math.min(L.lat, (v1 * v1 * k) / G177));
+  S.lonG = Math.max(L.lon[0], Math.min(L.lon[1], along / G177));
+  S.yaw = (v1 * k * 180) / Math.PI;
+  S.throttle = along > 0.3 ? 100 : along < -2 ? 0 : Math.min(100, 30 + v1);
+  S.pitch = S.lonG * 1.2; // nose down (−) under braking, up (+) under power
+  S.roll = K.key === "lemans2w" ? (Math.atan(S.latG) * 180) / Math.PI : S.latG * 1.1; // bike lean / stiff hypercar
+  // A phone on a leaned bike sees the turn rate times cos(lean), as the real gyro would.
+  if (K.key === "lemans2w") S.yaw *= Math.cos(Math.atan(S.latG));
+  const rl = redline160({ box: gearbox90?.() || {} }),
+    rpmAt = (g) => (S.v / TIRE167) * 60 * GEARS167[g] * FD167;
+  while ((S.g168 ?? S.gear) < GEARS167.length - 1 && rpmAt(S.g168 ?? S.gear) >= rl.red * 0.985) S.g168 = S.gear = (S.g168 ?? S.gear) + 1;
+  if (S.lonG < -0.3) {
+    let g = GEARS167.length - 1;
+    while (g > 0 && rpmAt(g) < rl.red * 0.62) g--;
+    if (g < S.gear) S.g168 = S.gear = g;
+  }
+  S.rpm = Math.max(850, Math.min(rl.red, rpmAt(S.gear)));
+};
+
+// ---------- Preview: motorcycle on the same lap ----------
+// A superbike can't corner at hypercar g, so corners are taken near 0.95 g (about 44° of lean),
+// with 1.05 g braking and a 186 mph top speed.
+function accelBike177(v) {
+  return Math.max(0.2, Math.min(G177 * 0.9, 560 / Math.max(v, 1)) - (0.5 * 1.2 * 0.36 * v * v) / 250);
+}
+const buildCar177 = buildLeMans177;
+buildLeMans177 = function (bike) {
+  const K = buildCar177();
+  if (!bike) return Object.assign(K, { lim: { brk: [3.0, 2.6], acc: accel177, lat: 3.6, lon: [-3.3, 1.2] } });
+  const N = K.d.length,
+    v = K.curv.map((k) => Math.min(83, Math.sqrt((G177 * 0.95) / Math.max(Math.abs(k), 1e-4))));
+  for (let i = N - 2; i >= 0; i--) v[i] = Math.min(v[i], Math.sqrt(v[i + 1] ** 2 + 2 * G177 * 1.0 * (K.d[i + 1] - K.d[i])));
+  v[0] = Math.min(v[0], 70);
+  for (let i = 1; i < N; i++) v[i] = Math.min(v[i], Math.sqrt(v[i - 1] ** 2 + 2 * accelBike177(v[i - 1]) * (K.d[i] - K.d[i - 1])));
+  const t = [0];
+  for (let i = 1; i < N; i++) t.push(t[i - 1] + (K.d[i] - K.d[i - 1]) / Math.max(0.5, (v[i] + v[i - 1]) / 2));
+  return Object.assign(K, { key: "lemans2w", v, t, lapT: t.at(-1), lim: { brk: [1.05, 1.05], acc: accelBike177, lat: 1.3, lon: [-1.2, 0.9] } });
+};
+const isMoto177 = () => {
+  try {
+    return activePreset172()?.id === "moto";
+  } catch {
+    return false;
+  }
+};
+course167 = function () {
+  const off = /rally|off/i.test(String(metadata?.mode || $("mode")?.value || ""));
+  if (off) return (SIM167.courses.ouninpohja ||= buildCourse167("ouninpohja"));
+  if (isMoto177()) return (SIM167.courses.lemans2w ||= buildLeMans177(true));
+  return (SIM167.courses.lemans ||= buildLeMans177());
+};
+
+// ============================================================
+// Shift lights: Auto / Manual logic
+// ============================================================
+const SL177DEF = { mode: "auto", m: { daily: "eco", race: "perf", offroad: "perf", test: "perf", moto: "perf" }, cs: 5000, cf: 6500, thr: "", top: false, bike: "street", aud: true, lock: 27 };
+const SLN177 = { perf: "Performance", eco: "Economy", cus: "User defined" };
+const AUTO177 = { daily: "eco", race: "perf", offroad: "perf", test: "perf", moto: "perf" };
+function sl177() {
+  const s = read("apexShift177", null) || {};
+  return { ...SL177DEF, ...s, m: { ...SL177DEF.m, ...(s.m || {}) } };
+}
+function preset177() {
+  try {
+    return activePreset172()?.id || "daily";
+  } catch {
+    return "daily";
+  }
+}
+function slKind177() {
+  const s = sl177(),
+    p = preset177();
+  return s.mode === "auto" ? AUTO177[p] || "perf" : s.m[p] || "perf";
+}
+function topGear177() {
+  const b = gearbox90?.() || {};
+  if (typeof preview149 !== "undefined" && preview149) return GEARS167.length;
+  return b.gears?.length || null;
+}
+const RATE177 = { t: 0, rpm: null, r: 0 };
+function rpmRate177(rpm) {
+  const now = performance.now();
+  if (fin90(rpm) && RATE177.rpm != null && now - RATE177.t > 60) {
+    const r = ((rpm - RATE177.rpm) / (now - RATE177.t)) * 1000;
+    RATE177.r = RATE177.r * 0.7 + r * 0.3;
+  }
+  if (fin90(rpm) && now - RATE177.t > 60) {
+    RATE177.rpm = rpm;
+    RATE177.t = now;
+  }
+  return RATE177.r;
+}
+// Returns start and flash rpm for the current drive setting, and whether flashing is allowed now.
+function shiftNow177(red) {
+  const s = sl177(),
+    k = slKind177(),
+    c = ctx90(),
+    rpm = c.o?.rpm,
+    thr = fin90(c.o?.throttle) ? c.o.throttle : fin90(c.o?.pedal) ? c.o.pedal : null,
+    g = parseInt(c.gear ?? c.s?.gear90, 10),
+    top = topGear177(),
+    inTop = top && fin90(g) && g >= top;
+  let start, flash, ok = true, why = "";
+  if (k === "eco") {
+    start = 1500;
+    flash = 3000;
+    if (thr != null && thr >= 35) (ok = false), (why = "throttle 35% or more");
+    if (inTop) (ok = false), (why = "top gear");
+  } else if (k === "cus") {
+    start = Math.max(500, +s.cs || 5000);
+    flash = Math.max(start + 100, +s.cf || 6500);
+    if (s.thr !== "" && fin90(+s.thr) && thr != null && thr >= +s.thr) (ok = false), (why = "throttle lockout");
+    if (s.top && inTop) (ok = false), (why = "top gear");
+  } else {
+    // Performance: from 1,500 below the redline; flash 400 below it, earlier when revs climb fast.
+    const lead = Math.max(0, Math.min(700, rpmRate177(rpm) * 0.15));
+    start = red - 1500;
+    flash = red - 400 - lead;
+  }
+  if (isMoto177() && Math.abs(LEAN177.v ?? 0) > (+s.lock || 27)) (ok = false), (why = "lean lockout");
+  return { kind: k, start, flash, ok, why };
+}
+const rl177 = redline160;
+redline160 = function (c) {
+  const r = rl177(c),
+    S = shiftNow177(r.red);
+  r.shift = S.flash;
+  r.start = S.start / S.flash;
+  r.sl177 = S;
+  return r;
+};
+// After each paint: no flashing while locked out (economy throttle/top gear, custom lockouts, bike lean).
+const paintSL177 = paint160;
+paint160 = function () {
+  paintSL177();
+  const el = $("dash160");
+  if (!el || el.hidden) return;
+  safe91(() => {
+    const S = shiftNow177(rl177(ctx90()).red),
+      rpm = ctx90().o?.rpm,
+      lock = !S.ok && fin90(rpm) && rpm >= S.flash;
+    el.classList.toggle("lock177", !S.ok && isMoto177() && S.why === "lean lockout");
+    if (lock) {
+      for (const L of el.querySelectorAll("[data-leds160]")) {
+        L.classList.remove("flash160");
+        const kids = [...L.children];
+        kids.forEach((d, i) => d.classList.toggle("on", i < kids.length - 1));
+      }
+      for (const w of el.querySelectorAll("[data-wl168]")) w.classList.remove("over168");
+      el.querySelector("[data-shift160]")?.classList.remove("on");
+    }
+    fixDash177(el);
+  });
+};
+
+// ============================================================
+// Motorcycle lean: gyro turn rate × GPS speed (a phone's accelerometer reads a leaned bike as upright)
+// ============================================================
+const LEAN177 = { v: null, t: 0, h: null, ht: 0 };
+function leanStep177() {
+  const s = liveSample13?.() || ctx90().s || {},
+    now = performance.now(),
+    dt = Math.min(0.5, (now - (LEAN177.t || now)) / 1000);
+  LEAN177.t = now;
+  const v = fin90(s.speed) ? s.speed : null;
+  let w = fin90(s.yawRate80) ? s.yawRate80 : null; // °/s, + = turning right
+  if (w == null && fin90(s.heading) && v > 3) {
+    if (LEAN177.h != null && now - LEAN177.ht > 400) {
+      let d = s.heading - LEAN177.h;
+      d = ((d + 540) % 360) - 180;
+      w = (d / (now - LEAN177.ht)) * 1000;
+    }
+    if (now - LEAN177.ht > 400) (LEAN177.h = s.heading), (LEAN177.ht = now);
+  }
+  if (v == null || w == null || v < 2) {
+    LEAN177.v = LEAN177.v == null ? null : LEAN177.v * 0.8;
+    if (Math.abs(LEAN177.v ?? 0) < 0.5) LEAN177.v = v == null ? null : 0;
+    return;
+  }
+  // The gyro is tilted with the bike, so it sees the turn rate times cos(lean): iterate.
+  let lean = 0;
+  for (let i = 0; i < 6; i++) lean = Math.atan((v * ((w * Math.PI) / 180)) / (G177 * Math.max(0.3, Math.cos(lean))));
+  const deg = Math.max(-65, Math.min(65, (lean * 180) / Math.PI)),
+    a = Math.min(1, dt / 0.3);
+  LEAN177.v = LEAN177.v == null ? deg : LEAN177.v + (deg - LEAN177.v) * a;
+}
+setInterval(() => safe91(leanStep177), 100);
+// On motorcycle views the lean meter and roll readouts show this lean (display only; recordings keep raw roll).
+const ctx177 = ctx90;
+ctx90 = function () {
+  const c = ctx177.apply(this, arguments);
+  if (c?.s && isMoto177() && fin90(LEAN177.v)) c.s = { ...c.s, roll: Math.round(LEAN177.v * 10) / 10, lean177: true };
+  return c;
+};
+every(1000, "live", () => {
+  for (const e of document.querySelectorAll(".cap162")) if (isMoto177() && e.textContent !== "LEAN (GYRO + GPS)") e.textContent = "LEAN (GYRO + GPS)";
+});
+
+// ============================================================
+// Pitch and roll: caution (amber) and warning (red)
+// ============================================================
+const BIKE177 = {
+  cruiser: { n: "Cruiser / ADV", roll: [25, 32], pitch: [8, 13] },
+  street: { n: "Street / Naked", roll: [35, 45], pitch: [10, 15] },
+  track: { n: "Track / Supersport", roll: [48, 55], pitch: [12, 18] },
+};
+function attLim177() {
+  const p = preset177(),
+    off = p === "offroad" || /off|rally/i.test(String(metadata?.mode || ""));
+  if (isMoto177()) {
+    const b = BIKE177[sl177().bike] || BIKE177.street;
+    return { kind: "moto", roll: b.roll, pitch: b.pitch, name: b.n };
+  }
+  const L = off ? { kind: "off", roll: [20, 30], pitch: [20, 30], name: "Off-road" } : { kind: "paved", roll: [3.5, 5.5], pitch: [2.5, 4.5], name: "Track / Street" };
+  // Caution angles you set for a drive mode still win; the warning keeps the table's spacing.
+  // Your own angles are used as measured (no g-force pairing).
+  const cfg = modeCfg90?.(metadata?.mode || $("mode")?.value || "Daily") || {};
+  for (const ax of ["roll", "pitch"]) {
+    const u = Number(cfg[ax + "Caution"]);
+    if (u > 0) {
+      L[ax] = [u, Math.round(u * (L[ax][1] / L[ax][0]) * 10) / 10];
+      L["user_" + ax] = true;
+    }
+  }
+  return L;
+}
+const OFF177 = 0.87; // hysteresis: red on at 5.5°, off below 4.8°
+const DEB177 = 350; // ms over the line before an alert shows (bumps and curb strikes are ignored)
+const ATT177 = { roll: { lvl: 0 }, pitch: { lvl: 0 } };
+// Angle used for alerts. Paved modes pair the angle with g-force: body roll/dive bigger than the
+// g-force can produce is road camber, banking or a hill, not the chassis, so it is left out.
+function attVal177(axis, c) {
+  const s = c.s || {},
+    L = attLim177();
+  if (!moving148(c)) return null;
+  if (L.kind === "moto") {
+    if (axis === "roll") return fin90(LEAN177.v) ? LEAN177.v : null;
+    return fin90(s.pitch) ? s.pitch : null;
+  }
+  const v = fin90(s[axis]) ? s[axis] : null;
+  if (v == null) return null;
+  if (L.kind === "off" || L["user_" + axis]) return v;
+  const g = Math.abs((axis === "roll" ? s.lateral46 : s.longitudinal46) / G90);
+  if (!fin90(g)) return null;
+  const need = axis === "roll" ? 0.25 : 0.2,
+    perG = axis === "roll" ? 7 : 6;
+  if (g < need) return 0;
+  return Math.sign(v) * Math.min(Math.abs(v), perG * g + 1.5);
+}
+function attName177(axis, v, L) {
+  if (L.kind === "moto") return axis === "roll" ? "Lean angle" : v >= 0 ? "Wheelie risk (pitch up)" : "Stoppie risk (pitch down)";
+  return axis === "roll" ? "Roll" : v >= 0 ? "Pitch (nose up)" : "Pitch (nose down)";
+}
+function attTick177() {
+  const c = ctx90(),
+    L = attLim177(),
+    now = Date.now();
+  for (const axis of ["roll", "pitch"]) {
+    const A = ATT177[axis],
+      raw = recording ? attVal177(axis, c) : null,
+      v = raw == null ? null : Math.abs(raw),
+      [cau, war] = L[axis];
+    if (v == null) {
+      if (A.lvl && now - (A.seen || 0) > 3000) A.lvl = 0;
+      continue;
+    }
+    A.val = raw;
+    // Rising: the level must hold for 350 ms.
+    A.t1 = v >= cau ? (A.t1 ?? now) : null;
+    A.t2 = v >= war ? (A.t2 ?? now) : null;
+    let lvl = A.lvl;
+    if (A.t2 != null && now - A.t2 >= DEB177) lvl = 2;
+    else if (A.t1 != null && now - A.t1 >= DEB177) lvl = Math.max(lvl, 1);
+    // Falling: only below the lower off-line.
+    if (lvl === 2 && v < war * OFF177) lvl = v >= cau * OFF177 ? 1 : 0;
+    if (lvl === 1 && v < cau * OFF177) lvl = 0;
+    if (lvl && !A.lvl) {
+      A.since = now;
+      if (recording && !isDemo && !(typeof preview149 !== "undefined" && preview149))
+        events.push({ t: now, label: `Caution: ${attName177(axis, raw, L)} ${fmt(v, 1)}° (${lvl === 2 ? "warning" : "caution"} at ${lvl === 2 ? war : cau}°)` });
+    } else if (lvl === 2 && A.lvl === 1 && recording && !isDemo && !(typeof preview149 !== "undefined" && preview149))
+      events.push({ t: now, label: `Warning: ${attName177(axis, raw, L)} ${fmt(v, 1)}° (warning at ${war}°)` });
+    if (lvl !== A.lvl) A.changed = now;
+    A.lvl = lvl;
+    A.seen = now;
+    A.name = attName177(axis, raw, L);
+  }
+  cues177();
+}
+setInterval(() => safe91(attTick177), 100);
+// The old pitch/roll entries stay out of the caution list; ours replace them.
+for (const w of WARN95) if (w.k === "pitch" || w.k === "roll") w.val = () => null;
+const warn177 = warnings95;
+warnings95 = function (c, cfg) {
+  const base = warn177(c, cfg).filter((w) => w.k !== "pitch" && w.k !== "roll"),
+    att = [];
+  for (const axis of ["roll", "pitch"]) {
+    const A = ATT177[axis];
+    if (A.lvl) att.push({ id: axis, k: axis, n: A.name || axis, since: A.since, seen: A.seen, level: A.lvl });
+  }
+  return [...att, ...base].sort((a, b) => b.level - a.level || a.since - b.since);
+};
+// Keep the caution tiles' level in step (a warning can drop back to caution).
+const times177 = warnTimes95;
+warnTimes95 = function (el) {
+  times177(el);
+  for (const t of el.querySelectorAll(".w95[data-w95]")) {
+    const A = ATT177[t.dataset.w95];
+    if (A && A.lvl && t.dataset.level !== String(A.lvl)) t.dataset.level = String(A.lvl);
+    if (A && A.name) {
+      const sm = t.querySelector("small"),
+        txt = "⚠ " + A.name;
+      if (sm && sm.textContent !== txt) sm.textContent = txt;
+    }
+  }
+};
+
+// ============================================================
+// Motorcycle cues: full-screen colour wash, thick shift bars, audio
+// ============================================================
+let AC177 = null;
+function audio177() {
+  if (!AC177) {
+    const A = window.AudioContext || window.webkitAudioContext;
+    if (!A) return null;
+    AC177 = new A();
+  }
+  if (AC177.state === "suspended") AC177.resume().catch(() => {});
+  return AC177;
+}
+addEventListener("pointerdown", () => {
+  if (sl177().aud) safe91(audio177);
+}, { passive: true });
+function tone177(notes) {
+  const a = audio177();
+  if (!a || a.state !== "running") return;
+  let t = a.currentTime + 0.02;
+  for (const [f, d, type = "sine", vol = 0.22] of notes) {
+    if (f) {
+      const o = a.createOscillator(),
+        g = a.createGain();
+      o.type = type;
+      o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(vol, t + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+      o.connect(g).connect(a.destination);
+      o.start(t);
+      o.stop(t + d + 0.02);
+    }
+    t += d + 0.04;
+  }
+}
+const CUE177 = { lean: 0, warnT: 0, shift: false };
+const SOUNDS177 = {
+  chime: () => tone177([[784, 0.22], [1175, 0.32]]), // soft chime: lean caution
+  warn: () => tone177([[523, 0.14, "triangle", 0.3], [392, 0.2, "triangle", 0.3]]), // lower two-tone: warning
+  shift: () => tone177([[1568, 0.07, "square", 0.12], [0, 0.03], [1568, 0.07, "square", 0.12]]), // rapid double beep
+};
+function cues177() {
+  const moto = isMoto177() && recording,
+    lvl = Math.max(ATT177.roll.lvl, ATT177.pitch.lvl);
+  let w = $("wash177");
+  if (!w) {
+    w = document.createElement("div");
+    w.id = "wash177";
+    w.setAttribute("aria-hidden", "true");
+    document.body.append(w);
+  }
+  const rl = moto ? redline160(ctx90()) : null,
+    rpm = ctx90().o?.rpm,
+    shiftOn = !!(moto && rl?.sl177?.ok && fin90(rpm) && rpm >= rl.shift);
+  const st = !moto ? "" : lvl === 2 ? "red" : lvl === 1 ? "amber" : shiftOn ? "shift" : "";
+  if (w.dataset.w177 !== st) w.dataset.w177 = st;
+  if (!moto || !sl177().aud) {
+    CUE177.lean = lvl;
+    CUE177.shift = shiftOn;
+    return;
+  }
+  const now = Date.now();
+  if (lvl === 1 && CUE177.lean === 0) SOUNDS177.chime();
+  if (lvl === 2 && (CUE177.lean < 2 || now - CUE177.warnT > 1500)) {
+    SOUNDS177.warn();
+    CUE177.warnT = now;
+  }
+  if (shiftOn && !CUE177.shift) SOUNDS177.shift();
+  CUE177.lean = lvl;
+  CUE177.shift = shiftOn;
+}
+
+// Dashboard values for pitch/roll follow the same levels.
+function attColour177(el) {
+  const col = (l) => (l === 2 ? "red" : l === 1 ? "amber" : "green");
+  for (const e of el.querySelectorAll("[data-pv162]")) e.dataset.c = e.textContent === "—" ? "" : col(ATT177.pitch.lvl);
+  for (const e of el.querySelectorAll("[data-rv162]")) e.dataset.c = e.textContent === "—" ? "" : col(ATT177.roll.lvl);
+}
+
+// ============================================================
+// Dashboards: fixed two-digit gear (ghost 88), Primary RPM stack, Retro F1 fixes
+// ============================================================
+const tag177 = tagBoxes169;
+tagBoxes169 = function (el, style) {
+  tag177(el, style);
+  for (const x of el.querySelectorAll(".j166top .j166gear, .d167gear, .brk166")) x.dataset.fit169 = "88";
+};
+function fixDash177(el) {
+  // Gear digits: always two cells, so 1–10 sit in the same place.
+  for (const b of el.querySelectorAll(".seg166 [data-gear160], [data-fit169='88'] [data-gear160]"))
+    if (b.dataset.ghost !== "88") b.dataset.ghost = "88";
+  attColour177(el);
+  // Two-digit gear boxes: if the digits are wider than the box, step the size down until they fit.
+  for (const box of el.querySelectorAll("[data-fit169='88']")) {
+    const b = box.querySelector("[data-gear160]");
+    if (!b || !box.clientWidth) continue;
+    const key = box.clientWidth + "x" + box.clientHeight + "|" + (box.dataset.fk169 || "");
+    if (box.dataset.g177 === key) continue;
+    const avail = box.clientWidth - parseFloat(getComputedStyle(box).paddingLeft) - parseFloat(getComputedStyle(box).paddingRight) - 2;
+    let fs = parseFloat(getComputedStyle(b).fontSize);
+    for (let i = 0; i < 14 && (b.scrollWidth > avail || b.offsetWidth > avail); i++) {
+      fs *= 0.94;
+      b.style.setProperty("font-size", fs.toFixed(1) + "px", "important");
+      b.style.minWidth = Math.min(parseFloat(b.style.minWidth) || 0, avail) + "px";
+    }
+    box.dataset.g177 = key;
+  }
+  // Retro F1: the redline label keeps "RPM" in plain capitals (the 7-segment font has no R or M).
+  for (const e of el.querySelectorAll("[data-redl166]")) {
+    const m = /^([\d,.]+) ([A-Za-z].*)$/.exec(e.textContent);
+    if (m && !e.querySelector(".u174")) {
+      e.textContent = m[1] + " ";
+      const sp = document.createElement("span");
+      sp.className = "u174";
+      sp.textContent = m[2];
+      e.append(sp);
+    }
+  }
+  if (el.classList.contains("st-retrof1")) boost177(el);
+  if (el.classList.contains("st-jdm") && el.classList.contains("port")) jdm177(el);
+}
+// Boost reading: never taller than the space between its label row and the PEAK line.
+function boost177(el) {
+  for (const t of el.querySelectorAll(".dt160.f166boost, .dt160.f166turbo")) {
+    const b = t.querySelector(".vv160 b"),
+      sub = t.querySelector(".sub160"),
+      bar = t.querySelector(".bar160");
+    if (!b || !t.clientHeight) continue;
+    const key = t.clientWidth + "x" + t.clientHeight + "|" + b.textContent.length;
+    if (t.dataset.b177 === key) continue;
+    const tr = t.getBoundingClientRect(),
+      lim = (sub && sub.offsetHeight ? sub : bar)?.getBoundingClientRect().top ?? tr.bottom;
+    let fs = parseFloat(getComputedStyle(b).fontSize);
+    for (let i = 0; i < 12; i++) {
+      const r = b.getBoundingClientRect(),
+        u = t.querySelector(".vv160 span")?.getBoundingClientRect();
+      const bottom = Math.max(r.bottom, u?.bottom ?? 0);
+      if (bottom <= lim + 1 && r.top >= tr.top - 1) break;
+      fs *= 0.88;
+      b.style.setProperty("font-size", fs.toFixed(1) + "px", "important");
+    }
+    t.dataset.b177 = key;
+  }
+}
+// JDM digital (portrait): a fixed two-digit gear box just left of the speed, clear of the RPM readout.
+function jdm177(el) {
+  const top = el.querySelector(".j166top"),
+    g = top?.querySelector(".j166gear"),
+    sp = top?.querySelector(".j166spd");
+  if (!top || !g || !sp) return;
+  const key = top.clientWidth + "x" + top.clientHeight + "|" + sp.offsetWidth;
+  if (g.dataset.j177 === key) return;
+  g.dataset.j177 = key;
+  const W = top.clientWidth,
+    H = top.clientHeight,
+    w = Math.round(Math.min(W * 0.21, H * 0.5)),
+    h = Math.round(Math.min(H * 0.4, w * 0.95));
+  Object.assign(g.style, { width: w + "px", height: h + "px", left: "auto", top: "auto", bottom: Math.round(H * 0.04) + "px", right: Math.round(sp.offsetWidth + W * 0.03) + "px", transform: "none", boxSizing: "border-box" });
+  delete g.dataset.fk169;
+  fitBox169(g);
+}
+
+// ============================================================
+// Settings → Driving preferences: shift lights and motorcycle
+// ============================================================
+const PRN177 = [["daily", "Daily"], ["race", "Race"], ["offroad", "Off-road"], ["test", "Test"], ["moto", "Motorcycle"]];
+function slHTML177() {
+  const opt = (v, cur) => Object.entries(SLN177).map(([k, n]) => `<option value="${k}"${k === cur ? " selected" : ""}>${n}</option>`).join("");
+  const s = sl177();
+  return `<h3>Shift lights</h3>
+  <div class="setupGrid"><label>Shift light logic<select id="sl177mode"><option value="auto"${s.mode === "auto" ? " selected" : ""}>Auto</option><option value="manual"${s.mode === "manual" ? " selected" : ""}>Manual</option></select></label></div>
+  <p class="muted" id="sl177a">Auto uses Performance for Race, Off-road and Test, Economy for Daily, and Performance with the lean lockout for Motorcycle.</p>
+  <div class="setupGrid" id="sl177m">${PRN177.map(([id, n]) => `<label>${n}<select data-sl177="${id}">${opt(0, s.m[id])}</select></label>`).join("")}</div>
+  <div class="setupGrid" id="sl177c"><label>Start RPM<input id="sl177cs" type="number" inputmode="numeric" min="500" max="20000" step="100" value="${esc(String(s.cs))}"></label><label>Flash RPM<input id="sl177cf" type="number" inputmode="numeric" min="600" max="20000" step="100" value="${esc(String(s.cf))}"></label><label>Throttle lockout (%)<input id="sl177thr" type="number" inputmode="numeric" min="1" max="100" step="1" placeholder="Off" value="${esc(String(s.thr))}"></label><label class="chk177"><input id="sl177top" type="checkbox"${s.top ? " checked" : ""}> No flash in top gear</label></div>
+  <div class="tab177"><span>Performance</span><span>Start at redline − 1,500 RPM · flash at redline − 400 RPM, earlier when revs climb fast</span><span>Economy</span><span>Start at 1,500 RPM · flash at 3,000 RPM only under 35% throttle and not in top gear</span><span>User defined</span><span>Your start and flash RPM, with optional throttle and top-gear lockouts</span></div>
+  <p class="now177" id="sl177now"></p>
+  <h3>Motorcycle</h3>
+  <div class="setupGrid"><label>Bike profile<select id="bike177">${Object.entries(BIKE177).map(([k, b]) => `<option value="${k}"${k === s.bike ? " selected" : ""}>${b.n}</option>`).join("")}</select></label><label>Shift light lean lockout<select id="lock177">${[25, 27, 30].map((x) => `<option value="${x}"${+s.lock === x ? " selected" : ""}>Over ${x}°</option>`).join("")}</select></label><label class="chk177"><input id="aud177" type="checkbox"${s.aud ? " checked" : ""}> Audio cues</label></div>
+  <p class="muted" id="bike177t"></p>
+  <p class="muted">Lean comes from the gyro's turn rate and GPS speed; a phone's accelerometer alone reads a leaned bike as upright. Audio cues (soft chime for lean caution, lower two-tone for a warning, rapid double beep at the shift point) play through whatever the phone is connected to, such as a Cardo or Sena helmet unit.</p>
+  <h3>Pitch and roll alerts</h3>
+  <div class="tab177 t4"><span></span><span>Caution (amber)</span><span>Warning (red)</span><span>Track / Street roll</span><span>3.5°</span><span>5.5°</span><span>Track / Street pitch</span><span>2.5°</span><span>4.5°</span><span>Off-road roll · pitch</span><span>20°</span><span>30°</span></div>
+  <p class="muted">An alert shows after 350 ms over the line, so potholes and curb strikes are ignored, and clears about 13% lower than it came on (red on at 5.5°, off below 4.8°) so it doesn't flicker. On paved roads the angle is paired with g-force: tilt bigger than cornering or braking can cause is road camber, banking or a hill. Auto-zero at start and Re-zero while driving still apply.</p>`;
+}
+function slPaintNow177() {
+  const s = sl177(),
+    box = $("shift177");
+  if (!box) return;
+  const show = (id, on) => ($(id).style.display = on ? "" : "none");
+  show("sl177a", s.mode === "auto");
+  show("sl177m", s.mode === "manual");
+  show("sl177c", s.mode === "manual" && Object.values(s.m).includes("cus"));
+  const p = preset177(),
+    k = slKind177(),
+    red = rl177(ctx90()).red,
+    S = shiftNow177(red),
+    pn = (PRN177.find((x) => x[0] === p) || [0, "Daily"])[1];
+  $("sl177now").textContent = `Now: ${pn} · ${SLN177[k]} · start ${Math.round(S.start).toLocaleString()} · flash ${Math.round(k === "perf" ? red - 400 : S.flash).toLocaleString()} RPM (redline ${Math.round(red).toLocaleString()}${rl177(ctx90()).known ? "" : ", estimated"})`;
+  const b = BIKE177[s.bike] || BIKE177.street;
+  $("bike177t").textContent = `${b.n}: lean caution ${b.roll[0]}°, warning ${b.roll[1]}° · wheelie/stoppie caution ±${b.pitch[0]}°, warning ±${b.pitch[1]}°.`;
+}
+function slMount177() {
+  const anchor = $("prefs19");
+  if (!anchor || $("shift177")) return;
+  const d = document.createElement("div");
+  d.id = "shift177";
+  d.className = "shift177";
+  d.innerHTML = slHTML177();
+  anchor.after(d);
+  d.addEventListener("change", (e) => {
+    e.stopPropagation();
+    const s = sl177(),
+      t = e.target;
+    if (t.id === "sl177mode") s.mode = t.value;
+    if (t.dataset.sl177) s.m[t.dataset.sl177] = t.value;
+    if (t.id === "sl177cs") s.cs = Math.max(500, Math.round(+t.value || 5000));
+    if (t.id === "sl177cf") s.cf = Math.max(600, Math.round(+t.value || 6500));
+    if (t.id === "sl177thr") s.thr = t.value === "" ? "" : Math.max(1, Math.min(100, Math.round(+t.value)));
+    if (t.id === "sl177top") s.top = t.checked;
+    if (t.id === "bike177") s.bike = t.value;
+    if (t.id === "lock177") s.lock = +t.value;
+    if (t.id === "aud177") {
+      s.aud = t.checked;
+      if (t.checked) audio177();
+    }
+    if (s.cf <= s.cs) s.cf = s.cs + 100;
+    write("apexShift177", s);
+    slPaintNow177();
+  });
+  slPaintNow177();
+}
+slMount177();
+setInterval(() => safe91(() => {
+  slMount177();
+  if (!$("vehicle")?.hidden) slPaintNow177();
+}), 1500);
+
+// Dashboard caution flashing: amber for a caution, red for a warning.
+const flash177 = flash167;
+flash167 = function () {
+  flash177();
+  const host = [$("dash160"), $("tele157")].find((e) => e && !e.hidden) || $("clusterContent");
+  if (!host) return;
+  const lv = new Map();
+  let hostLv = 0;
+  if (recording) {
+    const c = ctx90();
+    for (const w of warnings95(c, modeCfg90(c.mode))) {
+      const sels = FLASHSEL167[w.k] || [`[data-k160="${w.k}"]`, `[data-k90="${w.k}"]`],
+        found = sels.flatMap((s) => [...host.querySelectorAll(s)]).filter((e) => e.offsetWidth);
+      for (const e of found) lv.set(e, Math.max(lv.get(e) || 0, w.level));
+      if (!found.length) hostLv = Math.max(hostLv, w.level);
+    }
+  }
+  for (const e of host.querySelectorAll(".flash167")) {
+    const l = String(lv.get(e) || 2);
+    if (e.dataset.lv177 !== l) e.dataset.lv177 = l;
+  }
+  if (host.classList.contains("flash167")) host.dataset.lv177 = String(hostLv || 2);
+};
 // ============================================================
 // Late hooks: wrap functions after every feature has added its own wrapper.
 // When a tab opens or the Garage redraws, its screen helpers run straight away, so panels appear
